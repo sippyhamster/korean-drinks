@@ -26,12 +26,6 @@
     "makgeolli"
   ],
   "other_photos": {
-    "hobak-sikhye": {
-      "page": "https://commons.wikimedia.org/wiki/File:Hobak-sikhye_1.jpg",
-      "author": "대경라이프",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
     "yujacha": {
       "page": "https://commons.wikimedia.org/wiki/File:Korean_yuja_tea.jpg",
       "author": "Drew Lietzow",
@@ -49,6 +43,12 @@
       "author": "국립국어원 (National Institute of Korean Language)",
       "license": "CC BY-SA 2.0 KR",
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/"
+    },
+    "mogwa-cha": {
+      "page": "https://commons.wikimedia.org/wiki/File:Korean.tea-Mogwacha-01.jpg",
+      "author": "abex",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
     }
   },
   "music": "Poor But Happy, HoliznaCC0 (CC0)",
