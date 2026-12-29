@@ -21,7 +21,7 @@ if (form) {
   const update = () => {
     const d = form.querySelector("[name=drink]:checked"), n = form.querySelector("[name=num]:checked");
     ko.textContent = `${d.value} ${n.value} 주세요!`;
-    ro.textContent = `${d.dataset.say} ${n.dataset.say} juseyo`;
+    ro.textContent = `${d.dataset.say} ${n.dataset.say} ${form.dataset.juseyo}`;
     mean.textContent = form.dataset.please.replace("{n}", n.dataset.name).replace("{d}", d.dataset.name);
   };
   form.addEventListener("change", update);
@@ -50,4 +50,13 @@ if (form) {
       setTimeout(() => { copy.textContent = label; }, 1600);
     });
   }
+}
+
+// 3) 언어 메뉴: 바깥을 누르거나 Esc 를 누르면 닫힘
+const langs = document.querySelector(".langs");
+if (langs) {
+  document.addEventListener("click", (ev) => { if (!langs.contains(ev.target)) langs.open = false; });
+  document.addEventListener("keydown", (ev) => {
+    if (ev.key === "Escape" && langs.open) { langs.open = false; langs.querySelector("summary").focus(); }
+  });
 }

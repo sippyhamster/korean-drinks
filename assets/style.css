@@ -19,6 +19,10 @@
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: #fff; color: var(--ink); font: 400 1.0625rem/1.65 var(--body); }
 body { word-break: keep-all; overflow-wrap: break-word; }
+html:lang(ja) { --display: Jua, "Mochiy Pop One", "Hiragino Maru Gothic ProN", sans-serif; --body: "Albert Sans", "Hiragino Sans", "Yu Gothic Medium", "Yu Gothic", Meiryo, "Noto Sans JP", "Noto Sans CJK JP", sans-serif; }
+html:lang(zh) { --display: Jua, "ZCOOL KuaiLe", "PingFang SC", sans-serif; --body: "Albert Sans", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; }
+html:lang(ja) body, html:lang(zh) body { word-break: normal; line-break: strict; }
+html:lang(ja) h1, html:lang(ja) h2, html:lang(ja) .btn { word-break: auto-phrase; }
 img { display: block; max-width: 100%; height: auto; }
 h1, h2, p, ul, dl, dd, fieldset { margin: 0; padding: 0; }
 ul { list-style: none; }
@@ -35,7 +39,7 @@ a { color: inherit; text-underline-offset: .2em; }
 .btn:hover { background: #fff; border-color: #fff; }
 .btn.line { background: transparent; color: #fff; border-color: #fff; }
 .btn.line:hover { background: #fff; color: var(--night); }
-.btn.small { min-height: 2.75rem; padding: .35rem 1.15rem; font-size: 1rem; }
+.btn.small { white-space: nowrap; flex: none; min-height: 2.75rem; padding: .35rem 1.15rem; font-size: 1rem; }
 .btn.dark { background: var(--night); border-color: var(--night); color: #fff; }
 .btn.dark:hover { background: var(--violet); border-color: var(--violet); }
 .btn.ghost { background: transparent; border-color: var(--night); color: var(--night); }
@@ -47,7 +51,15 @@ a { color: inherit; text-underline-offset: .2em; }
 .brand { display: flex; align-items: center; gap: .65rem; font: 400 1.25rem/1 var(--display); text-decoration: none; white-space: nowrap; }
 .brand img { border-radius: 50%; border: 2px solid #fff; }
 .top nav { display: flex; align-items: center; gap: 1.1rem; }
-.lang { padding: .7rem 0; white-space: nowrap; }
+.langs { position: relative; }
+.langs summary { display: flex; align-items: center; gap: .4rem; min-height: 2.75rem; padding: 0 .3rem; cursor: pointer; white-space: nowrap; list-style: none; }
+.langs summary::-webkit-details-marker { display: none; }
+.langs summary::after { content: ""; width: .5rem; height: .5rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); }
+.langs[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.langs ul { position: absolute; right: 0; top: calc(100% + .3rem); min-width: 10rem; padding: .4rem; border-radius: 16px; background: #fff; color: var(--ink); box-shadow: 0 10px 30px rgb(20 5 60 / .35); }
+.langs li a { display: block; padding: .65rem .9rem; border-radius: 11px; text-decoration: none; }
+.langs li a:hover { background: var(--mist); }
+.langs [aria-current] { font-weight: 700; color: var(--violet); }
 
 /* 첫 화면 */
 .hero { background: radial-gradient(ellipse 55% 75% at 74% 52%, var(--glow), var(--violet) 38%, transparent 78%) var(--night); color: #fff; overflow: hidden; }
@@ -211,3 +223,11 @@ legend { padding: 0; margin-bottom: .5rem; font-weight: 600; }
 
 .contact { margin-bottom: .8rem; }
 .contact a { font-weight: 600; overflow-wrap: anywhere; }
+
+@media (max-width: 400px) {
+  .top { padding-inline: 1rem; gap: .5rem; }
+  .top nav { gap: .5rem; }
+  .brand { gap: .45rem; font-size: 1.02rem; }
+  .brand img { width: 34px; height: 34px; }
+  .top .btn { padding-inline: .9rem; }
+}

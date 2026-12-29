@@ -2,7 +2,9 @@
   "id": "yujacha",
   "name": {
     "en": "Yuja-cha",
-    "ko": "유자차"
+    "ko": "유자차",
+    "ja": "ユジャ茶",
+    "zh": "柚子茶"
   },
   "hangul": "유자차",
   "say": "Yujacha",
@@ -13,84 +15,116 @@
   "playlist": "",
   "kind": {
     "en": "Honeyed citrus tea",
-    "ko": "새콤달콤한 유자 차"
+    "ko": "새콤달콤한 유자 차",
+    "ja": "甘ずっぱい柚子のお茶",
+    "zh": "酸甜的柚子热饮"
   },
   "meta": {
     "en": "Yuja-cha (유자차) is a sweet and tangy Korean citrus tea made from preserved yuja. What it tastes like, where yuja grows and how to order it in Korean.",
-    "ko": "유자차는 설탕이나 꿀에 재운 유자를 따뜻한 물에 풀어 마시는 한국 전통차예요. 맛과 향, 유자가 자라는 곳까지 알아보세요."
+    "ko": "유자차는 설탕이나 꿀에 재운 유자를 따뜻한 물에 풀어 마시는 한국 전통차예요. 맛과 향, 유자가 자라는 곳까지 알아보세요.",
+    "ja": "ユジャ茶（유자차）は、砂糖やはちみつに漬けた柚子をお湯で溶いて飲む韓国の伝統茶。味わい、柚子の産地、韓国語での注文のしかたを紹介します。",
+    "zh": "柚子茶（유자차）是把糖渍或蜜渍的香橙用热水冲开的韩国传统茶饮。它是什么味道，香橙产自哪里，用韩语怎么点，这里都有。"
   },
   "lead": {
     "en": "A spoonful of preserved citrus stirred into hot water. Part tea, part marmalade, and the peel at the bottom is the best bite.",
-    "ko": "재워 둔 유자를 한 숟갈 떠서 따뜻한 물에 풀어요. 바닥에 가라앉은 유자 껍질까지 떠먹어야 제맛이에요."
+    "ko": "재워 둔 유자를 한 숟갈 떠서 따뜻한 물에 풀어요. 바닥에 가라앉은 유자 껍질까지 떠먹어야 제맛이에요.",
+    "ja": "漬け込んだ柚子をひとさじ、お湯に溶かすだけ。底に沈んだ柚子の皮までスプーンですくって食べるのが楽しみです。",
+    "zh": "舀一勺腌好的香橙，用热水冲开。最好吃的是沉在杯底的果皮，别忘了用勺子舀着吃。"
   },
   "facts": {
     "taste": {
       "en": "Sweet, tangy, very fragrant",
-      "ko": "새콤달콤하고 향이 진해요"
+      "ko": "새콤달콤하고 향이 진해요",
+      "ja": "甘ずっぱくて香り豊か",
+      "zh": "酸甜，香气浓郁"
     },
     "served": {
       "en": "Hot, sometimes iced",
-      "ko": "주로 따뜻하게, 가끔 차갑게"
+      "ko": "주로 따뜻하게, 가끔 차갑게",
+      "ja": "おもにホット、アイスも",
+      "zh": "多为热饮，也有冰的"
     },
     "alcohol": {
       "en": "None",
-      "ko": "없어요"
+      "ko": "없어요",
+      "ja": "なし",
+      "zh": "无"
     },
     "allergens": {
       "en": "Citrus; often honey",
-      "ko": "감귤류, 꿀이 들어가기도 해요"
+      "ko": "감귤류, 꿀이 들어가기도 해요",
+      "ja": "柑橘類。はちみつ入りもあります",
+      "zh": "柑橘类，有些含蜂蜜"
     },
     "where": {
       "en": "A café or traditional tea house",
-      "ko": "카페나 전통 찻집"
+      "ko": "카페나 전통 찻집",
+      "ja": "カフェや伝統茶屋",
+      "zh": "咖啡馆或传统茶馆"
     }
   },
   "sections": [
     {
       "h": {
         "en": "What is yuja?",
-        "ko": "유자는 어떤 과일일까요?"
+        "ko": "유자는 어떤 과일일까요?",
+        "ja": "ユジャってどんな果物？",
+        "zh": "这里的“柚子”是什么？"
       },
       "p": [
         {
           "en": "Yuja is a bumpy yellow citrus with a scent stronger than its size. You may know it by its Japanese name, yuzu. It is too sour to eat like an orange, so in Korea it is sliced and kept in sugar or honey. That jar is called yuja-cheong.",
-          "ko": "유자는 울퉁불퉁한 노란 감귤류 과일이에요. 크기보다 향이 훨씬 커요. 그냥 먹기엔 시어서 설탕이나 꿀에 재워 두는데, 이걸 유자청이라고 불러요. 해외에는 일본식 이름인 ‘유주’로 더 알려져 있어요."
+          "ko": "유자는 울퉁불퉁한 노란 감귤류 과일이에요. 크기보다 향이 훨씬 커요. 그냥 먹기엔 시어서 설탕이나 꿀에 재워 두는데, 이걸 유자청이라고 불러요. 해외에는 일본식 이름인 ‘유주’로 더 알려져 있어요.",
+          "ja": "ユジャは日本でもおなじみの柚子のことです。韓国では薄く切って砂糖やはちみつに漬け、「ユジャチョン（柚子の砂糖漬け）」にします。料理の香りづけよりも、甘いお茶として親しまれています。",
+          "zh": "它不是我们平常吃的大柚子，而是香橙，一种表皮凹凸、香气很浓的黄色小柑橘，日语叫 yuzu。直接吃太酸，所以韩国人把它切成薄片，用糖或蜂蜜腌起来，做成“柚子酱”。"
         }
       ]
     },
     {
       "h": {
         "en": "Where does it come from?",
-        "ko": "어디에서 자랄까요?"
+        "ko": "어디에서 자랄까요?",
+        "ja": "どこで育つの？",
+        "zh": "产自哪里？"
       },
       "p": [
         {
           "en": "Mostly from the warm south coast. Goheung, Wando, Jangheung and Jindo in South Jeolla Province are the names to look for on a jar. The fruit is ready in autumn, just in time for cold weather.",
-          "ko": "따뜻한 남해안에서 많이 자라요. 전남 고흥, 완도, 장흥, 진도가 대표 산지예요. 가을에 수확해서 추워질 무렵이면 유자차가 제철을 맞아요."
+          "ko": "따뜻한 남해안에서 많이 자라요. 전남 고흥, 완도, 장흥, 진도가 대표 산지예요. 가을에 수확해서 추워질 무렵이면 유자차가 제철을 맞아요.",
+          "ja": "おもに暖かい南の海沿いです。全羅南道の高興（コフン）、莞島（ワンド）、長興（チャンフン）、珍島（チンド）が代表的な産地。秋に収穫されるので、寒くなるころがちょうど飲みごろです。",
+          "zh": "主要产自温暖的南部海岸。全罗南道的高兴、莞岛、长兴和珍岛是代表产地。果实秋天采收，天一冷，正好就能喝上。"
         }
       ]
     },
     {
       "h": {
         "en": "When do Koreans drink it?",
-        "ko": "언제 마실까요?"
+        "ko": "언제 마실까요?",
+        "ja": "いつ飲むの？",
+        "zh": "什么时候喝？"
       },
       "p": [
         {
           "en": "Winter, mostly. It is a warm cup after a meal, and what many parents make when someone in the house has a cold. Think of it as comfort rather than medicine.",
-          "ko": "주로 겨울에 마셔요. 밥 먹고 난 뒤에 한 잔, 식구 중 누가 감기 기운이 있을 때 한 잔. 약이라기보다는 마음까지 데워 주는 차예요."
+          "ko": "주로 겨울에 마셔요. 밥 먹고 난 뒤에 한 잔, 식구 중 누가 감기 기운이 있을 때 한 잔. 약이라기보다는 마음까지 데워 주는 차예요.",
+          "ja": "飲むのはおもに冬。食後の一杯に、家族が風邪ぎみのときの一杯に。薬というより、心まで温めてくれるお茶です。",
+          "zh": "主要在冬天。饭后来一杯，家里有人快感冒时也泡一杯。它不是药，更像是一杯暖心的安慰。"
         }
       ]
     },
     {
       "h": {
         "en": "Is there caffeine?",
-        "ko": "카페인이 있나요?"
+        "ko": "카페인이 있나요?",
+        "ja": "カフェインは入っている？",
+        "zh": "含咖啡因吗？"
       },
       "p": [
         {
           "en": "No. It is called tea, but there are no tea leaves in it, so it works at any hour.",
-          "ko": "없어요. 이름은 차지만 찻잎이 들어가지 않아서 저녁에도 편하게 마실 수 있어요."
+          "ko": "없어요. 이름은 차지만 찻잎이 들어가지 않아서 저녁에도 편하게 마실 수 있어요.",
+          "ja": "入っていません。「茶」といっても茶葉を使わないので、夜でも気軽に飲めます。",
+          "zh": "不含。虽然叫“茶”，但里面没有茶叶，晚上也可以放心喝。"
         }
       ]
     }
@@ -114,5 +148,6 @@
     "author": "국립국어원 (National Institute of Korean Language)",
     "license": "CC BY-SA 2.0 KR",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/"
-  }
+  },
+  "say_ja": "ユジャチャ"
 }

@@ -2,7 +2,9 @@
   "id": "sikhye",
   "name": {
     "en": "Sikhye",
-    "ko": "식혜"
+    "ko": "식혜",
+    "ja": "シッケ",
+    "zh": "甜米露"
   },
   "hangul": "식혜",
   "say": "Sikhye",
@@ -13,92 +15,128 @@
   "playlist": "PLUhsiYqqf-_g",
   "kind": {
     "en": "Sweet rice drink",
-    "ko": "달콤한 쌀 음료"
+    "ko": "달콤한 쌀 음료",
+    "ja": "お米の甘い飲みもの",
+    "zh": "香甜的米饮料"
   },
   "meta": {
     "en": "Sikhye (식혜) is a sweet, ice-cold Korean rice drink with no alcohol. What it tastes like, why it is a sauna favourite, what to eat with it and how to order it.",
-    "ko": "식혜는 밥과 엿기름으로 만드는 달콤하고 시원한 한국 전통 음료예요. 맛, 찜질방 이야기, 어울리는 간식까지 짧은 영상과 함께 알아보세요."
+    "ko": "식혜는 밥과 엿기름으로 만드는 달콤하고 시원한 한국 전통 음료예요. 맛, 찜질방 이야기, 어울리는 간식까지 짧은 영상과 함께 알아보세요.",
+    "ja": "シッケ（식혜）は、お米と麦芽で作る韓国の伝統的な甘い飲みもの。味わい、チムジルバンで人気の理由、一緒に食べたいおやつ、韓国語での注文のしかたを短い動画と一緒に紹介します。",
+    "zh": "甜米露（식혜）是用米饭和麦芽做成的韩国传统冰饮，不含酒精。它是什么味道，为什么是汗蒸幕必点，配什么点心，用韩语怎么点，看短视频一次了解。"
   },
   "lead": {
     "en": "A sweet, ice-cold rice drink with soft grains floating on top. Drink it, then eat the rice.",
-    "ko": "밥알이 동동 뜬 달콤하고 시원한 쌀 음료예요. 국물을 마시고 밥알까지 먹어요."
+    "ko": "밥알이 동동 뜬 달콤하고 시원한 쌀 음료예요. 국물을 마시고 밥알까지 먹어요.",
+    "ja": "ご飯粒がふんわり浮いた、甘くて冷たいお米の飲みもの。飲んだあとは、ご飯粒までどうぞ。",
+    "zh": "冰凉清甜，上面浮着软软的米粒。喝完别忘了把米粒也吃掉。"
   },
   "facts": {
     "taste": {
       "en": "Mild and sweet",
-      "ko": "은은하고 달콤해요"
+      "ko": "은은하고 달콤해요",
+      "ja": "やさしい甘さ",
+      "zh": "清甜温和"
     },
     "served": {
       "en": "Ice-cold",
-      "ko": "아주 차갑게"
+      "ko": "아주 차갑게",
+      "ja": "キンキンに冷やして",
+      "zh": "冰镇饮用"
     },
     "alcohol": {
       "en": "None",
-      "ko": "없어요"
+      "ko": "없어요",
+      "ja": "なし",
+      "zh": "无"
     },
     "allergens": {
       "en": "Barley malt; some have pine nuts",
-      "ko": "보리(엿기름), 잣이 들어가기도 해요"
+      "ko": "보리(엿기름), 잣이 들어가기도 해요",
+      "ja": "大麦（麦芽）。松の実入りもあります",
+      "zh": "大麦（麦芽），有些会加松子"
     },
     "where": {
       "en": "A jjimjilbang, the Korean sauna",
-      "ko": "찜질방"
+      "ko": "찜질방",
+      "ja": "チムジルバン（韓国式サウナ）",
+      "zh": "汗蒸幕"
     }
   },
   "sections": [
     {
       "h": {
         "en": "How does rice become a drink?",
-        "ko": "밥이 어떻게 음료가 될까요?"
+        "ko": "밥이 어떻게 음료가 될까요?",
+        "ja": "ご飯がどうして飲みものに？",
+        "zh": "米饭怎么变成饮料？"
       },
       "p": [
         {
           "en": "It starts with barley. The grain sprouts, dries and becomes malt. When malt meets cooked rice in warm water, it slowly turns the starch into sugar, and the grains float up.",
-          "ko": "시작은 보리예요. 보리가 싹을 틔우고 마르면 엿기름이 돼요. 엿기름이 따뜻한 물에서 밥을 만나면 전분이 천천히 당으로 바뀌고, 밥알이 하나둘 떠올라요."
+          "ko": "시작은 보리예요. 보리가 싹을 틔우고 마르면 엿기름이 돼요. 엿기름이 따뜻한 물에서 밥을 만나면 전분이 천천히 당으로 바뀌고, 밥알이 하나둘 떠올라요.",
+          "ja": "はじまりは大麦です。芽を出した大麦を乾かすと麦芽になります。温かいお湯の中で麦芽とご飯が出会うと、でんぷんがゆっくり糖に変わり、ご飯粒が浮かんできます。",
+          "zh": "一切从大麦开始。大麦发芽、晒干，就成了麦芽。麦芽在温水里遇到米饭，淀粉会慢慢变成糖，米粒也一颗颗浮上来。"
         },
         {
           "en": "People once kept the pot warm on a heated floor under a blanket. Today many homes use a rice cooker, and every family does it a little differently.",
-          "ko": "옛날에는 따뜻한 아랫목에 이불을 덮어 두었고, 요즘은 밥솥을 많이 써요. 집집마다 방식은 조금씩 달라요."
+          "ko": "옛날에는 따뜻한 아랫목에 이불을 덮어 두었고, 요즘은 밥솥을 많이 써요. 집집마다 방식은 조금씩 달라요.",
+          "ja": "昔はオンドルの温かい床に置き、布団をかけて保温しました。今は炊飯器を使う家庭が多く、作り方は家ごとに少しずつ違います。",
+          "zh": "从前人们把锅放在温热的地炕上，再盖上被子保温。现在很多家庭用电饭锅，每家的做法都有一点不同。"
         }
       ]
     },
     {
       "h": {
         "en": "Why do Koreans drink it in a sauna?",
-        "ko": "왜 찜질방에서 식혜를 마실까요?"
+        "ko": "왜 찜질방에서 식혜를 마실까요?",
+        "ja": "どうしてチムジルバンで飲むの？",
+        "zh": "为什么要在汗蒸幕里喝？"
       },
       "p": [
         {
           "en": "A jjimjilbang is a Korean sauna where people sweat, nap and snack for hours. Stepping out of the hot room to a big jug of icy sikhye is half the fun. Roasted eggs usually come along.",
-          "ko": "뜨거운 방에서 땀을 흘리고 나와 살얼음 낀 식혜를 마시는 순간이 찜질방의 재미예요. 옆에는 보통 맥반석 달걀이 있죠."
+          "ko": "뜨거운 방에서 땀을 흘리고 나와 살얼음 낀 식혜를 마시는 순간이 찜질방의 재미예요. 옆에는 보통 맥반석 달걀이 있죠.",
+          "ja": "チムジルバンは、汗をかいて、昼寝をして、おやつを食べて過ごす韓国式サウナ。熱い部屋を出て飲む、しゃりしゃりに冷えたシッケは格別です。お供は焼き卵が定番。",
+          "zh": "汗蒸幕里可以出汗、打盹、吃零食，一待就是几个小时。从高温房出来，喝上一大杯带冰沙的甜米露，是最大的乐趣。旁边通常少不了烤鸡蛋。"
         },
         {
           "en": "It was not always a summer thing. Sikhye was originally a drink for the cold winter months, and it is still shared on holidays after a big meal.",
-          "ko": "원래 식혜는 추운 겨울에 즐기던 음료였어요. 지금도 명절에 푸짐하게 먹고 나면 식혜를 나눠 마셔요."
+          "ko": "원래 식혜는 추운 겨울에 즐기던 음료였어요. 지금도 명절에 푸짐하게 먹고 나면 식혜를 나눠 마셔요.",
+          "ja": "実はもともと寒い冬の飲みものでした。今も名節のごちそうのあと、みんなで分け合って飲みます。",
+          "zh": "其实它原本是寒冬里的饮料。直到今天，过节吃完大餐后，大家还是会一起分着喝。"
         }
       ]
     },
     {
       "h": {
         "en": "What should you eat with it?",
-        "ko": "무엇과 함께 먹을까요?"
+        "ko": "무엇과 함께 먹을까요?",
+        "ja": "何と一緒に食べる？",
+        "zh": "配什么吃？"
       },
       "p": [
         {
           "en": "Try yakgwa (soft honey cookies), songpyeon (half-moon rice cakes), yugwa (crispy puffs that melt), hotteok (hot pancakes with melted sugar) or roasted eggs.",
-          "ko": "약과, 송편, 유과, 호떡, 그리고 맥반석 달걀을 추천해요."
+          "ko": "약과, 송편, 유과, 호떡, 그리고 맥반석 달걀을 추천해요.",
+          "ja": "ヤックァ（はちみつ風味の揚げ菓子）、ソンピョン（半月形のお餅）、ユグァ（口でとけるおこし）、ホットク（黒糖入りの焼き菓子）、そして焼き卵がおすすめです。",
+          "zh": "推荐药果（蜂蜜油蜜饼）、松饼（半月形米糕）、油果（入口即化的米菓）、糖饼（热乎乎的流心煎饼），还有烤鸡蛋。"
         }
       ]
     },
     {
       "h": {
         "en": "Are there other kinds?",
-        "ko": "다른 식혜도 있나요?"
+        "ko": "다른 식혜도 있나요?",
+        "ja": "ほかの種類もある？",
+        "zh": "还有别的种类吗？"
       },
       "p": [
         {
           "en": "Some homes add pumpkin for a golden hobak-sikhye. Andong, a city in the southeast, has a red version with chili, radish and ginger that surprises most first-timers.",
-          "ko": "호박을 넣으면 노란 호박식혜가 돼요. 안동식혜는 고춧가루와 무, 생강이 들어가 붉고 매콤해서 처음 보면 깜짝 놀라요."
+          "ko": "호박을 넣으면 노란 호박식혜가 돼요. 안동식혜는 고춧가루와 무, 생강이 들어가 붉고 매콤해서 처음 보면 깜짝 놀라요.",
+          "ja": "かぼちゃを入れた黄金色のホバクシッケがあります。韓国南東部の町アンドン（安東）のシッケは、唐辛子と大根としょうが入り。赤くてピリッと辛く、初めて見る人はびっくりします。",
+          "zh": "加入南瓜，就成了金黄色的南瓜甜米露。韩国东南部的安东还有一种红色的，里面有辣椒粉、萝卜和生姜，第一次见到的人都会吓一跳。"
         }
       ]
     }
@@ -114,5 +152,6 @@
     "author": "by gliuoo",
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
-  }
+  },
+  "say_ja": "シッケ"
 }

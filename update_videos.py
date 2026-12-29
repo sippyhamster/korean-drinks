@@ -2,7 +2,7 @@
 """유튜브 채널의 새 영상을 data/videos.json 에 반영합니다. GitHub가 30분마다 실행합니다.
 
 - 음료 분류: 제목을 먼저 보고, 없으면 설명에서 가장 먼저 나온 음료 이름을 씁니다.
-- 한글 제목: 영상 설명에  KR: 한글 제목  줄이 있으면 한국어 페이지에 그 제목을 씁니다.
+- 언어별 제목: 영상 설명에  KR: 한글 제목 / JP: 일본어 제목 / CN: 중국어 제목  줄이 있으면 그 언어 페이지에 씁니다.
 - 유튜브에서 삭제하거나 비공개로 돌린 최근 영상은 목록에서도 뺍니다.
 - 채널에 접속하지 못하면 아무것도 바꾸지 않습니다.
 """
@@ -12,7 +12,8 @@ import xml.etree.ElementTree as ET
 ROOT = os.path.dirname(os.path.abspath(__file__))
 VIDEOS = os.path.join(ROOT, "data/videos.json")
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
-KR_LINE = re.compile(r"^\s*KR\s*[:：]\s*(.+?)\s*$", re.M | re.I)
+# 설명란의 "KR: 제목", "JP: 제목", "CN: 제목" 줄
+TITLE_LINE = {lang: re.compile(rf"^\s*{tag}\s*[:：]\s*(.+?)\s*$", re.M | re.I) for lang, tag in (("ko", "KR"), ("ja", "JP"), ("zh", "CN"))}
 
 
 def fetch(channel):
@@ -47,13 +48,14 @@ def classify(title, desc, drinks):
 def merge(videos, feed, drinks):
     known = {v["id"]: v for v in videos}
     for x in feed:
-        kr = KR_LINE.search(x["desc"])
         v = known.get(x["id"])
         if v is None:
             v = {"id": x["id"], "published": x["published"], "drink": classify(x["title"], x["desc"], drinks), "title": {"en": x["title"]}}
             known[x["id"]] = v
-        if kr:
-            v["title"]["ko"] = kr.group(1)
+        for lang, line in TITLE_LINE.items():
+            found = line.search(x["desc"])
+            if found:
+                v["title"][lang] = found.group(1)
     if feed:
         live, oldest = {x["id"] for x in feed}, min(x["published"] for x in feed)
         known = {k: v for k, v in known.items() if k in live or v["published"] < oldest}

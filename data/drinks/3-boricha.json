@@ -2,7 +2,9 @@
   "id": "boricha",
   "name": {
     "en": "Bori-cha",
-    "ko": "보리차"
+    "ko": "보리차",
+    "ja": "ポリ茶",
+    "zh": "大麦茶"
   },
   "hangul": "보리차",
   "say": "Boricha",
@@ -15,84 +17,116 @@
   "playlist": "",
   "kind": {
     "en": "Roasted barley tea",
-    "ko": "구수한 볶은 보리차"
+    "ko": "구수한 볶은 보리차",
+    "ja": "香ばしい韓国の麦茶",
+    "zh": "香醇的烘焙大麦茶"
   },
   "meta": {
     "en": "Bori-cha (보리차) is the roasted barley tea many Koreans drink instead of water. What it tastes like, hot or cold, and how to ask for it in Korean.",
-    "ko": "보리차는 많은 한국 가정과 식당에서 물 대신 마시는 구수한 차예요. 맛과 마시는 법, 옥수수차와의 관계까지 알아보세요."
+    "ko": "보리차는 많은 한국 가정과 식당에서 물 대신 마시는 구수한 차예요. 맛과 마시는 법, 옥수수차와의 관계까지 알아보세요.",
+    "ja": "ポリ茶（보리차）は、韓国の多くの家庭や食堂で水代わりに飲まれている麦茶。味わい、冬の飲み方、韓国語での頼み方を紹介します。",
+    "zh": "大麦茶（보리차）是许多韩国家庭和餐馆用来代替白开水的日常茶饮。它是什么味道，冷热怎么喝，用韩语怎么点，这里都有。"
   },
   "lead": {
     "en": "The drink many Koreans grew up with instead of water. Toasty, gentle and never sweet.",
-    "ko": "물 대신 마시며 자란 사람이 많은 음료예요. 달지 않고 구수하고 순해요."
+    "ko": "물 대신 마시며 자란 사람이 많은 음료예요. 달지 않고 구수하고 순해요.",
+    "ja": "水の代わりに飲んで育った人も多い、韓国の日常の味。甘くなく、香ばしくてやさしい一杯です。",
+    "zh": "很多韩国人从小把它当水喝。不甜，带着烘烤的麦香，口感温和。"
   },
   "facts": {
     "taste": {
       "en": "Toasty and nutty, no sugar",
-      "ko": "구수하고 고소해요, 설탕 없음"
+      "ko": "구수하고 고소해요, 설탕 없음",
+      "ja": "香ばしい、砂糖なし",
+      "zh": "麦香浓郁，不加糖"
     },
     "served": {
       "en": "Hot in winter, cold in summer",
-      "ko": "겨울엔 따뜻하게, 여름엔 차갑게"
+      "ko": "겨울엔 따뜻하게, 여름엔 차갑게",
+      "ja": "冬は温かく、夏は冷たく",
+      "zh": "冬天热饮，夏天冰饮"
     },
     "alcohol": {
       "en": "None",
-      "ko": "없어요"
+      "ko": "없어요",
+      "ja": "なし",
+      "zh": "无"
     },
     "allergens": {
       "en": "Barley, so not gluten-free",
-      "ko": "보리 (글루텐 주의)"
+      "ko": "보리 (글루텐 주의)",
+      "ja": "大麦（グルテンに注意）",
+      "zh": "大麦（注意麸质）"
     },
     "where": {
       "en": "A small family restaurant",
-      "ko": "동네 밥집"
+      "ko": "동네 밥집",
+      "ja": "町の小さな食堂",
+      "zh": "街边小餐馆"
     }
   },
   "sections": [
     {
       "h": {
         "en": "Why is the water brown?",
-        "ko": "물 색이 왜 갈색이에요?"
+        "ko": "물 색이 왜 갈색이에요?",
+        "ja": "お水が茶色いのはなぜ？",
+        "zh": "水为什么是棕色的？"
       },
       "p": [
         {
           "en": "If a restaurant in Korea hands you a bottle of light brown water, relax. It is probably bori-cha. Plenty of homes and restaurants serve it in place of plain water.",
-          "ko": "한국 식당에서 옅은 갈색 물이 나와도 놀라지 마세요. 아마 보리차일 거예요. 물 대신 보리차를 내는 집과 식당이 많거든요."
+          "ko": "한국 식당에서 옅은 갈색 물이 나와도 놀라지 마세요. 아마 보리차일 거예요. 물 대신 보리차를 내는 집과 식당이 많거든요.",
+          "ja": "韓国の食堂でうすい茶色のお水が出てきたら、たぶんポリ茶です。水の代わりに出してくれる家庭やお店がたくさんあります。",
+          "zh": "在韩国餐馆里，如果端上来的水是浅棕色的，别担心，那多半是大麦茶。很多家庭和餐馆都用它代替白开水。"
         }
       ]
     },
     {
       "h": {
         "en": "What does it taste like?",
-        "ko": "어떤 맛일까요?"
+        "ko": "어떤 맛일까요?",
+        "ja": "日本の麦茶と同じ？",
+        "zh": "是什么味道？"
       },
       "p": [
         {
           "en": "Think of the crust of good toast, in a glass. The barley is roasted until dark, then steeped. There is a tiny bitter edge, which is why it is often blended with roasted corn for a softer, sweeter cup.",
-          "ko": "잘 구운 빵 껍질을 물에 담은 듯한 맛이에요. 보리를 진하게 볶아 우려요. 끝맛이 살짝 쌉싸름해서 볶은 옥수수를 섞어 더 부드럽게 마시기도 해요."
+          "ko": "잘 구운 빵 껍질을 물에 담은 듯한 맛이에요. 보리를 진하게 볶아 우려요. 끝맛이 살짝 쌉싸름해서 볶은 옥수수를 섞어 더 부드럽게 마시기도 해요.",
+          "ja": "大麦を焙煎して煮出す、麦茶の仲間です。日本では夏の印象が強いですが、韓国では冬に温かくして飲むのも定番。焙煎したとうもろこしを混ぜて、よりまろやかに楽しむこともあります。",
+          "zh": "有点像烤得刚刚好的面包皮的香味。大麦炒到深色后再冲泡，尾韵微微带苦，所以也常和炒玉米混在一起，喝起来更柔和。"
         }
       ]
     },
     {
       "h": {
         "en": "Is it real tea?",
-        "ko": "진짜 차인가요?"
+        "ko": "진짜 차인가요?",
+        "ja": "お茶の葉は入っている？",
+        "zh": "它算真正的茶吗？"
       },
       "p": [
         {
           "en": "Not strictly. There are no tea leaves, only grain, so there is no caffeine. That is why it is an all-day drink for the whole family.",
-          "ko": "엄밀히 말하면 찻잎이 없는 곡물차예요. 그래서 카페인이 없고, 온 가족이 하루 종일 마실 수 있어요."
+          "ko": "엄밀히 말하면 찻잎이 없는 곡물차예요. 그래서 카페인이 없고, 온 가족이 하루 종일 마실 수 있어요.",
+          "ja": "入っていません。穀物だけのお茶なのでカフェインがなく、家族みんなで一日中飲めます。",
+          "zh": "严格来说不算。里面没有茶叶，只有谷物，所以不含咖啡因，全家人整天都能喝。"
         }
       ]
     },
     {
       "h": {
         "en": "Can you take it home?",
-        "ko": "선물로 사 갈 수 있나요?"
+        "ko": "선물로 사 갈 수 있나요?",
+        "ja": "おみやげに買える？",
+        "zh": "可以买回家吗？"
       },
       "p": [
         {
           "en": "Yes, and it is one of the easiest things to pack. Look for tea bags in any supermarket. Bottled bori-cha is easy to find too.",
-          "ko": "그럼요. 마트에서 티백을 사면 가볍고 챙기기도 쉬워요. 병에 든 보리차도 쉽게 찾을 수 있어요."
+          "ko": "그럼요. 마트에서 티백을 사면 가볍고 챙기기도 쉬워요. 병에 든 보리차도 쉽게 찾을 수 있어요.",
+          "ja": "もちろん。スーパーのティーバッグなら軽くて持ち帰りやすいです。ペットボトル入りもすぐに見つかります。",
+          "zh": "当然可以。超市里的茶包又轻又好带，瓶装的也很容易找到。"
         }
       ]
     }
@@ -116,5 +150,6 @@
     "author": "국립국어원 (National Institute of Korean Language)",
     "license": "CC BY-SA 2.0 KR",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/"
-  }
+  },
+  "say_ja": "ポリチャ"
 }

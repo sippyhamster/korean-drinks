@@ -42,7 +42,7 @@ UI = {
         "soon_h": "The {} videos are coming soon", "soon_p": "Subscribe and you will see them first.",
         "next": "Next drink", "sources": "Where we checked", "credits": "Photo credits", "home": "All drinks",
         "guide": "{} ({}): what it is and how to order it | Sippy Hamster", "say": "Say it like this",
-        "adult": "Contains alcohol. For adults only.", "skip": "Skip to content", "other": "한국어",
+        "adult": "Contains alcohol. For adults only.", "skip": "Skip to content",
         "credits_p": "The photos below were cropped, and the sikhye and makgeolli photos were also colour-adjusted. Edited versions of the Creative Commons photos are shared under the same licences. Video thumbnails are from our own channel; photo credits for each video are in its YouTube description.",
         "contact": "Work with us",
     },
@@ -63,13 +63,21 @@ UI = {
         "soon_h": "{} 영상, 곧 만나요", "soon_p": "구독하면 가장 먼저 볼 수 있어요.",
         "next": "다음 음료", "sources": "참고한 자료", "credits": "사진 출처", "home": "음료 전체",
         "guide": "{0}는 어떤 음료일까? 맛과 이야기, 주문법 | Sippy Hamster", "say": "이렇게 말해요",
-        "adult": "알코올이 들어 있어요. 성인만 마실 수 있어요.", "skip": "본문으로 건너뛰기", "other": "English",
+        "adult": "알코올이 들어 있어요. 성인만 마실 수 있어요.", "skip": "본문으로 건너뛰기",
         "credits_p": "아래 사진은 알맞게 잘라 썼고, 식혜와 막걸리 사진은 색도 보정했어요. 크리에이티브 커먼즈 사진의 편집본에는 원본과 같은 라이선스가 적용돼요. 영상 썸네일은 저희 채널의 것이고, 영상에 쓴 사진의 출처는 각 유튜브 설명란에 있어요.",
         "contact": "협업 문의",
     },
 }
+UI.update(load("data/ui_more.json"))  # 일본어, 중국어
+# (코드, 메뉴에 보이는 이름, html 언어 태그, 폴더)
+LANGS = [("en", "English", "en", ""), ("ko", "한국어", "ko", "ko/"), ("ja", "日本語", "ja", "ja/"), ("zh", "简体中文", "zh-Hans", "zh/")]
+TAG = {c: t for c, _, t, _ in LANGS}
 KO_NUM = ["하나", "두 개", "세 개"]
-RO_NUM = ["hana", "du gae", "se gae"]
+RO_NUM = {"en": ["hana", "du gae", "se gae"], "ja": ["ハナ", "トゥ ゲ", "セ ゲ"]}
+JUSEYO = {"en": "juseyo", "ja": "ジュセヨ"}
+ro_num = lambda lang: RO_NUM.get(lang, RO_NUM["en"])
+juseyo = lambda lang: JUSEYO.get(lang, JUSEYO["en"])
+say = lambda d, lang: d.get("say_" + lang, d["say"])
 
 
 def clean(title):
@@ -96,13 +104,15 @@ def photo(d, up, cls="", eager=False):
 def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None):
     u = UI[lang]
     up = "" if lang == "en" else "../"
-    other = ("ko/" if lang == "en" else "../") + slug
-    path = {"en": "" if slug == "index.html" else slug, "ko": "ko/" + ("" if slug == "index.html" else slug)}
+    page = "" if slug == "index.html" else slug
+    path = {c: folder + page for c, _, _, folder in LANGS}
+    menu = "".join(
+        f'<li><a href="{up}{folder}{slug}" hreflang="{t}" lang="{t}"{" aria-current=page" if c == lang else ""}>{n}</a></li>'
+        for c, n, t, folder in LANGS)
     seo = ""
     if SITE_URL:
         seo = (f'<link rel="canonical" href="{SITE_URL}/{path[lang]}">\n'
-               f'<link rel="alternate" hreflang="en" href="{SITE_URL}/{path["en"]}">\n'
-               f'<link rel="alternate" hreflang="ko" href="{SITE_URL}/{path["ko"]}">\n'
+               + "".join(f'<link rel="alternate" hreflang="{t}" href="{SITE_URL}/{path[c]}">\n' for c, _, t, _ in LANGS) +
                f'<link rel="alternate" hreflang="x-default" href="{SITE_URL}/{path["en"]}">\n'
                f'<meta property="og:url" content="{SITE_URL}/{path[lang]}">\n')
     img = f"{SITE_URL}/{image}" if SITE_URL else up + image
@@ -110,8 +120,9 @@ def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None):
     if ld:
         ldtag = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c") + "</script>\n"
     mail = f'<p class="contact">{u["contact"]} <a href="mailto:{e(SITE["email"])}">{e(SITE["email"])}</a></p>' if SITE.get("email") else ""
+    more_css = f'\n<link rel="stylesheet" href="{up}assets/fonts-{lang}.css">' if lang in ("ja", "zh") else ""
     return f'''<!DOCTYPE html>
-<html lang="{lang}">
+<html lang="{TAG[lang]}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -126,15 +137,15 @@ def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None):
 <meta name="twitter:card" content="summary_large_image">
 {seo}<link rel="icon" href="{up}assets/icon.png">
 <link rel="apple-touch-icon" href="{up}assets/icon.png">
-<link rel="stylesheet" href="{up}assets/style.css">
+<link rel="stylesheet" href="{up}assets/style.css">{more_css}
 {ldtag}</head>
 <body>
 <a class="skip" href="#main">{u["skip"]}</a>
 <header class="top">
   <a class="brand" href="index.html"><img src="{up}assets/sippy.jpg" alt="" width="40" height="40">Sippy Hamster</a>
   <nav>
-    <a class="lang" href="{other}" hreflang="{"ko" if lang == "en" else "en"}" lang="{"ko" if lang == "en" else "en"}">{u["other"]}</a>
-    <a class="btn small" href="{SUBSCRIBE}" target="_blank" rel="noopener">{u["subscribe"]}</a>
+    <details class="langs"><summary>{dict((c, n) for c, n, _, _ in LANGS)[lang]}</summary><ul>{menu}</ul></details>
+    <a class="btn small" href="{SUBSCRIBE}" target="_blank" rel="noopener">{u.get("subscribe_short", u["subscribe"])}</a>
   </nav>
 </header>
 <main id="main">
@@ -160,10 +171,10 @@ def order_widget(lang):
     u = UI[lang]
     d0 = DRINKS[0]
     drinks = "".join(
-        f'<label><input type="radio" name="drink" value="{e(d["hangul"])}" data-say="{e(d["say"])}" data-name="{e(d["name"][lang].lower())}"{" checked" if i == 0 else ""}><span>{e(d["name"][lang])}</span></label>'
+        f'<label><input type="radio" name="drink" value="{e(d["hangul"])}" data-say="{e(say(d, lang))}" data-name="{e(d["name"][lang].lower())}"{" checked" if i == 0 else ""}><span>{e(d["name"][lang])}</span></label>'
         for i, d in enumerate(DRINKS))
     nums = "".join(
-        f'<label><input type="radio" name="num" value="{KO_NUM[i]}" data-say="{RO_NUM[i]}" data-name="{n}"{" checked" if i == 0 else ""}><span>{n}</span></label>'
+        f'<label><input type="radio" name="num" value="{KO_NUM[i]}" data-say="{ro_num(lang)[i]}" data-name="{n}"{" checked" if i == 0 else ""}><span>{n}</span></label>'
         for i, n in enumerate(u["nums"]))
     meaning = u["please"].format(n=u["nums"][0], d=d0["name"][lang].lower())
     return f'''<section class="order" aria-labelledby="order-h">
@@ -171,14 +182,14 @@ def order_widget(lang):
     <div class="order-pick">
       <h2 id="order-h">{u["order_h"]}</h2>
       <p>{u["order_p"]}</p>
-      <form id="order" data-please="{e(u["please"])}">
+      <form id="order" data-please="{e(u["please"])}" data-juseyo="{juseyo(lang)}">
         <fieldset><legend>{u["drink"]}</legend><div class="chips">{drinks}</div></fieldset>
         <fieldset><legend>{u["many"]}</legend><div class="chips">{nums}</div></fieldset>
       </form>
     </div>
     <div class="bubble">
       <p aria-live="polite"><span class="ko" lang="ko" id="o-ko">{d0["hangul"]} 하나 주세요!</span>
-      <span class="ro" id="o-ro">{d0["say"]} hana juseyo</span>
+      <span class="ro" id="o-ro">{say(d0, lang)} {ro_num(lang)[0]} {juseyo(lang)}</span>
       <span class="mean" id="o-mean">{e(meaning)}</span></p>
       <p class="actions"><button class="btn small dark" type="button" id="o-play" hidden>{u["listen"]}</button>
       <button class="btn small ghost" type="button" id="o-copy" data-done="{u["copied"]}" hidden>{u["copy"]}</button></p>
@@ -255,9 +266,9 @@ def drink_page(d, i, lang):
     src = "".join(f'<li><a href="{e(h)}" target="_blank" rel="noopener">{e(t)}</a></li>' for t, h in d["sources"])
     nxt = DRINKS[(i + 1) % len(DRINKS)]
     adult = f'<p class="adult">{u["adult"]}</p>' if d.get("adult") else ""
-    second = f'<span class="stick sun" lang="ko">{d["hangul"]}</span>' if lang == "en" else ""
+    second = f'<span class="stick sun" lang="ko">{d["hangul"]}</span>' if lang != "ko" else ""
     first = f'<span class="stick{" sun" if lang == "ko" else ""}">{e(name)}</span>'
-    ro = f'<span class="ro">{e(d["say"])} juseyo</span>'
+    ro = f'<span class="ro">{e(say(d, lang))} {juseyo(lang)}</span>'
     body = f'''<section class="hero drink">
   <div class="wrap">
     <div class="hero-copy">
@@ -275,8 +286,8 @@ def drink_page(d, i, lang):
   <section class="sources"><h2>{u["sources"]}</h2><ul>{src}</ul></section>
   <a class="next" href="{nxt["id"]}.html">{photo(nxt, up)}<span>{u["next"]}<b>{e(nxt["name"][lang])}</b></span></a>
 </div>'''
-    ld = {"@context": "https://schema.org", "@type": "Article", "headline": f'{name} ({d["hangul"]})' if lang == "en" else name,
-          "description": d["meta"][lang], "inLanguage": lang, "author": {"@type": "Organization", "name": "Sippy Hamster", "url": YT}}
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": f'{name} ({d["hangul"]})' if lang != "ko" else name,
+          "description": d["meta"][lang], "inLanguage": TAG[lang], "author": {"@type": "Organization", "name": "Sippy Hamster", "url": YT}}
     if SITE_URL:
         ld["image"] = f'{SITE_URL}/assets/photos/{d["id"]}.jpg'
     return layout(lang, d["id"] + ".html", u["guide"].format(name, d["hangul"]), d["meta"][lang], body, ld=ld)
@@ -302,10 +313,11 @@ def fresh(text):
 
 def main():
     shutil.rmtree(OUT, ignore_errors=True)
-    os.makedirs(os.path.join(OUT, "ko"))
+    for _, _, _, folder in LANGS:
+        os.makedirs(os.path.join(OUT, folder), exist_ok=True)
     shutil.copytree(os.path.join(ROOT, "assets"), os.path.join(OUT, "assets"))
     pages = []
-    for lang, folder in (("en", ""), ("ko", "ko/")):
+    for lang, _, _, folder in LANGS:
         made = {"index.html": home(lang), "credits.html": credits(lang)}
         for i, d in enumerate(DRINKS):
             made[d["id"] + ".html"] = drink_page(d, i, lang)
