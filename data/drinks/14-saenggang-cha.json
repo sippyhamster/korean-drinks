@@ -1,0 +1,149 @@
+{
+  "id": "saenggang-cha",
+  "name": {
+    "en": "Saenggang-cha",
+    "ko": "생강차",
+    "ja": "センガン茶（生姜茶）",
+    "zh": "生姜茶",
+    "zht": "生薑茶"
+  },
+  "hangul": "생강차",
+  "say": "Saenggang-cha",
+  "say_ja": "センガンチャ",
+  "keywords": [
+    "saenggang",
+    "ginger tea",
+    "생강차"
+  ],
+  "playlist": "",
+  "kind": {
+    "en": "Ginger tea",
+    "ko": "알싸하고 달콤한 생강 차",
+    "ja": "ぴりっと甘い生姜のお茶",
+    "zh": "又辣又甜的热姜茶",
+    "zht": "又辣又甜的熱薑茶"
+  },
+  "meta": {
+    "en": "Saenggang-cha (생강차): Ginger tea. Spicy, sweet and warm all the way down. The cup many Koreans reach for when the wind turns cold.",
+    "ko": "생강차, 알싸하고 달콤한 생강 차. 알싸하고 달고, 목을 타고 내려가며 따뜻해져요. 찬 바람이 불면 가장 먼저 생각나는 차예요.",
+    "ja": "センガン茶（生姜茶）、ぴりっと甘い生姜のお茶。ぴりっとして、甘くて、のどの奥まで温かい。冷たい風が吹くと、まず思い出す一杯です。",
+    "zh": "生姜茶（생강차），又辣又甜的热姜茶。辛辣、香甜，一路暖到喉咙深处。冷风一吹，很多韩国人最先想到的就是它。",
+    "zht": "生薑茶（생강차），又辣又甜的熱薑茶。辛辣、香甜，一路暖到喉嚨深處。冷風一吹，很多韓國人最先想到的就是它。"
+  },
+  "lead": {
+    "en": "Spicy, sweet and warm all the way down. The cup many Koreans reach for when the wind turns cold.",
+    "ko": "알싸하고 달고, 목을 타고 내려가며 따뜻해져요. 찬 바람이 불면 가장 먼저 생각나는 차예요.",
+    "ja": "ぴりっとして、甘くて、のどの奥まで温かい。冷たい風が吹くと、まず思い出す一杯です。",
+    "zh": "辛辣、香甜，一路暖到喉咙深处。冷风一吹，很多韩国人最先想到的就是它。",
+    "zht": "辛辣、香甜，一路暖到喉嚨深處。冷風一吹，很多韓國人最先想到的就是它。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Spicy ginger, honey sweet",
+      "ko": "알싸한 생강 맛에 꿀 같은 단맛",
+      "ja": "ぴりっとした生姜、はちみつの甘さ",
+      "zh": "姜的辛辣，加上蜂蜜般的甜",
+      "zht": "薑的辛辣，加上蜂蜜般的甜"
+    },
+    "served": {
+      "en": "Hot",
+      "ko": "뜨겁게",
+      "ja": "熱々で",
+      "zh": "热饮",
+      "zht": "熱飲"
+    },
+    "alcohol": {
+      "en": "None",
+      "ko": "없어요",
+      "ja": "なし",
+      "zh": "无",
+      "zht": "無"
+    },
+    "allergens": {
+      "en": "Some cups have pine nuts or honey",
+      "ko": "잣이나 꿀을 넣기도 해요",
+      "ja": "松の実やはちみつ入りもある",
+      "zh": "有些会加松子或蜂蜜",
+      "zht": "有些會加松子或蜂蜜"
+    },
+    "where": {
+      "en": "A cafe, a teahouse or a supermarket",
+      "ko": "카페, 찻집, 마트",
+      "ja": "カフェ、茶屋、スーパー",
+      "zh": "咖啡馆、茶馆或超市",
+      "zht": "咖啡館、茶館或超市"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "Why does it come in a jar?",
+        "ko": "왜 병에 들어 있어요?",
+        "ja": "どうしてびん詰めなの？",
+        "zh": "为什么装在罐子里？",
+        "zht": "為什麼裝在罐子裡？"
+      },
+      "p": [
+        {
+          "en": "Thin slices of ginger are kept in honey or sugar until they turn into a thick syrup. A spoonful in hot water is all it takes, so many homes keep a jar in the fridge all winter.",
+          "ko": "얇게 썬 생강을 꿀이나 설탕에 재워 두면 걸쭉한 생강청이 돼요. 뜨거운 물에 한 숟갈이면 충분해서, 겨울 내내 냉장고에 한 병 두는 집이 많아요.",
+          "ja": "薄切りの生姜をはちみつや砂糖に漬けておくと、とろりとしたシロップになります。お湯にひとさじ溶かすだけなので、冬のあいだ冷蔵庫に置いている家庭も多いです。",
+          "zh": "把姜切成薄片，用蜂蜜或糖腌着，就会变成浓浓的姜糖浆。舀一勺加热水就能喝，所以很多家庭整个冬天都在冰箱里放一罐。",
+          "zht": "把薑切成薄片，用蜂蜜或糖醃著，就會變成濃濃的薑糖漿。舀一匙加熱水就能喝，所以很多家庭整個冬天都在冰箱裡放一罐。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "How spicy is it?",
+        "ko": "많이 매워요?",
+        "ja": "とても辛い？",
+        "zh": "会很辣吗？",
+        "zht": "會很辣嗎？"
+      },
+      "p": [
+        {
+          "en": "Not chilli spicy. It is a slow warmth in your throat, softened by honey. The first sip surprises you and the second one feels like a blanket.",
+          "ko": "고추처럼 맵지는 않아요. 목에서 천천히 올라오는 따뜻함을 꿀이 부드럽게 감싸요. 첫 모금은 놀랍고, 두 번째 모금은 이불 같아요.",
+          "ja": "唐辛子の辛さではありません。のどからゆっくり上がってくる温かさを、はちみつがやさしく包みます。ひと口目はびっくり、ふた口目は毛布のようです。",
+          "zh": "不是辣椒那种辣，而是喉咙里慢慢升起的暖意，又被蜂蜜的甜包住。第一口会吓一跳，第二口就像盖上了毯子。",
+          "zht": "不是辣椒那種辣，而是喉嚨裡慢慢升起的暖意，又被蜂蜜的甜包住。第一口會嚇一跳，第二口就像蓋上了毯子。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Easy to take home",
+        "ko": "집에 가져가기 쉬워요",
+        "ja": "持ち帰りもかんたん",
+        "zh": "带回家很方便",
+        "zht": "帶回家很方便"
+      },
+      "p": [
+        {
+          "en": "Look for jars or little sticks in the tea aisle of any supermarket. Sticks are lighter and safer in a suitcase.",
+          "ko": "마트의 차 코너에서 병이나 스틱을 찾아보세요. 여행 가방에는 가볍고 샐 걱정 없는 스틱이 좋아요.",
+          "ja": "スーパーのお茶売り場で、びん入りかスティックを探してみてください。旅行かばんには、軽くてこぼれないスティックが便利です。",
+          "zh": "在超市的茶饮区找找罐装或条状冲剂。放行李箱的话，条装更轻，也不怕漏。",
+          "zht": "在超市的茶飲區找找罐裝或條狀沖劑。放行李箱的話，條裝更輕，也不怕漏。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Wikipedia: Ginger tea",
+      "https://en.wikipedia.org/wiki/Ginger_tea"
+    ],
+    [
+      "Wikipedia: Korean tea",
+      "https://en.wikipedia.org/wiki/Korean_tea"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Saenggang_cha,_Korean_tea.jpg",
+    "author": "Korea.net / KOCIS",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+}

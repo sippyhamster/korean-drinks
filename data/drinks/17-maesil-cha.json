@@ -1,0 +1,150 @@
+{
+  "id": "maesil-cha",
+  "name": {
+    "en": "Maesil-cha",
+    "ko": "매실차",
+    "ja": "メシル茶（梅茶）",
+    "zh": "青梅茶",
+    "zht": "青梅茶"
+  },
+  "hangul": "매실차",
+  "say": "Maesil-cha",
+  "say_ja": "メシルチャ",
+  "keywords": [
+    "maesil",
+    "green plum",
+    "plum tea",
+    "매실"
+  ],
+  "playlist": "",
+  "kind": {
+    "en": "Green plum tea",
+    "ko": "새콤달콤한 매실 차",
+    "ja": "甘ずっぱい青梅のお茶",
+    "zh": "酸甜的青梅茶",
+    "zht": "酸甜的青梅茶"
+  },
+  "meta": {
+    "en": "Maesil-cha (매실차): Green plum tea. Sweet, sour and clean. Many Koreans pour it after a heavy meal.",
+    "ko": "매실차, 새콤달콤한 매실 차. 달콤하고 새콤하고 깔끔해요. 든든하게 먹은 뒤에 찾는 사람이 많아요.",
+    "ja": "メシル茶（梅茶）、甘ずっぱい青梅のお茶。甘くて、すっぱくて、すっきり。しっかり食べたあとに飲む人が多いお茶です。",
+    "zh": "青梅茶（매실차），酸甜的青梅茶。又甜又酸，很清爽。很多韩国人在吃饱之后会喝一杯。",
+    "zht": "青梅茶（매실차），酸甜的青梅茶。又甜又酸，很清爽。很多韓國人在吃飽之後會喝一杯。"
+  },
+  "lead": {
+    "en": "Sweet, sour and clean. Many Koreans pour it after a heavy meal.",
+    "ko": "달콤하고 새콤하고 깔끔해요. 든든하게 먹은 뒤에 찾는 사람이 많아요.",
+    "ja": "甘くて、すっぱくて、すっきり。しっかり食べたあとに飲む人が多いお茶です。",
+    "zh": "又甜又酸，很清爽。很多韩国人在吃饱之后会喝一杯。",
+    "zht": "又甜又酸，很清爽。很多韓國人在吃飽之後會喝一杯。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Sweet and sour, like a soft lemonade",
+      "ko": "새콤달콤, 부드러운 레모네이드 같아요",
+      "ja": "甘ずっぱい、やさしいレモネードのよう",
+      "zh": "酸甜，像温柔的柠檬水",
+      "zht": "酸甜，像溫柔的檸檬水"
+    },
+    "served": {
+      "en": "Iced in summer, warm in winter",
+      "ko": "여름엔 차갑게, 겨울엔 따뜻하게",
+      "ja": "夏は冷たく、冬は温かく",
+      "zh": "夏天冰饮，冬天热饮",
+      "zht": "夏天冰飲，冬天熱飲"
+    },
+    "alcohol": {
+      "en": "None",
+      "ko": "없어요",
+      "ja": "なし",
+      "zh": "无",
+      "zht": "無"
+    },
+    "allergens": {
+      "en": "None typical",
+      "ko": "흔한 알레르기 재료는 없어요",
+      "ja": "とくになし",
+      "zh": "一般没有",
+      "zht": "一般沒有"
+    },
+    "where": {
+      "en": "A Korean barbecue restaurant or a cafe",
+      "ko": "고깃집이나 카페",
+      "ja": "焼肉店やカフェ",
+      "zh": "韩式烤肉店或咖啡馆",
+      "zht": "韓式烤肉店或咖啡館"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "Plums you don’t bite",
+        "ko": "그냥은 못 먹는 열매",
+        "ja": "そのままでは食べない実",
+        "zh": "不能直接啃的果子",
+        "zht": "不能直接啃的果子"
+      },
+      "p": [
+        {
+          "en": "Green plums are far too sour to snack on. In early summer they are layered with sugar in big jars, and after a few months the juice becomes a golden syrup.",
+          "ko": "초록 매실은 너무 시어서 간식으로 먹기 어려워요. 초여름에 설탕과 켜켜이 담아 두면, 몇 달 뒤 황금빛 매실청이 돼요.",
+          "ja": "青梅はすっぱすぎて、おやつには向きません。初夏に砂糖と重ねてびんに詰め、数か月おくと黄金色のシロップになります。日本の梅シロップとよく似ています。",
+          "zh": "青梅太酸，不适合当零食吃。初夏时，人们把它和糖一层层装进大罐子，几个月后就变成金黄色的梅子糖浆。",
+          "zht": "青梅太酸，不適合當零食吃。初夏時，人們把它和糖一層層裝進大罐子，幾個月後就變成金黃色的梅子糖漿。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Why after a meal?",
+        "ko": "왜 밥 먹고 마셔요?",
+        "ja": "どうして食後に？",
+        "zh": "为什么饭后喝？",
+        "zht": "為什麼飯後喝？"
+      },
+      "p": [
+        {
+          "en": "It is the taste. After grilled meat, something sweet and sour feels like opening a window. Some restaurants hand you a small glass on the way out.",
+          "ko": "맛 때문이에요. 고기를 구워 먹은 뒤의 새콤달콤한 한 모금은 창문을 여는 느낌이에요. 나갈 때 작은 잔에 담아 주는 식당도 있어요.",
+          "ja": "味のおかげです。焼肉のあとの甘ずっぱいひと口は、窓を開けたような気分。帰りぎわに、小さなカップで出してくれるお店もあります。",
+          "zh": "因为味道。吃完烤肉，来一口酸酸甜甜的，就像打开了一扇窗。有些餐厅会在客人离开时递上一小杯。",
+          "zht": "因為味道。吃完烤肉，來一口酸酸甜甜的，就像打開了一扇窗。有些餐廳會在客人離開時遞上一小杯。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "It hides in the kitchen too",
+        "ko": "부엌에도 숨어 있어요",
+        "ja": "台所にもかくれています",
+        "zh": "它也藏在厨房里",
+        "zht": "它也藏在廚房裡"
+      },
+      "p": [
+        {
+          "en": "The same syrup sweetens sauces, salads and marinades. You may have tasted maesil in Korea already without knowing it.",
+          "ko": "같은 매실청으로 양념과 샐러드, 고기 재움장에 단맛을 내요. 한국에서 이미 모르고 매실을 맛보았을지도 몰라요.",
+          "ja": "同じシロップで、たれやサラダ、お肉の下味に甘みをつけます。韓国で、気づかないうちにもう梅を味わっているかもしれません。",
+          "zh": "同样的糖浆也用来给酱料、凉拌菜和腌肉增加甜味。说不定你在韩国已经不知不觉尝过它了。",
+          "zht": "同樣的糖漿也用來給醬料、涼拌菜和醃肉增加甜味。說不定你在韓國已經不知不覺嘗過它了。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "VISITKOREA: Iced Green Plum Tea",
+      "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=181217"
+    ],
+    [
+      "Wikipedia: Maesil-cha",
+      "https://en.wikipedia.org/wiki/Maesil-cha"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Maesil-cha.jpg",
+    "author": "lazy fri13th",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "id": "gukhwa-cha",
+  "name": {
+    "en": "Gukhwa-cha",
+    "ko": "국화차",
+    "ja": "ククァ茶（菊花茶）",
+    "zh": "菊花茶",
+    "zht": "菊花茶"
+  },
+  "hangul": "국화차",
+  "say": "Gukhwa-cha",
+  "say_ja": "ククァチャ",
+  "keywords": [
+    "gukhwa",
+    "chrysanthemum",
+    "국화차"
+  ],
+  "playlist": "",
+  "kind": {
+    "en": "Chrysanthemum tea",
+    "ko": "가을 국화로 우린 차",
+    "ja": "秋の菊のお茶",
+    "zh": "秋菊泡的茶",
+    "zht": "秋菊泡的茶"
+  },
+  "meta": {
+    "en": "Gukhwa-cha (국화차): Chrysanthemum tea. Small dried flowers that open again in warm water. Watch first, then drink.",
+    "ko": "국화차, 가을 국화로 우린 차. 말린 작은 꽃이 따뜻한 물에서 다시 피어나요. 먼저 보고, 그다음에 마셔요.",
+    "ja": "ククァ茶（菊花茶）、秋の菊のお茶。乾いた小さな花が、お湯の中でもう一度咲きます。まず眺めて、それから飲みます。",
+    "zh": "菊花茶（국화차），秋菊泡的茶。小小的干花在热水里再次盛开。先看，再喝。",
+    "zht": "菊花茶（국화차），秋菊泡的茶。小小的乾花在熱水裡再次盛開。先看，再喝。"
+  },
+  "lead": {
+    "en": "Small dried flowers that open again in warm water. Watch first, then drink.",
+    "ko": "말린 작은 꽃이 따뜻한 물에서 다시 피어나요. 먼저 보고, 그다음에 마셔요.",
+    "ja": "乾いた小さな花が、お湯の中でもう一度咲きます。まず眺めて、それから飲みます。",
+    "zh": "小小的干花在热水里再次盛开。先看，再喝。",
+    "zht": "小小的乾花在熱水裡再次盛開。先看，再喝。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Light, floral, a touch bitter",
+      "ko": "가볍고 향긋하고 살짝 쌉싸름해요",
+      "ja": "軽やかで花の香り、少しほろ苦い",
+      "zh": "清淡花香，微微带苦",
+      "zht": "清淡花香，微微帶苦"
+    },
+    "served": {
+      "en": "Warm",
+      "ko": "따뜻하게",
+      "ja": "温かく",
+      "zh": "热饮",
+      "zht": "熱飲"
+    },
+    "alcohol": {
+      "en": "None",
+      "ko": "없어요",
+      "ja": "なし",
+      "zh": "无",
+      "zht": "無"
+    },
+    "allergens": {
+      "en": "Chrysanthemum (daisy family)",
+      "ko": "국화 (국화과 알레르기 주의)",
+      "ja": "菊（キク科アレルギーに注意）",
+      "zh": "菊花（菊科过敏者请注意）",
+      "zht": "菊花（菊科過敏者請注意）"
+    },
+    "where": {
+      "en": "A traditional teahouse",
+      "ko": "전통 찻집",
+      "ja": "伝統茶屋",
+      "zh": "传统茶馆",
+      "zht": "傳統茶館"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "The flower that waits for autumn",
+        "ko": "가을을 기다리는 꽃",
+        "ja": "秋を待つ花",
+        "zh": "等待秋天的花",
+        "zht": "等待秋天的花"
+      },
+      "p": [
+        {
+          "en": "Most flowers bloom when it is warm. Chrysanthemums wait for the cold. Joseon scholars admired that stubbornness and counted the flower among the four noble plants.",
+          "ko": "꽃은 대부분 따뜻할 때 피지만 국화는 추워질 때까지 기다려요. 조선의 선비들은 그 꿋꿋함을 좋아해 국화를 사군자의 하나로 꼽았어요.",
+          "ja": "多くの花は暖かい季節に咲きますが、菊は寒くなるまで待ちます。朝鮮時代の学者たちはその強さを愛し、「四君子」のひとつに数えました。",
+          "zh": "大多数花在温暖时开放，菊花却等到天冷。朝鲜时代的文人喜欢它的坚韧，把它列为“四君子”之一。",
+          "zht": "大多數花在溫暖時開放，菊花卻等到天冷。朝鮮時代的文人喜歡它的堅韌，把它列為「四君子」之一。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "A day for chrysanthemums",
+        "ko": "국화를 즐기던 날",
+        "ja": "菊を楽しむ日",
+        "zh": "属于菊花的日子",
+        "zht": "屬於菊花的日子"
+      },
+      "p": [
+        {
+          "en": "On the ninth day of the ninth lunar month, people climbed hills, ate chrysanthemum pancakes and drank chrysanthemum wine. The tea carries the same autumn scent without the alcohol.",
+          "ko": "음력 9월 9일 중양절에는 산에 오르고, 국화전을 먹고, 국화주를 마셨어요. 국화차에는 알코올 없이 같은 가을 향이 담겨 있어요.",
+          "ja": "旧暦の9月9日、重陽の節句には、山に登り、菊のチヂミを食べ、菊のお酒を飲みました。菊花茶は、お酒なしで同じ秋の香りを楽しめます。",
+          "zh": "农历九月初九重阳节，人们登山，吃菊花煎饼，喝菊花酒。菊花茶有同样的秋天香气，却不含酒精。",
+          "zht": "農曆九月初九重陽節，人們登山，吃菊花煎餅，喝菊花酒。菊花茶有同樣的秋天香氣，卻不含酒精。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "How do you drink it?",
+        "ko": "어떻게 마셔요?",
+        "ja": "どうやって飲む？",
+        "zh": "怎么喝？",
+        "zht": "怎麼喝？"
+      },
+      "p": [
+        {
+          "en": "Give the flowers a minute to open. If you order it in a glass pot, you get a small show for free. If you are allergic to ragweed or daisies, choose another tea.",
+          "ko": "꽃이 필 때까지 잠깐 기다려 주세요. 유리 주전자에 담아 주는 찻집이라면 작은 공연을 보는 셈이에요. 돼지풀이나 국화과 꽃에 알레르기가 있다면 다른 차를 고르세요.",
+          "ja": "花が開くまで少し待ちましょう。ガラスのポットで出してくれるお店なら、小さなショーのよう。ブタクサやキク科の花にアレルギーがある人は、ほかのお茶を選んでください。",
+          "zh": "先等一会儿，让花慢慢打开。如果茶馆用玻璃壶端上来，就像看了一场小小的表演。对豚草或菊科植物过敏的人，请换一种茶。",
+          "zht": "先等一會兒，讓花慢慢打開。如果茶館用玻璃壺端上來，就像看了一場小小的表演。對豚草或菊科植物過敏的人，請換一種茶。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Korea.net: Jungyangjeol",
+      "https://www.korea.net/NewsFocus/Culture/view?articleId=141992"
+    ],
+    [
+      "Wikipedia: Korean tea",
+      "https://en.wikipedia.org/wiki/Korean_tea"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Korean_chrysanthemum_tea-Gukhwacha-01.jpg",
+    "author": "by gliuoo",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+}

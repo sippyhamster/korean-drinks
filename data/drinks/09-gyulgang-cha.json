@@ -1,0 +1,151 @@
+{
+  "id": "gyulgang-cha",
+  "name": {
+    "en": "Gyulgang-cha",
+    "ko": "귤강차",
+    "ja": "キュルガン茶",
+    "zh": "橘姜茶",
+    "zht": "橘薑茶"
+  },
+  "hangul": "귤강차",
+  "say": "Gyulgang-cha",
+  "say_ja": "キュルガンチャ",
+  "keywords": [
+    "gyulgang",
+    "ganggyul",
+    "tangerine ginger",
+    "귤강차",
+    "강귤차"
+  ],
+  "playlist": "",
+  "kind": {
+    "en": "Tangerine ginger tea",
+    "ko": "귤껍질과 생강 차",
+    "ja": "みかんの皮と生姜のお茶",
+    "zh": "橘皮生姜茶",
+    "zht": "橘皮生薑茶"
+  },
+  "meta": {
+    "en": "Gyulgang-cha (귤강차): Tangerine ginger tea. Two winter smells in one cup: tangerine peel and ginger.",
+    "ko": "귤강차, 귤껍질과 생강 차. 겨울 냄새 두 가지가 한 잔에 담겼어요. 귤껍질과 생강이에요.",
+    "ja": "キュルガン茶、みかんの皮と生姜のお茶。冬の香りがふたつ、一杯に入っています。みかんの皮と生姜です。",
+    "zh": "橘姜茶（귤강차），橘皮生姜茶。一杯里装着两种冬天的味道：橘皮和生姜。",
+    "zht": "橘薑茶（귤강차），橘皮生薑茶。一杯裡裝著兩種冬天的味道：橘皮和生薑。"
+  },
+  "lead": {
+    "en": "Two winter smells in one cup: tangerine peel and ginger.",
+    "ko": "겨울 냄새 두 가지가 한 잔에 담겼어요. 귤껍질과 생강이에요.",
+    "ja": "冬の香りがふたつ、一杯に入っています。みかんの皮と生姜です。",
+    "zh": "一杯里装着两种冬天的味道：橘皮和生姜。",
+    "zht": "一杯裡裝著兩種冬天的味道：橘皮和生薑。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Citrus first, ginger warmth after",
+      "ko": "상큼한 귤 향 뒤에 생강의 따뜻함",
+      "ja": "さわやかな柑橘、あとから生姜",
+      "zh": "先是橘香，再是姜的暖意",
+      "zht": "先是橘香，再是薑的暖意"
+    },
+    "served": {
+      "en": "Warm",
+      "ko": "따뜻하게",
+      "ja": "温かく",
+      "zh": "热饮",
+      "zht": "熱飲"
+    },
+    "alcohol": {
+      "en": "None",
+      "ko": "없어요",
+      "ja": "なし",
+      "zh": "无",
+      "zht": "無"
+    },
+    "allergens": {
+      "en": "Citrus",
+      "ko": "귤",
+      "ja": "柑橘類",
+      "zh": "柑橘类",
+      "zht": "柑橘類"
+    },
+    "where": {
+      "en": "A traditional teahouse",
+      "ko": "전통 찻집",
+      "ja": "伝統茶屋",
+      "zh": "传统茶馆",
+      "zht": "傳統茶館"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "Don’t throw away the peel",
+        "ko": "귤껍질은 버리지 마세요",
+        "ja": "みかんの皮、捨てないで",
+        "zh": "橘子皮别扔",
+        "zht": "橘子皮別扔"
+      },
+      "p": [
+        {
+          "en": "In winter, Korean homes are full of tangerines. The peel is dried in a cool, airy spot and kept, then simmered with a few slices of ginger.",
+          "ko": "겨울이면 집집마다 귤이 가득하죠. 껍질을 바람이 잘 통하는 곳에서 말려 두었다가, 생강 몇 쪽과 함께 달여 마셔요.",
+          "ja": "冬になると、韓国の家はみかんでいっぱい。皮を風通しのよい場所で乾かしておき、生姜を数切れ入れて煮出します。",
+          "zh": "一到冬天，韩国家家户户都有很多橘子。人们把橘皮放在通风的地方晾干收好，想喝时加几片生姜一起煮。",
+          "zht": "一到冬天，韓國家家戶戶都有很多橘子。人們把橘皮放在通風的地方晾乾收好，想喝時加幾片生薑一起煮。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Why the odd name?",
+        "ko": "이름이 왜 귤강이에요?",
+        "ja": "名前の意味は？",
+        "zh": "名字是什么意思？",
+        "zht": "名字是什麼意思？"
+      },
+      "p": [
+        {
+          "en": "Gyul is tangerine and gang is ginger. Some people flip it and say ganggyul-cha. It is the same tea.",
+          "ko": "귤은 귤, 강은 생강이에요. 순서를 바꿔 강귤차라고도 부르는데 같은 차예요.",
+          "ja": "「キュル」はみかん、「ガン」は生姜のこと。順番を入れかえてカンギュル茶と呼ぶ人もいますが、同じお茶です。",
+          "zh": "“橘”是橘子，“姜”就是生姜。也有人反过来叫“姜橘茶”，其实是同一种茶。",
+          "zht": "「橘」是橘子，「薑」就是生薑。也有人反過來叫「薑橘茶」，其實是同一種茶。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "What does it taste like?",
+        "ko": "어떤 맛이에요?",
+        "ja": "どんな味？",
+        "zh": "喝起来怎么样？",
+        "zht": "喝起來怎麼樣？"
+      },
+      "p": [
+        {
+          "en": "Bright at first, then slowly warm. If ginger tea alone feels too strong, this is a gentler place to begin.",
+          "ko": "처음엔 상큼하고, 뒤로 갈수록 천천히 따뜻해져요. 생강차가 너무 맵다면 귤강차부터 시작해 보세요.",
+          "ja": "はじめはさわやかで、あとからじんわり温かくなります。生姜茶は少し辛い、という人は、まずこちらからどうぞ。",
+          "zh": "入口清新，然后慢慢暖起来。如果觉得生姜茶太辣，可以先从这一杯开始。",
+          "zht": "入口清新，然後慢慢暖起來。如果覺得生薑茶太辣，可以先從這一杯開始。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "한국민족문화대백과사전: 강귤차",
+      "https://encykorea.aks.ac.kr/Article/E0001005"
+    ],
+    [
+      "Wikipedia: Korean tea",
+      "https://en.wikipedia.org/wiki/Korean_tea"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Gyulgang_cha,_Korean_tea.jpg",
+    "author": "Korea.net / KOCIS",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+}

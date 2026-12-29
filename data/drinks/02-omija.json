@@ -1,0 +1,148 @@
+{
+  "id": "omija",
+  "name": {
+    "en": "Omija-hwachae",
+    "ko": "오미자화채",
+    "ja": "五味子ファチェ",
+    "zh": "五味子花菜",
+    "zht": "五味子花菜"
+  },
+  "hangul": "오미자화채",
+  "say": "Omija-hwachae",
+  "say_ja": "オミジャファチェ",
+  "keywords": [
+    "omija",
+    "오미자"
+  ],
+  "playlist": "",
+  "kind": {
+    "en": "Omija berry punch",
+    "ko": "오미자 우린 물에 띄운 배",
+    "ja": "五味子（オミジャ）の冷たいパンチ",
+    "zh": "五味子冷饮",
+    "zht": "五味子冷飲"
+  },
+  "meta": {
+    "en": "Omija-hwachae (오미자화채): Omija berry punch. A ruby-red punch with slices of pear floating on top. One sip is sour, sweet and a little salty all at once.",
+    "ko": "오미자화채, 오미자 우린 물에 띄운 배. 루비처럼 붉은 물에 배가 꽃처럼 떠 있어요. 한 모금에 신맛, 단맛, 짠맛이 차례로 찾아와요.",
+    "ja": "五味子ファチェ、五味子（オミジャ）の冷たいパンチ。ルビー色のお茶に、花のような梨が浮かびます。ひと口で、すっぱさ、甘さ、ほのかな塩気が順番にやってきます。",
+    "zh": "五味子花菜（오미자화채），五味子冷饮。像红宝石一样的茶汤，上面漂着花朵般的梨片。一口下去，酸、甜，还有一点点咸，依次出现。",
+    "zht": "五味子花菜（오미자화채），五味子冷飲。像紅寶石一樣的茶湯，上面漂著花朵般的梨片。一口下去，酸、甜，還有一點點鹹，依次出現。"
+  },
+  "lead": {
+    "en": "A ruby-red punch with slices of pear floating on top. One sip is sour, sweet and a little salty all at once.",
+    "ko": "루비처럼 붉은 물에 배가 꽃처럼 떠 있어요. 한 모금에 신맛, 단맛, 짠맛이 차례로 찾아와요.",
+    "ja": "ルビー色のお茶に、花のような梨が浮かびます。ひと口で、すっぱさ、甘さ、ほのかな塩気が順番にやってきます。",
+    "zh": "像红宝石一样的茶汤，上面漂着花朵般的梨片。一口下去，酸、甜，还有一点点咸，依次出现。",
+    "zht": "像紅寶石一樣的茶湯，上面漂著花朵般的梨片。一口下去，酸、甜，還有一點點鹹，依次出現。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Sour first, then sweet",
+      "ko": "새콤하고 달콤해요",
+      "ja": "まず酸味、あとから甘み",
+      "zh": "先酸后甜",
+      "zht": "先酸後甜"
+    },
+    "served": {
+      "en": "Cold",
+      "ko": "차갑게",
+      "ja": "冷たく",
+      "zh": "冷饮",
+      "zht": "冷飲"
+    },
+    "alcohol": {
+      "en": "None",
+      "ko": "없어요",
+      "ja": "なし",
+      "zh": "无",
+      "zht": "無"
+    },
+    "allergens": {
+      "en": "Often topped with pine nuts",
+      "ko": "잣을 띄우는 경우가 많아요",
+      "ja": "松の実を浮かべることが多い",
+      "zh": "常撒松子",
+      "zht": "常撒松子"
+    },
+    "where": {
+      "en": "A traditional teahouse",
+      "ko": "전통 찻집",
+      "ja": "伝統茶屋",
+      "zh": "传统茶馆",
+      "zht": "傳統茶館"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "One berry, five flavours",
+        "ko": "열매 하나에 다섯 가지 맛",
+        "ja": "ひと粒に五つの味",
+        "zh": "一颗果子，五种味道",
+        "zht": "一顆果子，五種味道"
+      },
+      "p": [
+        {
+          "en": "The name says it all. Omija means “five-flavour berry”: sour, sweet, salty, bitter and spicy. Most people meet the sour one first, and the others show up slowly.",
+          "ko": "이름에 답이 있어요. 오미자는 ‘다섯 가지 맛이 나는 열매’라는 뜻이에요. 신맛, 단맛, 짠맛, 쓴맛, 매운맛이요. 보통 신맛이 가장 먼저 오고, 나머지는 천천히 따라와요.",
+          "ja": "名前がそのまま答えです。五味子は「五つの味の実」という意味。酸味、甘み、塩味、苦み、辛みがあります。最初にくるのはたいてい酸味で、ほかの味はゆっくり追いかけてきます。",
+          "zh": "名字就是答案。五味子的意思是“有五种味道的果子”：酸、甜、咸、苦、辣。大多数人先尝到酸味，其他味道再慢慢跟上来。",
+          "zht": "名字就是答案。五味子的意思是「有五種味道的果子」：酸、甜、鹹、苦、辣。大多數人先嚐到酸味，其他味道再慢慢跟上來。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Why are there flowers in it?",
+        "ko": "왜 꽃이 떠 있어요?",
+        "ja": "どうして花が浮いているの？",
+        "zh": "为什么上面漂着花？",
+        "zht": "為什麼上面漂著花？"
+      },
+      "p": [
+        {
+          "en": "Hwachae is the Korean word for punches with fruit or petals floating in them. In spring it was azalea petals, and at other times pear cut into little flowers. It is a drink you look at before you sip.",
+          "ko": "화채는 과일이나 꽃잎을 띄운 음료를 말해요. 봄에는 진달래 꽃잎을, 다른 때는 배를 꽃 모양으로 띄웠어요. 마시기 전에 먼저 눈으로 즐기는 음료예요.",
+          "ja": "ファチェ（花菜）は、果物や花びらを浮かべた飲みもののこと。春はツツジの仲間の花びら、ほかの季節は花の形に切った梨を浮かべました。飲む前に、まず目で楽しみます。",
+          "zh": "“花菜”在韩语里指漂着水果或花瓣的饮料，和蔬菜没有关系。春天放杜鹃花瓣，其他季节放切成花形的梨。喝之前，先用眼睛欣赏。",
+          "zht": "「花菜」在韓語裡指漂著水果或花瓣的飲料，和蔬菜沒有關係。春天放杜鵑花瓣，其他季節放切成花形的梨。喝之前，先用眼睛欣賞。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "When do people drink it?",
+        "ko": "언제 마셔요?",
+        "ja": "いつ飲むの？",
+        "zh": "什么时候喝？",
+        "zht": "什麼時候喝？"
+      },
+      "p": [
+        {
+          "en": "From spring to autumn, and most of all in summer. In colder months the same berry turns up as a warm tea.",
+          "ko": "봄부터 가을까지, 그중에서도 여름에 많이 마셔요. 추운 날에는 같은 열매를 따뜻한 오미자차로 만나요.",
+          "ja": "春から秋まで、とくに夏によく飲みます。寒い日は、同じ実を温かい五味子茶で楽しみます。",
+          "zh": "从春天到秋天都有，夏天喝得最多。天冷的时候，同样的果子会变成一杯热热的五味子茶。",
+          "zht": "從春天到秋天都有，夏天喝得最多。天冷的時候，同樣的果子會變成一杯熱熱的五味子茶。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "한국민족문화대백과사전: 화채",
+      "https://encykorea.aks.ac.kr/Article/E0064885"
+    ],
+    [
+      "Wikipedia: Hwachae",
+      "https://en.wikipedia.org/wiki/Hwachae"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Omija_punch_07.jpg",
+    "author": "Korea.net / KOCIS (Jeon Han)",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+}

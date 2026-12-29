@@ -18,6 +18,7 @@ def load(path):
 
 SITE = load("data/site.json")
 VIDEOS = sorted(load("data/videos.json"), key=lambda v: v["published"], reverse=True)
+INTRO = load("data/intro.json")
 DRINKS = [load(p) for p in sorted(glob.glob(os.path.join(ROOT, "data/drinks/*.json")))]
 YT = f'https://www.youtube.com/@{SITE["youtube_handle"]}'
 SUBSCRIBE = YT + "?sub_confirmation=1"
@@ -27,7 +28,7 @@ e = lambda s: html.escape(str(s), quote=True)
 UI = {
     "en": {
         "home_title": "What do people drink in Korea? | Sippy Hamster",
-        "home_meta": "Meet Korean drinks in 30-second videos: sikhye, yuja-cha, bori-cha, makgeolli and more. What they taste like, what to eat with them and how to order them in Korean.",
+        "home_meta": "Meet {n} Korean drinks, from sikhye and omija punch to ssanghwa-cha and makgeolli. What they taste like, the story behind them and how to order them in Korean.",
         "h1a": "What do people", "h1b": "drink in Korea?",
         "lead": "Meet Korean drinks one at a time, in videos of about 30 seconds. Then come and taste them here.",
         "watch": "Watch on YouTube", "follow": "Follow on Instagram", "subscribe": "Subscribe",
@@ -45,10 +46,14 @@ UI = {
         "adult": "Contains alcohol. For adults only.", "skip": "Skip to content",
         "credits_p": "The photos below were cropped, and the sikhye and makgeolli photos were also colour-adjusted. Edited versions of the Creative Commons photos are shared under the same licences. Video thumbnails are from our own channel; photo credits for each video are in its YouTube description.",
         "contact": "Work with us",
+        "later_p": "Their videos are on the way. Tap a drink to read its story first.",
+        "intro": "Drinks of Korea, a one-minute tour", "sound": "Turn sound on", "more": "Show all {n} drinks",
+        "intro_h": "Intro video on the home page", "intro_p": "It uses the same photos as above, except for these. They were cropped and colour-adjusted, and one was enlarged with software.",
+        "music": "Music", "intro_lic": "The video is shared under {}.",
     },
     "ko": {
         "home_title": "한국에는 어떤 음료가 있을까? | Sippy Hamster",
-        "home_meta": "식혜, 유자차, 보리차, 막걸리까지. 한국 음료를 30초 안팎의 짧은 영상으로 만나 보세요. 맛과 이야기, 어울리는 음식, 주문하는 말까지 알려 드려요.",
+        "home_meta": "식혜, 오미자화채, 쌍화차, 막걸리까지 한국 음료 {n}가지를 만나 보세요. 맛과 이야기, 주문하는 말까지 알려 드려요.",
         "h1a": "한국에는 어떤", "h1b": "음료가 있을까?",
         "lead": "한국 음료를 30초 안팎의 영상으로 하나씩 만나 보세요. 그리고 직접 맛보러 오세요.",
         "watch": "유튜브에서 보기", "follow": "인스타그램 팔로우", "subscribe": "구독하기",
@@ -62,13 +67,21 @@ UI = {
         "videos_of": "짧은 영상으로 만나는 {}", "playlist": "{} 시리즈 이어 보기",
         "soon_h": "{} 영상, 곧 만나요", "soon_p": "구독하면 가장 먼저 볼 수 있어요.",
         "next": "다음 음료", "sources": "참고한 자료", "credits": "사진 출처", "home": "음료 전체",
-        "guide": "{0}는 어떤 음료일까? 맛과 이야기, 주문법 | Sippy Hamster", "say": "이렇게 말해요",
+        "guide": "{0}{2} 어떤 음료일까? 맛과 이야기, 주문법 | Sippy Hamster", "say": "이렇게 말해요",
         "adult": "알코올이 들어 있어요. 성인만 마실 수 있어요.", "skip": "본문으로 건너뛰기",
         "credits_p": "아래 사진은 알맞게 잘라 썼고, 식혜와 막걸리 사진은 색도 보정했어요. 크리에이티브 커먼즈 사진의 편집본에는 원본과 같은 라이선스가 적용돼요. 영상 썸네일은 저희 채널의 것이고, 영상에 쓴 사진의 출처는 각 유튜브 설명란에 있어요.",
         "contact": "협업 문의",
+        "later_p": "영상은 준비하고 있어요. 음료를 누르면 이야기를 먼저 읽을 수 있어요.",
+        "intro": "1분 만에 보는 한국 음료", "sound": "소리 켜기", "more": "{n}가지 모두 보기",
+        "intro_h": "첫 화면 소개 영상", "intro_p": "위와 같은 사진을 썼고, 아래 두 장만 달라요. 영상 속 사진은 잘라 내고 색을 보정했으며, 한 장은 프로그램으로 크기를 키웠어요.",
+        "music": "음악", "intro_lic": "이 영상에는 {} 라이선스가 적용돼요.",
     },
 }
 UI.update(load("data/ui_more.json"))  # 일본어, 중국어 간체(zh)와 번체(zht)
+for u_ in UI.values():
+    for k_ in ("home_meta", "more"):
+        u_[k_] = u_[k_].replace("{n}", str(len(DRINKS)))
+eun = lambda w: "은" if (ord(w[-1]) - 0xAC00) % 28 else "는"  # 숭늉은, 식혜는
 # (코드, 메뉴에 보이는 이름, html 언어 태그, 폴더)
 LANGS = [("en", "English", "en", ""), ("ko", "한국어", "ko", "ko/"), ("ja", "日本語", "ja", "ja/"), ("zh", "简体中文", "zh-Hans", "zh/"),
          ("zht", "繁體中文", "zh-Hant", "zh-hant/")]
@@ -97,9 +110,12 @@ def video_card(v, lang, up):
             f'<span class="short-title">{e(t)}</span></a></li>')
 
 
-def photo(d, up, cls="", eager=False):
+def photo(d, up, eager=False, small=True):
+    """small: 작은 동그라미에는 assets/photos/s/ 의 240px 사진을 써서 빨리 뜨게 함"""
     load_ = "" if eager else ' loading="lazy"'
-    return f'<img class="{cls}" src="{up}assets/photos/{d["id"]}.jpg" alt="" width="720" height="720"{load_}>'
+    small = small and os.path.exists(os.path.join(ROOT, f"assets/photos/s/{d['id']}.jpg"))
+    size = 240 if small else 720
+    return f'<img src="{up}assets/photos/{"s/" if small else ""}{d["id"]}.jpg" alt="" width="{size}" height="{size}"{load_}>'
 
 
 def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None):
@@ -171,9 +187,10 @@ def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None):
 def order_widget(lang):
     u = UI[lang]
     d0 = DRINKS[0]
+    label = lambda d: d["name"][lang] if lang == "ko" else f'{d["name"][lang]} ({d["hangul"]})'
     drinks = "".join(
-        f'<label><input type="radio" name="drink" value="{e(d["hangul"])}" data-say="{e(say(d, lang))}" data-name="{e(d["name"][lang].lower())}"{" checked" if i == 0 else ""}><span>{e(d["name"][lang])}</span></label>'
-        for i, d in enumerate(DRINKS))
+        f'<option value="{e(d["hangul"])}" data-say="{e(say(d, lang))}" data-name="{e(d["name"][lang].lower())}">{e(label(d))}</option>'
+        for d in DRINKS)
     nums = "".join(
         f'<label><input type="radio" name="num" value="{KO_NUM[i]}" data-say="{ro_num(lang)[i]}" data-name="{n}"{" checked" if i == 0 else ""}><span>{n}</span></label>'
         for i, n in enumerate(u["nums"]))
@@ -184,7 +201,7 @@ def order_widget(lang):
       <h2 id="order-h">{u["order_h"]}</h2>
       <p>{u["order_p"]}</p>
       <form id="order" data-please="{e(u["please"])}" data-juseyo="{juseyo(lang)}">
-        <fieldset><legend>{u["drink"]}</legend><div class="chips">{drinks}</div></fieldset>
+        <label class="pick"><b>{u["drink"]}</b><select name="drink" autocomplete="off">{drinks}</select></label>
         <fieldset><legend>{u["many"]}</legend><div class="chips">{nums}</div></fieldset>
       </form>
     </div>
@@ -204,15 +221,15 @@ def home(lang):
     up = "" if lang == "en" else "../"
     # 영상이 있는 음료는 크게, 아직 없는 음료는 "곧 만나요"로. 영상이 올라오면 저절로 옮겨 감
     ready = {v.get("drink") for v in VIDEOS}
-    circle = lambda d: (f'<li><a href="{d["id"]}.html">{photo(d, up, eager=True)}<b>{e(d["name"][lang])}</b>'
+    circle = lambda d, big=False: (f'<li><a href="{d["id"]}.html">{photo(d, up, eager=big, small=not big)}<b>{e(d["name"][lang])}</b>'
                         f'<span>{e(d["kind"][lang])}</span></a></li>')
     now = [d for d in DRINKS if d["id"] in ready]
     later = [d for d in DRINKS if d["id"] not in ready]
     circles = ""
     if now:
-        circles += f'<ul class="circles n{min(len(now), 3)}" aria-label="{u["pick"]}">{"".join(map(circle, now))}</ul>'
+        circles += f'<ul class="circles n{min(len(now), 3)}" aria-label="{u["pick"]}">{"".join(circle(d, True) for d in now)}</ul>'
     if later:
-        circles += f'<h2 class="later-h">{u["later"]}</h2><ul class="later">{"".join(map(circle, later))}</ul>'
+        circles += f'<div class="soon-box"><h2 class="later-h">{u["later"]}</h2><p>{u["later_p"]}</p><ul class="later">{"".join(map(circle, later))}</ul></div>'
     vids = "".join(video_card(v, lang, up) for v in VIDEOS[: SITE["home_video_count"]])
     cols = u["cols"]
     rows = ""
@@ -220,15 +237,19 @@ def home(lang):
         cells = "".join(f'<td data-label="{e(cols[k])}">{e(d["facts"][k][lang])}</td>' for k in cols)
         rows += f'<tr><th scope="row"><a href="{d["id"]}.html">{photo(d, up)}<span>{e(d["name"][lang])}</span></a></th>{cells}</tr>'
     body = f'''<section class="hero">
-  <div class="wrap">
+  <div class="wrap top-row">
+    <div class="intro">
+      <video id="intro" src="{up}{INTRO["file"]}" poster="{up}{INTRO["poster"]}" width="1280" height="720" muted loop playsinline controls preload="metadata" aria-label="{e(u["intro"])}"></video>
+      <button class="btn small" type="button" id="intro-sound" hidden>{u["sound"]}</button>
+    </div>
     <div class="hero-copy">
       <h1><span class="stick">{u["h1a"]}</span> <span class="stick sun">{u["h1b"]}</span></h1>
       <p class="lead">{u["lead"]}</p>
       <p class="actions"><a class="btn" href="{YT}/shorts" target="_blank" rel="noopener">{u["watch"]}</a>
       <a class="btn line" href="{IG}" target="_blank" rel="noopener">{u["follow"]}</a></p>
     </div>
-    <div class="menu">{circles}</div>
   </div>
+  <div class="wrap menu{" few" if len(now) < 3 else ""}">{circles}</div>
 </section>
 <section class="block wrap" aria-labelledby="new-h">
   <div class="head"><h2 id="new-h">{u["latest"]}</h2><a href="{YT}/shorts" target="_blank" rel="noopener">{u["all"]}</a></div>
@@ -238,7 +259,8 @@ def home(lang):
 <section class="block wrap" aria-labelledby="side-h">
   <div class="head"><h2 id="side-h">{u["side"]}</h2></div>
   <p class="under">{u["side_p"]}</p>
-  <table class="compare"><thead><tr><td></td>{"".join(f'<th scope="col">{e(c)}</th>' for c in cols.values())}</tr></thead><tbody>{rows}</tbody></table>
+  <table class="compare" id="compare"><thead><tr><td></td>{"".join(f'<th scope="col">{e(c)}</th>' for c in cols.values())}</tr></thead><tbody>{rows}</tbody></table>
+  <p class="more"><button class="btn dark" type="button" id="more" hidden>{u["more"]}</button></p>
 </section>'''
     ld = {"@context": "https://schema.org", "@type": "Organization", "name": "Sippy Hamster",
           "description": u["home_meta"], "sameAs": [YT, IG]}
@@ -273,16 +295,16 @@ def drink_page(d, i, lang):
     body = f'''<section class="hero drink">
   <div class="wrap">
     <div class="hero-copy">
-      <h1>{first} {second}</h1>
+      <h1{" class=long" if len(name) > 9 else ""}>{first} {second}</h1>
       <p class="lead">{e(d["lead"][lang])}</p>{adult}
       <div class="bubble mini"><p><span class="tag">{u["say"]}</span><span class="ko" lang="ko">{d["hangul"]} 주세요!</span>{ro}</p></div>
     </div>
-    <div class="portrait">{photo(d, up, eager=True)}</div>
+    <div class="portrait">{photo(d, up, eager=True, small=False)}</div>
   </div>
 </section>
 <dl class="facts wrap">{facts}</dl>
 {clips}
-<div class="story wrap">{secs}</div>
+<div class="story wrap n{len(d["sections"])}">{secs}</div>
 <div class="after wrap">
   <section class="sources"><h2>{u["sources"]}</h2><ul>{src}</ul></section>
   <a class="next" href="{nxt["id"]}.html">{photo(nxt, up)}<span>{u["next"]}<b>{e(nxt["name"][lang])}</b></span></a>
@@ -291,7 +313,7 @@ def drink_page(d, i, lang):
           "description": d["meta"][lang], "inLanguage": TAG[lang], "author": {"@type": "Organization", "name": "Sippy Hamster", "url": YT}}
     if SITE_URL:
         ld["image"] = f'{SITE_URL}/assets/photos/{d["id"]}.jpg'
-    return layout(lang, d["id"] + ".html", u["guide"].format(name, d["hangul"]), d["meta"][lang], body, ld=ld)
+    return layout(lang, d["id"] + ".html", u["guide"].format(name, d["hangul"], eun(d["hangul"])), d["meta"][lang], body, ld=ld)
 
 
 def credits(lang):
@@ -300,7 +322,12 @@ def credits(lang):
     items = "".join(
         f'<li>{photo(d, up)}<p><b>{e(d["name"][lang])}</b><br><a href="{e(d["photo"]["page"])}" target="_blank" rel="noopener">{e(d["photo"]["author"])}</a>, '
         f'<a href="{e(d["photo"]["license_url"])}" target="_blank" rel="noopener">{e(d["photo"]["license"])}</a></p></li>' for d in DRINKS)
-    body = f'<section class="credits wrap"><h1>{u["credits"]}</h1><p>{u["credits_p"]}</p><ul>{items}</ul></section>'
+    names = {d["id"]: d["name"][lang] for d in DRINKS}
+    link = lambda href, text: f'<a href="{e(href)}" target="_blank" rel="noopener">{e(text)}</a>'
+    others = "".join(f'<li><b>{e(names[k])}</b>: {link(p["page"], p["author"])}, {link(p["license_url"], p["license"])}</li>' for k, p in INTRO["other_photos"].items())
+    intro = (f'<h2>{u["intro_h"]}</h2><p>{u["intro_p"]}</p><ul class="plain">{others}<li><b>{u["music"]}</b>: {e(INTRO["music"])}</li></ul>'
+             f'<p>{u["intro_lic"].format(link(INTRO["license_url"], INTRO["license"]))}</p>')
+    body = f'<section class="credits wrap"><h1>{u["credits"]}</h1><p>{u["credits_p"]}</p><ul>{items}</ul>{intro}</section>'
     return layout(lang, "credits.html", f'{u["credits"]} | Sippy Hamster', u["credits_p"], body)
 
 
@@ -309,7 +336,7 @@ def fresh(text):
     def tag(m):
         with open(os.path.join(ROOT, m.group(1)), "rb") as f:
             return f"{m.group(1)}?v={hashlib.md5(f.read()).hexdigest()[:8]}"
-    return re.sub(r"(assets/[\w./-]+\.(?:jpg|png|css|js))", tag, text)
+    return re.sub(r"(assets/[\w./-]+\.(?:jpg|png|css|js|mp4))", tag, text)
 
 
 def main():

@@ -1,0 +1,147 @@
+{
+  "id": "yeonkkot-cha",
+  "name": {
+    "en": "Yeonkkot-cha",
+    "ko": "연꽃차",
+    "ja": "蓮の花茶",
+    "zh": "莲花茶",
+    "zht": "蓮花茶"
+  },
+  "hangul": "연꽃차",
+  "say": "Yeonkkot-cha",
+  "say_ja": "ヨンコッチャ",
+  "keywords": [
+    "yeonkkot",
+    "lotus flower tea",
+    "lotus tea",
+    "연꽃차",
+    "연꽃 차"
+  ],
+  "playlist": "",
+  "kind": {
+    "en": "Lotus flower tea",
+    "ko": "연꽃 한 송이로 우린 차",
+    "ja": "蓮の花をまるごと使うお茶",
+    "zh": "用整朵莲花泡的茶",
+    "zht": "用整朵蓮花泡的茶"
+  },
+  "meta": {
+    "en": "Yeonkkot-cha (연꽃차): Lotus flower tea. A whole lotus flower, open in a bowl of water. It may be the slowest tea on this list.",
+    "ko": "연꽃차, 연꽃 한 송이로 우린 차. 물 위에 연꽃 한 송이가 활짝 피어요. 아마 이 목록에서 가장 느린 차일 거예요.",
+    "ja": "蓮の花茶、蓮の花をまるごと使うお茶。器の水の上に、蓮の花がひとつ、大きく開きます。このリストでいちばんゆっくりしたお茶かもしれません。",
+    "zh": "莲花茶（연꽃차），用整朵莲花泡的茶。一整朵莲花在水面上盛开。它可能是这份名单里最慢的一杯茶。",
+    "zht": "蓮花茶（연꽃차），用整朵蓮花泡的茶。一整朵蓮花在水面上盛開。它可能是這份名單裡最慢的一杯茶。"
+  },
+  "lead": {
+    "en": "A whole lotus flower, open in a bowl of water. It may be the slowest tea on this list.",
+    "ko": "물 위에 연꽃 한 송이가 활짝 피어요. 아마 이 목록에서 가장 느린 차일 거예요.",
+    "ja": "器の水の上に、蓮の花がひとつ、大きく開きます。このリストでいちばんゆっくりしたお茶かもしれません。",
+    "zh": "一整朵莲花在水面上盛开。它可能是这份名单里最慢的一杯茶。",
+    "zht": "一整朵蓮花在水面上盛開。它可能是這份名單裡最慢的一杯茶。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Very light, softly floral",
+      "ko": "아주 연하고 은은한 꽃향기",
+      "ja": "とても淡く、やさしい花の香り",
+      "zh": "很清淡，淡淡花香",
+      "zht": "很清淡，淡淡花香"
+    },
+    "served": {
+      "en": "Warm or cool",
+      "ko": "따뜻하게 또는 시원하게",
+      "ja": "温かく、または涼しく",
+      "zh": "温热或清凉",
+      "zht": "溫熱或清涼"
+    },
+    "alcohol": {
+      "en": "None",
+      "ko": "없어요",
+      "ja": "なし",
+      "zh": "无",
+      "zht": "無"
+    },
+    "allergens": {
+      "en": "None typical",
+      "ko": "흔한 알레르기 재료는 없어요",
+      "ja": "とくになし",
+      "zh": "一般没有",
+      "zht": "一般沒有"
+    },
+    "where": {
+      "en": "A temple or a traditional teahouse",
+      "ko": "절이나 전통 찻집",
+      "ja": "お寺や伝統茶屋",
+      "zh": "寺庙或传统茶馆",
+      "zht": "寺廟或傳統茶館"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "One flower for the whole table",
+        "ko": "꽃 한 송이를 다 같이",
+        "ja": "花ひとつを、みんなで",
+        "zh": "一朵花，大家一起喝",
+        "zht": "一朵花，大家一起喝"
+      },
+      "p": [
+        {
+          "en": "A single lotus is often opened in a wide bowl and water is poured over it. The tea is then ladled into small cups and shared, so it is rarely a drink for one.",
+          "ko": "넓은 그릇에 연꽃 한 송이를 펼치고 물을 부어 우려요. 그리고 작은 잔에 떠서 나눠 마셔요. 그래서 혼자 마시는 일은 드물어요.",
+          "ja": "広い器に蓮の花をひとつ広げ、お湯や水を注ぎます。それを小さな茶碗に取り分けて飲むので、ひとりで飲むことはあまりありません。",
+          "zh": "把一朵莲花放进宽口大碗里展开，再倒水浸泡，然后舀进小杯分着喝。所以很少有人一个人喝。",
+          "zht": "把一朵蓮花放進寬口大碗裡展開，再倒水浸泡，然後舀進小杯分著喝。所以很少有人一個人喝。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "What does a flower taste like?",
+        "ko": "꽃은 무슨 맛이에요?",
+        "ja": "花ってどんな味？",
+        "zh": "花是什么味道？",
+        "zht": "花是什麼味道？"
+      },
+      "p": [
+        {
+          "en": "Hardly anything at first. Then a soft scent comes up. This is a tea for people who like quiet flavours.",
+          "ko": "처음엔 거의 아무 맛도 없는 것 같아요. 그러다 은은한 향이 올라와요. 조용한 맛을 좋아하는 사람에게 어울려요.",
+          "ja": "最初は、ほとんど味がしないように感じます。そのうち、ふわりと香りが立ちのぼります。静かな味が好きな人にぴったりです。",
+          "zh": "一开始几乎没有味道，然后淡淡的香气慢慢升上来。喜欢安静味道的人会喜欢它。",
+          "zht": "一開始幾乎沒有味道，然後淡淡的香氣慢慢升上來。喜歡安靜味道的人會喜歡它。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Why temples?",
+        "ko": "왜 절에서 마셔요?",
+        "ja": "どうしてお寺で？",
+        "zh": "为什么在寺庙喝？",
+        "zht": "為什麼在寺廟喝？"
+      },
+      "p": [
+        {
+          "en": "The lotus grows out of muddy water and still blooms clean, and for Buddhists it stands for awakening. That is why the tea has a place in Korean temple food.",
+          "ko": "연꽃은 진흙에서 자라도 맑게 피어요. 불교에서는 깨달음을 뜻하는 꽃이에요. 그래서 사찰 음식에도 연꽃차가 있어요.",
+          "ja": "蓮は泥の中から育っても、きれいに咲きます。仏教では悟りを表す花。だから韓国の精進料理にも、このお茶があります。",
+          "zh": "莲花从淤泥里长出来，依然开得干净。在佛教里，它代表觉悟，所以韩国的寺庙饮食里也有这种茶。",
+          "zht": "蓮花從淤泥裡長出來，依然開得乾淨。在佛教裡，它代表覺悟，所以韓國的寺廟飲食裡也有這種茶。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Wikipedia: Lotus tea",
+      "https://en.wikipedia.org/wiki/Lotus_tea"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Yeonkkot-cha_2.jpg",
+    "author": "USAG-Humphreys",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+}

@@ -19,7 +19,7 @@ if (form) {
   const $ = (id) => document.getElementById(id);
   const ko = $("o-ko"), ro = $("o-ro"), mean = $("o-mean"), play = $("o-play"), copy = $("o-copy");
   const update = () => {
-    const d = form.querySelector("[name=drink]:checked"), n = form.querySelector("[name=num]:checked");
+    const d = form.drink.selectedOptions[0], n = form.querySelector("[name=num]:checked");
     ko.textContent = `${d.value} ${n.value} 주세요!`;
     ro.textContent = `${d.dataset.say} ${n.dataset.say} ${form.dataset.juseyo}`;
     mean.textContent = form.dataset.please.replace("{n}", n.dataset.name).replace("{d}", d.dataset.name);
@@ -59,4 +59,37 @@ if (langs) {
   document.addEventListener("keydown", (ev) => {
     if (ev.key === "Escape" && langs.open) { langs.open = false; langs.querySelector("summary").focus(); }
   });
+}
+
+// 4) 소개 영상: 소리 없이 저절로 재생. 움직임 줄이기나 데이터 절약을 켠 사람에게는 자동 재생하지 않음
+const intro = document.getElementById("intro");
+if (intro) {
+  const sound = document.getElementById("intro-sound");
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches || navigator.connection?.saveData;
+  const show = () => { sound.hidden = !intro.muted; };
+  intro.muted = true;
+  show();
+  intro.addEventListener("volumechange", show);
+  sound.addEventListener("click", () => {
+    intro.muted = false;
+    intro.currentTime = 0;
+    intro.play().catch(() => {});
+    intro.focus();
+  });
+  if (!calm) intro.play().catch(() => {});
+}
+
+// 5) 비교표: 처음에는 여섯 줄만 보이고, 버튼을 누르면 모두 보임
+const more = document.getElementById("more");
+if (more) {
+  const rest = [...document.querySelectorAll("#compare tbody tr")].slice(6);
+  if (rest.length) {
+    rest.forEach((tr) => { tr.hidden = true; });
+    more.hidden = false;
+    more.addEventListener("click", () => {
+      rest.forEach((tr) => { tr.hidden = false; });
+      more.hidden = true;
+      rest[0].querySelector("a").focus({ preventScroll: true });
+    });
+  }
 }

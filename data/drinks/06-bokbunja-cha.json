@@ -1,0 +1,153 @@
+{
+  "id": "bokbunja-cha",
+  "name": {
+    "en": "Bokbunja-cha",
+    "ko": "복분자차",
+    "ja": "ポップンジャ茶",
+    "zh": "覆盆子茶",
+    "zht": "覆盆子茶"
+  },
+  "hangul": "복분자차",
+  "say": "Bokbunja-cha",
+  "say_ja": "ポップンジャチャ",
+  "keywords": [
+    "bokbunja",
+    "black raspberry",
+    "복분자"
+  ],
+  "playlist": "",
+  "kind": {
+    "en": "Black raspberry tea",
+    "ko": "한국 산딸기로 만든 차",
+    "ja": "韓国の黒いラズベリーのお茶",
+    "zh": "韩国黑树莓茶",
+    "zht": "韓國黑樹莓茶"
+  },
+  "meta": {
+    "en": "Bokbunja-cha (복분자차): Black raspberry tea. Deep purple and full of berry. Pour it over ice in summer or drink it warm when the air turns cold.",
+    "ko": "복분자차, 한국 산딸기로 만든 차. 짙은 보랏빛에 베리 향이 가득해요. 여름엔 얼음 위에, 쌀쌀한 날엔 따뜻하게 마셔요.",
+    "ja": "ポップンジャ茶、韓国の黒いラズベリーのお茶。深い紫色に、ベリーの香りがたっぷり。夏は氷を入れて、肌寒い日は温かく。",
+    "zh": "覆盆子茶（복분자차），韩国黑树莓茶。深深的紫色，满满的莓果香。夏天加冰喝，天凉了就喝热的。",
+    "zht": "覆盆子茶（복분자차），韓國黑樹莓茶。深深的紫色，滿滿的莓果香。夏天加冰喝，天涼了就喝熱的。"
+  },
+  "lead": {
+    "en": "Deep purple and full of berry. Pour it over ice in summer or drink it warm when the air turns cold.",
+    "ko": "짙은 보랏빛에 베리 향이 가득해요. 여름엔 얼음 위에, 쌀쌀한 날엔 따뜻하게 마셔요.",
+    "ja": "深い紫色に、ベリーの香りがたっぷり。夏は氷を入れて、肌寒い日は温かく。",
+    "zh": "深深的紫色，满满的莓果香。夏天加冰喝，天凉了就喝热的。",
+    "zht": "深深的紫色，滿滿的莓果香。夏天加冰喝，天涼了就喝熱的。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Ripe berry, sweet and a little tart",
+      "ko": "잘 익은 베리 맛, 달고 살짝 새콤해요",
+      "ja": "熟したベリーの甘み、少しすっぱい",
+      "zh": "熟透的莓果味，甜中带点酸",
+      "zht": "熟透的莓果味，甜中帶點酸"
+    },
+    "served": {
+      "en": "Iced or warm",
+      "ko": "차갑게 또는 따뜻하게",
+      "ja": "アイスでもホットでも",
+      "zh": "冷热都可以",
+      "zht": "冷熱都可以"
+    },
+    "alcohol": {
+      "en": "None",
+      "ko": "없어요",
+      "ja": "なし",
+      "zh": "无",
+      "zht": "無"
+    },
+    "allergens": {
+      "en": "None typical. Check the label",
+      "ko": "흔한 알레르기 재료는 없어요. 라벨을 확인하세요",
+      "ja": "とくになし。表示を確認してください",
+      "zh": "一般没有，请看成分表",
+      "zht": "一般沒有，請看成分表"
+    },
+    "where": {
+      "en": "A traditional teahouse",
+      "ko": "전통 찻집",
+      "ja": "伝統茶屋",
+      "zh": "传统茶馆",
+      "zht": "傳統茶館"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "What is bokbunja?",
+        "ko": "복분자가 뭐예요?",
+        "ja": "ポップンジャって何？",
+        "zh": "覆盆子是什么？",
+        "zht": "覆盆子是什麼？"
+      },
+      "p": [
+        {
+          "en": "A small, dark Korean raspberry. The Chinese characters in its name are read as “upturned bowl”, and one common explanation is simply its shape: pick the berry and it looks like a little bowl turned over.",
+          "ko": "작고 까만 한국 산딸기예요. 한자 이름을 풀면 ‘뒤집힌 그릇’이 들어 있는데, 똑 따면 그릇을 엎어 놓은 모양이라 붙었다는 설명이 있어요.",
+          "ja": "小さくて黒い、韓国のラズベリーです。漢字では「覆盆子」。摘んだ実が、ふせた器のように見えるから、という説明がよく知られています。",
+          "zh": "一种小小的、颜色很深的韩国树莓。“覆盆”就是翻过来的盆，常见的说法是，摘下来的果子看起来像一只倒扣的小碗。",
+          "zht": "一種小小的、顏色很深的韓國樹莓。「覆盆」就是翻過來的盆，常見的說法是，摘下來的果子看起來像一隻倒扣的小碗。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Where does it grow?",
+        "ko": "어디에서 자라요?",
+        "ja": "どこで育つの？",
+        "zh": "产自哪里？",
+        "zht": "產自哪裡？"
+      },
+      "p": [
+        {
+          "en": "Gochang, on the south-west coast, is the name Koreans think of first. The berries ripen in early summer, so the harvest is turned into syrup and tea to last the year.",
+          "ko": "전북 고창이 가장 유명해요. 초여름에 잠깐 익기 때문에, 청이나 차로 만들어 일 년 내내 즐겨요.",
+          "ja": "いちばん有名なのは、南西の海沿いにある高敞（コチャン）。初夏の短いあいだに熟すので、シロップやお茶にして一年中楽しみます。",
+          "zh": "韩国人最先想到的是西南海岸的高敞。果子只在初夏成熟一小段时间，所以人们把它做成糖浆和茶，一整年都能喝到。",
+          "zht": "韓國人最先想到的是西南海岸的高敞。果子只在初夏成熟一小段時間，所以人們把它做成糖漿和茶，一整年都能喝到。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Tea or wine? Check the name",
+        "ko": "차일까요, 술일까요?",
+        "ja": "お茶？それともお酒？",
+        "zh": "是茶还是酒？",
+        "zht": "是茶還是酒？"
+      },
+      "p": [
+        {
+          "en": "Bokbunja-cha is tea, with no alcohol. Bokbunja-ju is a fruit wine from the same berry, and it is for adults. One syllable makes all the difference on a menu.",
+          "ko": "복분자차는 알코올이 없는 차예요. 복분자주는 같은 열매로 만든 과실주라서 성인만 마실 수 있어요. 메뉴판에서는 마지막 한 글자를 꼭 확인하세요.",
+          "ja": "ポップンジャ「チャ」はお茶で、アルコールは入っていません。ポップンジャ「ジュ」は同じ実の果実酒で、大人だけの飲みものです。メニューでは最後の一文字を確かめてください。",
+          "zh": "覆盆子茶不含酒精。覆盆子酒是用同一种果子酿的果酒，只适合成年人。看菜单时，请认清最后一个字。",
+          "zht": "覆盆子茶不含酒精。覆盆子酒是用同一種果子釀的果酒，只適合成年人。看菜單時，請認清最後一個字。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Wikipedia: Rubus coreanus",
+      "https://en.wikipedia.org/wiki/Rubus_coreanus"
+    ],
+    [
+      "Wikipedia: Bokbunja-ju",
+      "https://en.wikipedia.org/wiki/Bokbunja-ju"
+    ],
+    [
+      "아시아경제: 고창 복분자 음료",
+      "https://www.asiae.co.kr/en/article/2020072315171433099"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Bokbunja-cha.jpg",
+    "author": "Hyeon-Jeong Suk",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+}

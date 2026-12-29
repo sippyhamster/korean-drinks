@@ -1,0 +1,145 @@
+{
+  "id": "nokcha",
+  "name": {
+    "en": "Nokcha",
+    "ko": "녹차",
+    "ja": "ノクチャ（緑茶）",
+    "zh": "韩国绿茶",
+    "zht": "韓國綠茶"
+  },
+  "hangul": "녹차",
+  "say": "Nokcha",
+  "say_ja": "ノクチャ",
+  "keywords": [
+    "nokcha",
+    "green tea",
+    "녹차"
+  ],
+  "playlist": "",
+  "kind": {
+    "en": "Korean green tea",
+    "ko": "한국의 녹차",
+    "ja": "韓国の緑茶",
+    "zh": "清爽的韩国绿茶",
+    "zht": "清爽的韓國綠茶"
+  },
+  "meta": {
+    "en": "Nokcha (녹차): Korean green tea. Clear, light and a little nutty. This is the real thing, made from tea leaves.",
+    "ko": "녹차, 한국의 녹차. 맑고 산뜻하면서 살짝 고소해요. 진짜 찻잎으로 만든 차예요.",
+    "ja": "ノクチャ（緑茶）、韓国の緑茶。すっきりと澄んで、ほんのり香ばしい。茶葉から作る、正真正銘のお茶です。",
+    "zh": "韩国绿茶（녹차），清爽的韩国绿茶。清澈、清爽，带一点点坚果香。这是用真正的茶叶做的茶。",
+    "zht": "韓國綠茶（녹차），清爽的韓國綠茶。清澈、清爽，帶一點點堅果香。這是用真正的茶葉做的茶。"
+  },
+  "lead": {
+    "en": "Clear, light and a little nutty. This is the real thing, made from tea leaves.",
+    "ko": "맑고 산뜻하면서 살짝 고소해요. 진짜 찻잎으로 만든 차예요.",
+    "ja": "すっきりと澄んで、ほんのり香ばしい。茶葉から作る、正真正銘のお茶です。",
+    "zh": "清澈、清爽，带一点点坚果香。这是用真正的茶叶做的茶。",
+    "zht": "清澈、清爽，帶一點點堅果香。這是用真正的茶葉做的茶。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Fresh, grassy, slightly nutty",
+      "ko": "산뜻하고 살짝 고소해요",
+      "ja": "さわやかで、少し香ばしい",
+      "zh": "清新，微微有炒香",
+      "zht": "清新，微微有炒香"
+    },
+    "served": {
+      "en": "Usually warm",
+      "ko": "주로 따뜻하게",
+      "ja": "おもに温かく",
+      "zh": "多为热饮",
+      "zht": "多為熱飲"
+    },
+    "alcohol": {
+      "en": "None",
+      "ko": "없어요",
+      "ja": "なし",
+      "zh": "无",
+      "zht": "無"
+    },
+    "allergens": {
+      "en": "None typical. Contains caffeine",
+      "ko": "흔한 알레르기 재료는 없어요. 카페인이 있어요",
+      "ja": "とくになし。カフェイン入り",
+      "zh": "一般没有，但含咖啡因",
+      "zht": "一般沒有，但含咖啡因"
+    },
+    "where": {
+      "en": "A teahouse, or the tea fields themselves",
+      "ko": "찻집이나 차밭",
+      "ja": "茶屋、または茶畑",
+      "zh": "茶馆或茶园",
+      "zht": "茶館或茶園"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "What makes it Korean?",
+        "ko": "한국 녹차는 뭐가 달라요?",
+        "ja": "日本の緑茶とどうちがう？",
+        "zh": "韩国绿茶有什么特别？",
+        "zht": "韓國綠茶有什麼特別？"
+      },
+      "p": [
+        {
+          "en": "Many Korean green teas are dried by tossing the leaves in a hot pan, which gives them a warm, nutty scent. That is a big part of the difference from steamed teas.",
+          "ko": "한국 녹차는 찻잎을 뜨거운 솥에서 덖어 만드는 경우가 많아요. 그래서 찐 녹차와 달리 따뜻하고 고소한 향이 나요.",
+          "ja": "日本の緑茶は蒸して作るものが中心ですが、韓国では熱い釜で茶葉を煎って仕上げるものが多く、やわらかな香ばしさがあります。",
+          "zh": "很多韩国绿茶是把茶叶放进热锅里炒制的，所以带着温暖的炒香，和蒸青绿茶不一样。",
+          "zht": "很多韓國綠茶是把茶葉放進熱鍋裡炒制的，所以帶著溫暖的炒香，和蒸青綠茶不一樣。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "How old is it?",
+        "ko": "언제부터 마셨어요?",
+        "ja": "いつから飲まれているの？",
+        "zh": "有多久的历史？",
+        "zht": "有多久的歷史？"
+      },
+      "p": [
+        {
+          "en": "An old history book says that tea seeds were planted on Jirisan mountain in the year 828. Tea still grows around that mountain today.",
+          "ko": "828년에 지리산에 차 씨를 심었다는 옛 기록이 있어요. 지금도 지리산 자락에서는 차가 자라요.",
+          "ja": "828年に智異山（チリサン）に茶の種をまいた、という古い記録があります。今もそのふもとで、お茶が育っています。",
+          "zh": "古书记载，828年有人把茶籽种在智异山上。直到今天，山脚下依然长着茶树。",
+          "zht": "古書記載，828年有人把茶籽種在智異山上。直到今天，山腳下依然長著茶樹。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Can you visit the tea fields?",
+        "ko": "차밭에 가 볼 수 있나요?",
+        "ja": "茶畑には行ける？",
+        "zh": "可以去看茶园吗？",
+        "zht": "可以去看茶園嗎？"
+      },
+      "p": [
+        {
+          "en": "Yes. Boseong, Hadong and Jeju Island are the famous names. On the packet you may also see ujeon or sejak, which tell you how early in spring the leaves were picked.",
+          "ko": "그럼요. 보성, 하동, 제주가 유명해요. 포장에 적힌 우전, 세작은 찻잎을 얼마나 이른 봄에 땄는지 알려 주는 말이에요.",
+          "ja": "行けます。宝城（ポソン）、河東（ハドン）、済州島（チェジュ）が有名です。パッケージの「雨前」や「細雀」は、どれだけ早い春に摘んだかを表す言葉です。",
+          "zh": "可以。宝城、河东和济州岛最有名。包装上的“雨前”和“细雀”，说的是茶叶在春天采得有多早。",
+          "zht": "可以。寶城、河東和濟州島最有名。包裝上的「雨前」和「細雀」，說的是茶葉在春天採得有多早。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Wikipedia: Korean tea",
+      "https://en.wikipedia.org/wiki/Korean_tea"
+    ]
+  ],
+  "photo": {
+    "page": "https://unsplash.com/photos/white-ceramic-teacup-on-brown-wooden-table-3hRRT4qztzs",
+    "author": "Na visky, Unsplash",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "id": "sungnyung",
+  "name": {
+    "en": "Sungnyung",
+    "ko": "숭늉",
+    "ja": "スンニュン",
+    "zh": "锅巴汤",
+    "zht": "鍋巴湯"
+  },
+  "hangul": "숭늉",
+  "say": "Sungnyung",
+  "say_ja": "スンニュン",
+  "keywords": [
+    "sungnyung",
+    "scorched rice",
+    "숭늉"
+  ],
+  "playlist": "",
+  "kind": {
+    "en": "Scorched rice tea",
+    "ko": "누룽지로 끓인 구수한 물",
+    "ja": "おこげの香ばしいお茶",
+    "zh": "锅巴煮成的香茶",
+    "zht": "鍋巴煮成的香茶"
+  },
+  "meta": {
+    "en": "Sungnyung (숭늉): Scorched rice tea. The simplest drink in Korea: hot water and the rice that stuck to the pot.",
+    "ko": "숭늉, 누룽지로 끓인 구수한 물. 한국에서 가장 소박한 음료예요. 뜨거운 물과 솥에 눌어붙은 밥이 전부예요.",
+    "ja": "スンニュン、おこげの香ばしいお茶。韓国でいちばん素朴な飲みもの。お湯と、釜についたごはんだけでできています。",
+    "zh": "锅巴汤（숭늉），锅巴煮成的香茶。韩国最朴素的饮料：只有热水，和粘在锅底的米饭。",
+    "zht": "鍋巴湯（숭늉），鍋巴煮成的香茶。韓國最樸素的飲料：只有熱水，和黏在鍋底的米飯。"
+  },
+  "lead": {
+    "en": "The simplest drink in Korea: hot water and the rice that stuck to the pot.",
+    "ko": "한국에서 가장 소박한 음료예요. 뜨거운 물과 솥에 눌어붙은 밥이 전부예요.",
+    "ja": "韓国でいちばん素朴な飲みもの。お湯と、釜についたごはんだけでできています。",
+    "zh": "韩国最朴素的饮料：只有热水，和粘在锅底的米饭。",
+    "zht": "韓國最樸素的飲料：只有熱水，和黏在鍋底的米飯。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Toasty and plain, no sugar",
+      "ko": "구수하고 담백해요, 설탕 없음",
+      "ja": "香ばしくて素朴、砂糖なし",
+      "zh": "焦香清淡，不加糖",
+      "zht": "焦香清淡，不加糖"
+    },
+    "served": {
+      "en": "Hot, at the end of a meal",
+      "ko": "식사 끝에 뜨겁게",
+      "ja": "食事の最後に、熱々で",
+      "zh": "饭后热饮",
+      "zht": "飯後熱飲"
+    },
+    "alcohol": {
+      "en": "None",
+      "ko": "없어요",
+      "ja": "なし",
+      "zh": "无",
+      "zht": "無"
+    },
+    "allergens": {
+      "en": "None typical",
+      "ko": "흔한 알레르기 재료는 없어요",
+      "ja": "とくになし",
+      "zh": "一般没有",
+      "zht": "一般沒有"
+    },
+    "where": {
+      "en": "A stone-pot rice restaurant",
+      "ko": "돌솥밥집",
+      "ja": "石釜ごはんのお店",
+      "zh": "石锅饭餐厅",
+      "zht": "石鍋飯餐廳"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "Nothing goes to waste",
+        "ko": "버리는 게 없어요",
+        "ja": "むだにしない知恵",
+        "zh": "一点都不浪费",
+        "zht": "一點都不浪費"
+      },
+      "p": [
+        {
+          "en": "When rice cooks in an iron pot, a golden crust forms at the bottom. Pour in water, let it bubble, and the crust turns into a toasty drink. For a long time, this was how a Korean meal ended.",
+          "ko": "솥에 밥을 지으면 바닥에 노릇한 누룽지가 생겨요. 여기에 물을 붓고 끓이면 구수한 숭늉이 돼요. 오랫동안 한국의 식사는 이렇게 끝났어요.",
+          "ja": "釜でごはんを炊くと、底にきつね色のおこげができます。そこに水を注いで煮立てると、香ばしいスンニュンに。長いあいだ、韓国の食事はこうして終わりました。",
+          "zh": "用铁锅煮饭，锅底会结一层金黄的锅巴。倒水煮开，就成了香喷喷的锅巴汤。很长一段时间，韩国人的一餐就是这样结束的。",
+          "zht": "用鐵鍋煮飯，鍋底會結一層金黃的鍋巴。倒水煮開，就成了香噴噴的鍋巴湯。很長一段時間，韓國人的一餐就是這樣結束的。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Make your own at the table",
+        "ko": "식탁에서 직접 만들어 봐요",
+        "ja": "テーブルで作ってみよう",
+        "zh": "在餐桌上自己做",
+        "zht": "在餐桌上自己做"
+      },
+      "p": [
+        {
+          "en": "Order dolsotbap, rice in a hot stone pot. Scoop the rice into a bowl, pour water into the pot and put the lid back on. By the time you finish eating, your sungnyung is ready.",
+          "ko": "돌솥밥을 시켜 보세요. 밥을 그릇에 덜고, 솥에 물을 붓고, 뚜껑을 덮어요. 밥을 다 먹을 때쯤이면 숭늉이 완성돼 있어요.",
+          "ja": "トルソッパプ（石釜ごはん）を頼んでみてください。ごはんを器に移し、釜にお湯を注いで、ふたをします。食べ終わるころには、スンニュンのできあがり。",
+          "zh": "点一份石锅饭，把米饭盛到碗里，往锅里倒水，再盖上盖子。等你吃完饭，锅巴汤也好了。",
+          "zht": "點一份石鍋飯，把米飯盛到碗裡，往鍋裡倒水，再蓋上蓋子。等你吃完飯，鍋巴湯也好了。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "A proverb to take home",
+        "ko": "속담도 하나 가져가세요",
+        "ja": "ことわざもおみやげに",
+        "zh": "顺便带走一句俗语",
+        "zht": "順便帶走一句俗語"
+      },
+      "p": [
+        {
+          "en": "Koreans tease impatient people by saying they “look for sungnyung at the well”. You need rice, fire and time first. Good things take a while.",
+          "ko": "성격이 급한 사람에게 “우물에 가 숭늉 찾는다”고 해요. 숭늉이 되려면 쌀과 불과 시간이 먼저 필요하니까요. 좋은 건 조금 기다려야 해요.",
+          "ja": "せっかちな人を「井戸に行ってスンニュンを探す」とからかいます。スンニュンには、まずお米と火と時間が必要だからです。いいものには、少し待つ時間がいります。",
+          "zh": "韩国人会笑性急的人“到井边找锅巴汤”。因为要先有米、有火，还要有时间。好东西，总要等一等。",
+          "zht": "韓國人會笑性急的人「到井邊找鍋巴湯」。因為要先有米、有火，還要有時間。好東西，總要等一等。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "한국민족문화대백과사전: 숭늉",
+      "https://encykorea.aks.ac.kr/Article/E0032051"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Sungnyung_2.jpg",
+    "author": "국립국어원 (National Institute of Korean Language)",
+    "license": "CC BY-SA 2.0 KR",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/"
+  }
+}

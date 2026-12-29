@@ -1,0 +1,153 @@
+{
+  "id": "hobak-sikhye",
+  "name": {
+    "en": "Hobak-sikhye",
+    "ko": "호박식혜",
+    "ja": "ホバクシッケ",
+    "zh": "南瓜甜米露",
+    "zht": "南瓜甜米露"
+  },
+  "hangul": "호박식혜",
+  "say": "Hobak-sikhye",
+  "say_ja": "ホバクシッケ",
+  "keywords": [
+    "hobak sikhye",
+    "hobak-sikhye",
+    "pumpkin sikhye",
+    "호박식혜",
+    "호박 식혜",
+    "단호박식혜",
+    "단호박 식혜"
+  ],
+  "playlist": "",
+  "kind": {
+    "en": "Pumpkin sikhye",
+    "ko": "호박을 넣은 황금빛 식혜",
+    "ja": "かぼちゃ入りのシッケ",
+    "zh": "加了南瓜的甜米露",
+    "zht": "加了南瓜的甜米露"
+  },
+  "meta": {
+    "en": "Hobak-sikhye (호박식혜): Pumpkin sikhye. Sikhye’s golden cousin. The same sweet rice drink, with pumpkin stirred in for a rounder, deeper taste.",
+    "ko": "호박식혜, 호박을 넣은 황금빛 식혜. 식혜의 황금빛 사촌이에요. 달콤한 식혜에 호박을 넣어 더 진하고 부드러워요.",
+    "ja": "ホバクシッケ、かぼちゃ入りのシッケ。シッケの黄金色のいとこ。甘いお米の飲みものにかぼちゃが加わって、もっとまろやかで深い味に。",
+    "zh": "南瓜甜米露（호박식혜），加了南瓜的甜米露。甜米露的金色表亲。同样香甜的米饮料，加入南瓜后更柔和、更浓郁。",
+    "zht": "南瓜甜米露（호박식혜），加了南瓜的甜米露。甜米露的金色表親。同樣香甜的米飲料，加入南瓜後更柔和、更濃郁。"
+  },
+  "lead": {
+    "en": "Sikhye’s golden cousin. The same sweet rice drink, with pumpkin stirred in for a rounder, deeper taste.",
+    "ko": "식혜의 황금빛 사촌이에요. 달콤한 식혜에 호박을 넣어 더 진하고 부드러워요.",
+    "ja": "シッケの黄金色のいとこ。甘いお米の飲みものにかぼちゃが加わって、もっとまろやかで深い味に。",
+    "zh": "甜米露的金色表亲。同样香甜的米饮料，加入南瓜后更柔和、更浓郁。",
+    "zht": "甜米露的金色表親。同樣香甜的米飲料，加入南瓜後更柔和、更濃郁。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Sweet, mellow, pumpkin at the end",
+      "ko": "달고 부드럽고, 끝에 호박 맛이 나요",
+      "ja": "甘くまろやか、あとからかぼちゃ",
+      "zh": "香甜柔和，尾韵是南瓜",
+      "zht": "香甜柔和，尾韻是南瓜"
+    },
+    "served": {
+      "en": "Ice cold",
+      "ko": "아주 차갑게",
+      "ja": "よく冷やして",
+      "zh": "冰镇",
+      "zht": "冰鎮"
+    },
+    "alcohol": {
+      "en": "None",
+      "ko": "없어요",
+      "ja": "なし",
+      "zh": "无",
+      "zht": "無"
+    },
+    "allergens": {
+      "en": "Barley malt (gluten), sometimes pine nuts",
+      "ko": "엿기름(보리, 글루텐), 잣을 띄우기도 해요",
+      "ja": "麦芽（大麦、グルテン）。松の実入りも",
+      "zh": "大麦芽（麸质），有些会加松子",
+      "zht": "大麥芽（麩質），有些會加松子"
+    },
+    "where": {
+      "en": "A traditional teahouse or market",
+      "ko": "전통 찻집이나 시장",
+      "ja": "伝統茶屋や市場",
+      "zh": "传统茶馆或市场",
+      "zht": "傳統茶館或市場"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "How is it different from sikhye?",
+        "ko": "식혜와 뭐가 달라요?",
+        "ja": "シッケとどうちがう？",
+        "zh": "和甜米露有什么不同？",
+        "zht": "和甜米露有什麼不同？"
+      },
+      "p": [
+        {
+          "en": "Sikhye is pale and light. Add pumpkin and it turns golden, a little thicker, and tastes almost like caramel.",
+          "ko": "식혜는 맑고 가벼워요. 호박이 들어가면 황금빛이 되고 조금 더 걸쭉해져요. 캐러멜 같은 단맛도 나요.",
+          "ja": "シッケは色も味も軽やか。かぼちゃが入ると黄金色になり、少しとろみが出て、キャラメルのような甘さになります。",
+          "zh": "甜米露颜色浅，口感轻。加了南瓜就变成金黄色，稍微浓一点，还有一点像焦糖的甜味。",
+          "zht": "甜米露顏色淺，口感輕。加了南瓜就變成金黃色，稍微濃一點，還有一點像焦糖的甜味。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Do you eat it or drink it?",
+        "ko": "먹는 거예요, 마시는 거예요?",
+        "ja": "食べるの？飲むの？",
+        "zh": "是吃的还是喝的？",
+        "zht": "是吃的還是喝的？"
+      },
+      "p": [
+        {
+          "en": "Drink it. You may find soft grains of rice in the bowl, just like in sikhye. Some shops strain them out for a smoother cup.",
+          "ko": "마시는 거예요. 식혜처럼 말랑한 밥알이 들어 있기도 하고, 밥알을 걸러 매끈하게 내는 집도 있어요.",
+          "ja": "飲みものです。シッケのように、やわらかいお米の粒が入っていることもあります。なめらかにこして出すお店もあります。",
+          "zh": "是喝的。有时会像甜米露一样有软软的米粒，也有店家把米粒滤掉，喝起来更顺滑。",
+          "zht": "是喝的。有時會像甜米露一樣有軟軟的米粒，也有店家把米粒濾掉，喝起來更順滑。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Which one should you try first?",
+        "ko": "무엇부터 마셔 볼까요?",
+        "ja": "どちらから飲む？",
+        "zh": "先喝哪一种？",
+        "zht": "先喝哪一種？"
+      },
+      "p": [
+        {
+          "en": "Start with plain sikhye, then this one. Side by side, you can tell exactly what the pumpkin does.",
+          "ko": "먼저 식혜, 그다음에 호박식혜를 마셔 보세요. 나란히 두면 호박이 무슨 일을 하는지 바로 알 수 있어요.",
+          "ja": "まずはシッケ、次にホバクシッケ。並べて飲むと、かぼちゃの仕事がよくわかります。",
+          "zh": "先喝原味甜米露，再喝这一种。放在一起比一比，马上就知道南瓜带来了什么。",
+          "zht": "先喝原味甜米露，再喝這一種。放在一起比一比，馬上就知道南瓜帶來了什麼。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "The Korea Herald: Traditional leafless brews",
+      "https://www.koreaherald.com/article/10336019"
+    ],
+    [
+      "Wikipedia: Sikhye",
+      "https://en.wikipedia.org/wiki/Sikhye"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Hobak-sikhye.jpg",
+    "author": "Elissinha",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "id": "mogwa-cha",
+  "name": {
+    "en": "Mogwa-cha",
+    "ko": "모과차",
+    "ja": "モグァ茶（かりん茶）",
+    "zh": "木瓜茶",
+    "zht": "木瓜茶"
+  },
+  "hangul": "모과차",
+  "say": "Mogwa-cha",
+  "say_ja": "モグァチャ",
+  "keywords": [
+    "mogwa",
+    "quince",
+    "모과"
+  ],
+  "playlist": "",
+  "kind": {
+    "en": "Quince tea",
+    "ko": "향이 좋은 모과 차",
+    "ja": "香り高いかりんのお茶",
+    "zh": "香气十足的木瓜茶",
+    "zht": "香氣十足的木瓜茶"
+  },
+  "meta": {
+    "en": "Mogwa-cha (모과차): Quince tea. It comes from the ugliest fruit in the market, and it smells wonderful.",
+    "ko": "모과차, 향이 좋은 모과 차. 시장에서 가장 못생긴 과일로 만들었는데, 향은 정말 좋아요.",
+    "ja": "モグァ茶（かりん茶）、香り高いかりんのお茶。市場でいちばん不格好な果物から、とびきりいい香りのお茶ができます。",
+    "zh": "木瓜茶（모과차），香气十足的木瓜茶。它来自市场里长得最丑的水果，香气却特别迷人。",
+    "zht": "木瓜茶（모과차），香氣十足的木瓜茶。它來自市場里長得最醜的水果，香氣卻特別迷人。"
+  },
+  "lead": {
+    "en": "It comes from the ugliest fruit in the market, and it smells wonderful.",
+    "ko": "시장에서 가장 못생긴 과일로 만들었는데, 향은 정말 좋아요.",
+    "ja": "市場でいちばん不格好な果物から、とびきりいい香りのお茶ができます。",
+    "zh": "它来自市场里长得最丑的水果，香气却特别迷人。",
+    "zht": "它來自市場里長得最醜的水果，香氣卻特別迷人。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Fragrant and sweet, softly tart",
+      "ko": "향긋하고 달콤하고 은은하게 새콤해요",
+      "ja": "香り高く甘い、ほんのり酸味",
+      "zh": "香甜，微微带酸",
+      "zht": "香甜，微微帶酸"
+    },
+    "served": {
+      "en": "Hot",
+      "ko": "뜨겁게",
+      "ja": "熱々で",
+      "zh": "热饮",
+      "zht": "熱飲"
+    },
+    "alcohol": {
+      "en": "None",
+      "ko": "없어요",
+      "ja": "なし",
+      "zh": "无",
+      "zht": "無"
+    },
+    "allergens": {
+      "en": "None typical",
+      "ko": "흔한 알레르기 재료는 없어요",
+      "ja": "とくになし",
+      "zh": "一般没有",
+      "zht": "一般沒有"
+    },
+    "where": {
+      "en": "A traditional teahouse in autumn",
+      "ko": "가을의 전통 찻집",
+      "ja": "秋の伝統茶屋",
+      "zh": "秋天的传统茶馆",
+      "zht": "秋天的傳統茶館"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "An ugly fruit with a famous smell",
+        "ko": "못생겼지만 향으로 유명해요",
+        "ja": "見た目より香りで有名",
+        "zh": "这里的木瓜不是热带水果",
+        "zht": "這裡的木瓜不是熱帶水果"
+      },
+      "p": [
+        {
+          "en": "Mogwa, or Chinese quince, is lumpy, hard and too astringent to eat raw. But one fruit can scent a whole room, so people used to leave one in the living room or the car.",
+          "ko": "모과는 울퉁불퉁하고 단단하고 떫어서 그냥 먹기 어려워요. 그런데 하나만 있어도 방 안이 향긋해져서, 거실이나 차 안에 두기도 했어요.",
+          "ja": "モグァはかりんのこと。でこぼこで硬く、渋くて生では食べにくい果物です。でも、ひとつ置くだけで部屋中がいい香りになるので、居間や車の中に置く人もいました。",
+          "zh": "它是光皮木瓜，不是我们常吃的番木瓜。表面凹凸不平，又硬又涩，很难直接吃。可是只要放一颗，整个房间都香，所以从前有人把它放在客厅或车里。",
+          "zht": "它是光皮木瓜，不是我們常吃的番木瓜。表面凹凸不平，又硬又澀，很難直接吃。可是只要放一顆，整個房間都香，所以從前有人把它放在客廳或車裡。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "So how do you drink a hard fruit?",
+        "ko": "단단한 과일을 어떻게 마셔요?",
+        "ja": "硬い果物をどうやって飲むの？",
+        "zh": "这么硬的水果怎么喝？",
+        "zht": "這麼硬的水果怎麼喝？"
+      },
+      "p": [
+        {
+          "en": "It is sliced thin and left in honey or sugar until the scent moves into the syrup. Then a spoonful meets hot water, with a few slices floating on top.",
+          "ko": "얇게 썰어 꿀이나 설탕에 재워 두면 향이 천천히 배어 나와요. 거기에 뜨거운 물을 부으면 모과 조각이 동동 떠요.",
+          "ja": "薄く切って、はちみつや砂糖に漬けておくと、香りがゆっくりシロップに移ります。お湯を注げば、かりんの薄切りがふわりと浮かびます。",
+          "zh": "切成薄片，用蜂蜜或糖腌着，香气就慢慢进到糖浆里。倒入热水，木瓜片就会轻轻浮起来。",
+          "zht": "切成薄片，用蜂蜜或糖醃著，香氣就慢慢進到糖漿裡。倒入熱水，木瓜片就會輕輕浮起來。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "When is it good?",
+        "ko": "언제 가장 맛있어요?",
+        "ja": "いつがおいしい？",
+        "zh": "什么时候最好喝？",
+        "zht": "什麼時候最好喝？"
+      },
+      "p": [
+        {
+          "en": "Late autumn, when the fruit turns yellow. The cup smells a little like pear, a little like apple, and a little like flowers.",
+          "ko": "모과가 노랗게 익는 늦가을이에요. 배 같기도 하고 사과 같기도 하고 꽃 같기도 한 향이 나요.",
+          "ja": "実が黄色く熟す晩秋です。梨のような、りんごのような、花のような香りがします。",
+          "zh": "深秋，果子变黄的时候。闻起来有点像梨，有点像苹果，还有点像花。",
+          "zht": "深秋，果子變黃的時候。聞起來有點像梨，有點像蘋果，還有點像花。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "한국민족문화대백과사전: 모과차",
+      "https://encykorea.aks.ac.kr/Article/E0018445"
+    ],
+    [
+      "Wikipedia: Korean tea",
+      "https://en.wikipedia.org/wiki/Korean_tea"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Korean.tea-Mogwacha-01.jpg",
+    "author": "abex",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+}

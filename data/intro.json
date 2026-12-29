@@ -1,0 +1,45 @@
+{
+  "설명": "첫 화면 소개 영상에 나온 사진의 출처. 여기에 없는 음료는 data/drinks/ 의 사진과 같은 사진",
+  "file": "assets/intro.mp4",
+  "poster": "assets/intro.jpg",
+  "drinks": [
+    "sikhye",
+    "omija",
+    "sujeonggwa",
+    "subak-hwachae",
+    "misugaru",
+    "bokbunja-cha",
+    "hobak-sikhye",
+    "nokcha",
+    "gyulgang-cha",
+    "boricha",
+    "yujacha",
+    "yeonkkot-cha",
+    "daechu-cha",
+    "saenggang-cha",
+    "gukhwa-cha",
+    "ssanghwa-cha",
+    "maesil-cha",
+    "mogwa-cha",
+    "baesuk",
+    "sungnyung",
+    "makgeolli"
+  ],
+  "other_photos": {
+    "hobak-sikhye": {
+      "page": "https://commons.wikimedia.org/wiki/File:Hobak-sikhye_1.jpg",
+      "author": "대경라이프",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "yujacha": {
+      "page": "https://commons.wikimedia.org/wiki/File:Korean_yuja_tea.jpg",
+      "author": "Drew Lietzow",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Korean_yuja_tea.jpg"
+    }
+  },
+  "music": "Poor But Happy, HoliznaCC0 (CC0)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+}

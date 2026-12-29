@@ -1,0 +1,145 @@
+{
+  "id": "sujeonggwa",
+  "name": {
+    "en": "Sujeonggwa",
+    "ko": "수정과",
+    "ja": "スジョングァ",
+    "zh": "水正果",
+    "zht": "水正果"
+  },
+  "hangul": "수정과",
+  "say": "Sujeonggwa",
+  "say_ja": "スジョングァ",
+  "keywords": [
+    "sujeonggwa",
+    "cinnamon punch",
+    "수정과"
+  ],
+  "playlist": "",
+  "kind": {
+    "en": "Cinnamon ginger punch",
+    "ko": "계피와 생강 향의 음료",
+    "ja": "シナモンと生姜の甘い飲みもの",
+    "zh": "肉桂生姜甜饮",
+    "zht": "肉桂生薑甜飲"
+  },
+  "meta": {
+    "en": "Sujeonggwa (수정과): Cinnamon ginger punch. Dark, sweet and spicy, with a soft dried persimmon waiting at the bottom.",
+    "ko": "수정과, 계피와 생강 향의 음료. 진하고 달콤하면서 알싸해요. 바닥에는 말랑해진 곶감이 기다리고 있어요.",
+    "ja": "スジョングァ、シナモンと生姜の甘い飲みもの。濃くて甘くて、ぴりっとスパイシー。底には、やわらかくなった干し柿が待っています。",
+    "zh": "水正果（수정과），肉桂生姜甜饮。颜色深，味道甜，还带点辛香。碗底藏着一颗泡软的柿饼。",
+    "zht": "水正果（수정과），肉桂生薑甜飲。顏色深，味道甜，還帶點辛香。碗底藏著一顆泡軟的柿餅。"
+  },
+  "lead": {
+    "en": "Dark, sweet and spicy, with a soft dried persimmon waiting at the bottom.",
+    "ko": "진하고 달콤하면서 알싸해요. 바닥에는 말랑해진 곶감이 기다리고 있어요.",
+    "ja": "濃くて甘くて、ぴりっとスパイシー。底には、やわらかくなった干し柿が待っています。",
+    "zh": "颜色深，味道甜，还带点辛香。碗底藏着一颗泡软的柿饼。",
+    "zht": "顏色深，味道甜，還帶點辛香。碗底藏著一顆泡軟的柿餅。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Cinnamon, ginger and honeyed sweetness",
+      "ko": "계피와 생강 향, 진한 단맛",
+      "ja": "シナモンと生姜、しっかり甘い",
+      "zh": "肉桂和生姜香，甜味浓",
+      "zht": "肉桂和生薑香，甜味濃"
+    },
+    "served": {
+      "en": "Ice cold",
+      "ko": "아주 차갑게",
+      "ja": "よく冷やして",
+      "zh": "冰镇",
+      "zht": "冰鎮"
+    },
+    "alcohol": {
+      "en": "None",
+      "ko": "없어요",
+      "ja": "なし",
+      "zh": "无",
+      "zht": "無"
+    },
+    "allergens": {
+      "en": "Cinnamon, often pine nuts",
+      "ko": "계피, 잣을 띄우는 경우가 많아요",
+      "ja": "シナモン。松の実入りも多い",
+      "zh": "肉桂，常撒松子",
+      "zht": "肉桂，常撒松子"
+    },
+    "where": {
+      "en": "After a meal at a Korean restaurant",
+      "ko": "한식당에서 식사 뒤에",
+      "ja": "韓国料理店で、食事のあとに",
+      "zh": "韩餐馆，饭后喝",
+      "zht": "韓餐館，飯後喝"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "It looks like cola. It isn’t.",
+        "ko": "콜라 같지만 아니에요",
+        "ja": "コーラみたいだけど、ちがいます",
+        "zh": "看着像可乐，其实不是",
+        "zht": "看著像可樂，其實不是"
+      },
+      "p": [
+        {
+          "en": "That deep brown comes from cinnamon and ginger. The two are often simmered separately, because each one’s scent fades when they share a pot.",
+          "ko": "이 진한 갈색은 계피와 생강에서 나와요. 함께 끓이면 서로의 향이 줄어들어서, 따로 끓인 뒤 합치기도 해요.",
+          "ja": "この濃い茶色は、シナモンと生姜の色。一緒に煮るとおたがいの香りが弱くなるので、別々に煮てから合わせることもあります。",
+          "zh": "这种深棕色来自肉桂和生姜。两样放在一起煮，彼此的香气会变淡，所以也有人分开煮好再混合。",
+          "zht": "這種深棕色來自肉桂和生薑。兩樣放在一起煮，彼此的香氣會變淡，所以也有人分開煮好再混合。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "What is that at the bottom?",
+        "ko": "바닥에 있는 건 뭐예요?",
+        "ja": "底にあるのは何？",
+        "zh": "碗底是什么？",
+        "zht": "碗底是什麼？"
+      },
+      "p": [
+        {
+          "en": "A dried persimmon. It soaks up the spiced water and turns soft and jammy. Many people save it for last.",
+          "ko": "곶감이에요. 알싸한 물을 머금어 말랑하고 촉촉해져요. 아껴 두었다가 마지막에 먹는 사람도 많아요.",
+          "ja": "干し柿です。スパイスのきいた甘い汁を吸って、とろりとやわらかくなります。最後の楽しみに取っておく人もたくさんいます。",
+          "zh": "是柿饼。它吸满了带着辛香的甜水，变得又软又润。很多人会把它留到最后吃。",
+          "zht": "是柿餅。它吸滿了帶著辛香的甜水，變得又軟又潤。很多人會把它留到最後吃。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "A drink for New Year guests",
+        "ko": "설날 손님을 기다리던 음료",
+        "ja": "お正月のお客さまのために",
+        "zh": "为新年客人准备的饮料",
+        "zht": "為新年客人準備的飲料"
+      },
+      "p": [
+        {
+          "en": "Families used to have it ready for visitors who came to bow at Seollal, the Lunar New Year, right next to a bowl of sikhye. Today it is a common last sip after a big meal.",
+          "ko": "설날에 세배하러 온 손님에게 내려고 식혜와 나란히 준비해 두던 음료예요. 요즘은 푸짐한 식사 뒤에 마지막 한 모금으로 자주 만나요.",
+          "ja": "ソルラル（旧正月）のあいさつに来るお客さまのために、シッケと並べて用意しておく飲みものでした。今は、ごちそうのあとの最後のひと口としておなじみです。",
+          "zh": "从前，人们会把它和甜米露一起备好，招待春节来拜年的客人。现在，它常常是一顿大餐后的最后一口。",
+          "zht": "從前，人們會把它和甜米露一起備好，招待春節來拜年的客人。現在，它常常是一頓大餐後的最後一口。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "한국민족문화대백과사전: 수정과",
+      "https://encykorea.aks.ac.kr/Article/E0031667"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Sujeonggwa.jpg",
+    "author": "lazy fri13th",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "id": "ssanghwa-cha",
+  "name": {
+    "en": "Ssanghwa-cha",
+    "ko": "쌍화차",
+    "ja": "サンファ茶（双和茶）",
+    "zh": "双和茶",
+    "zht": "雙和茶"
+  },
+  "hangul": "쌍화차",
+  "say": "Ssanghwa-cha",
+  "say_ja": "サンファチャ",
+  "keywords": [
+    "ssanghwa",
+    "쌍화차",
+    "쌍화탕"
+  ],
+  "playlist": "",
+  "kind": {
+    "en": "Herbal tea with nuts and jujube",
+    "ko": "약재와 견과를 넣은 차",
+    "ja": "薬草とナッツのお茶",
+    "zh": "加了坚果的草本茶",
+    "zht": "加了堅果的草本茶"
+  },
+  "meta": {
+    "en": "Ssanghwa-cha (쌍화차): Herbal tea with nuts and jujube. Nearly black, bittersweet and packed with nuts. This is the serious one.",
+    "ko": "쌍화차, 약재와 견과를 넣은 차. 거의 까맣고, 쌉싸름하면서 달고, 견과가 가득해요. 이 목록에서 가장 진지한 차예요.",
+    "ja": "サンファ茶（双和茶）、薬草とナッツのお茶。ほとんど真っ黒で、ほろ苦く甘く、ナッツがたっぷり。このリストでいちばん本格派です。",
+    "zh": "双和茶（쌍화차），加了坚果的草本茶。颜色近乎黑色，苦中带甜，满满都是坚果。这是名单里最“认真”的一杯。",
+    "zht": "雙和茶（쌍화차），加了堅果的草本茶。顏色近乎黑色，苦中帶甜，滿滿都是堅果。這是名單裡最「認真」的一杯。"
+  },
+  "lead": {
+    "en": "Nearly black, bittersweet and packed with nuts. This is the serious one.",
+    "ko": "거의 까맣고, 쌉싸름하면서 달고, 견과가 가득해요. 이 목록에서 가장 진지한 차예요.",
+    "ja": "ほとんど真っ黒で、ほろ苦く甘く、ナッツがたっぷり。このリストでいちばん本格派です。",
+    "zh": "颜色近乎黑色，苦中带甜，满满都是坚果。这是名单里最“认真”的一杯。",
+    "zht": "顏色近乎黑色，苦中帶甜，滿滿都是堅果。這是名單裡最「認真」的一杯。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Bitter herbs, sweet finish, crunchy nuts",
+      "ko": "쌉싸름한 약재, 달콤한 끝맛",
+      "ja": "薬草の苦み、甘い後味、ナッツの食感",
+      "zh": "草药的苦，甜甜的尾韵，坚果口感",
+      "zht": "草藥的苦，甜甜的尾韻，堅果口感"
+    },
+    "served": {
+      "en": "Hot",
+      "ko": "뜨겁게",
+      "ja": "熱々で",
+      "zh": "热饮",
+      "zht": "熱飲"
+    },
+    "alcohol": {
+      "en": "None",
+      "ko": "없어요",
+      "ja": "なし",
+      "zh": "无",
+      "zht": "無"
+    },
+    "allergens": {
+      "en": "Tree nuts, sometimes egg yolk",
+      "ko": "견과류, 달걀노른자를 넣기도 해요",
+      "ja": "ナッツ類。卵黄を入れることもある",
+      "zh": "坚果，有些会加蛋黄",
+      "zht": "堅果，有些會加蛋黃"
+    },
+    "where": {
+      "en": "An old-style teahouse",
+      "ko": "옛날식 찻집",
+      "ja": "昔ながらの茶屋",
+      "zh": "老式茶馆",
+      "zht": "老式茶館"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "Tea or medicine?",
+        "ko": "차예요, 약이에요?",
+        "ja": "お茶？それとも薬？",
+        "zh": "是茶还是药？",
+        "zht": "是茶還是藥？"
+      },
+      "p": [
+        {
+          "en": "It began as ssanghwa-tang, a traditional herbal brew with peony root, rehmannia, angelica and cinnamon. Teahouses made it sweeter and added chestnuts, jujubes and nuts.",
+          "ko": "작약, 숙지황, 당귀, 계피를 달인 쌍화탕에서 시작됐어요. 찻집에서 더 달게 만들고 밤, 대추, 견과를 넣으면서 지금의 쌍화차가 되었어요.",
+          "ja": "はじまりは、芍薬、地黄、当帰、桂皮などを煎じた「双和湯」という伝統の薬草湯です。茶屋が甘くして、栗、なつめ、ナッツを入れ、今のサンファ茶になりました。",
+          "zh": "它源自“双和汤”，一种用芍药、熟地黄、当归和桂皮熬成的传统草药汤。茶馆把它做得更甜，再加上栗子、红枣和坚果，就成了双和茶。",
+          "zht": "它源自「雙和湯」，一種用芍藥、熟地黃、當歸和桂皮熬成的傳統草藥湯。茶館把它做得更甜，再加上栗子、紅棗和堅果，就成了雙和茶。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "The street that smells like herbs",
+        "ko": "골목에서 약재 향이 나요",
+        "ja": "薬草の香りがする通り",
+        "zh": "飘着草药香的街",
+        "zht": "飄著草藥香的街"
+      },
+      "p": [
+        {
+          "en": "In Jeongeup, in the south-west, one lane is lined with ssanghwa-cha teahouses, about forty of them. Some brew it with around twenty ingredients.",
+          "ko": "전북 정읍에는 쌍화차 찻집 40여 곳이 모인 거리가 있어요. 스무 가지쯤 되는 재료를 넣는 집도 있어요.",
+          "ja": "南西部の井邑（チョンウプ）には、サンファ茶の店が40軒ほど集まる通りがあります。20種類ほどの材料を使うお店もあります。",
+          "zh": "在韩国西南部的井邑，有一条街聚集了大约四十家双和茶馆。有的店会放二十种左右的材料。",
+          "zht": "在韓國西南部的井邑，有一條街聚集了大約四十家雙和茶館。有的店會放二十種左右的材料。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "What is the egg yolk for?",
+        "ko": "달걀노른자는 왜 넣어요?",
+        "ja": "卵の黄身はどうして？",
+        "zh": "为什么放蛋黄？",
+        "zht": "為什麼放蛋黃？"
+      },
+      "p": [
+        {
+          "en": "In old coffee houses called dabang, a raw yolk was dropped into the cup, and some places still do it. You can ask for it without. And because it is made with medicinal herbs, check with a doctor first if you are pregnant or taking medicine.",
+          "ko": "옛날 다방에서는 날달걀 노른자를 동동 띄워 주었고, 지금도 그런 집이 있어요. 원하지 않으면 빼 달라고 하면 돼요. 약재가 들어가니 임신 중이거나 약을 먹고 있다면 먼저 의사와 상의하세요.",
+          "ja": "昔の喫茶店「タバン」では、生の黄身を浮かべて出しました。今もそうするお店があります。苦手なら、抜いてもらえば大丈夫。薬草を使っているので、妊娠中の人や薬を飲んでいる人は、先に医師に相談してください。",
+          "zh": "从前的老咖啡馆“茶房”会在杯里放一颗生蛋黄，现在有些店还这样做。不想要的话，可以请店家不放。因为含有草药，怀孕或正在服药的人，请先问过医生。",
+          "zht": "從前的老咖啡館「茶房」會在杯裡放一顆生蛋黃，現在有些店還這樣做。不想要的話，可以請店家不放。因為含有草藥，懷孕或正在服藥的人，請先問過醫生。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "한국관광공사: 정읍 쌍화차거리",
+      "https://www.ktriptips.com/kor/tourspot/2047242"
+    ],
+    [
+      "Wikipedia: Korean tea",
+      "https://en.wikipedia.org/wiki/Korean_tea"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Ssanghwatang_(herb_tonic_tea).jpg",
+    "author": "국립국어원 (National Institute of Korean Language)",
+    "license": "CC BY-SA 2.0 KR",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/"
+  }
+}

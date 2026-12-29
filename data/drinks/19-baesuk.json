@@ -1,0 +1,149 @@
+{
+  "id": "baesuk",
+  "name": {
+    "en": "Baesuk",
+    "ko": "배숙",
+    "ja": "ペスク",
+    "zh": "梨熟",
+    "zht": "梨熟"
+  },
+  "hangul": "배숙",
+  "say": "Baesuk",
+  "say_ja": "ペスク",
+  "keywords": [
+    "baesuk",
+    "bae-suk",
+    "배숙"
+  ],
+  "playlist": "",
+  "kind": {
+    "en": "Poached pear punch",
+    "ko": "통후추를 박아 익힌 배 음료",
+    "ja": "梨と生姜の甘い飲みもの",
+    "zh": "生姜炖梨甜饮",
+    "zht": "生薑燉梨甜飲"
+  },
+  "meta": {
+    "en": "Baesuk (배숙): Poached pear punch. A slice of pear, dotted with peppercorns, resting in sweet ginger water. Once a palace drink.",
+    "ko": "배숙, 통후추를 박아 익힌 배 음료. 통후추를 박은 배 한 조각이 달콤한 생강물에 잠겨 있어요. 한때는 궁중 음료였어요.",
+    "ja": "ペスク、梨と生姜の甘い飲みもの。粒こしょうをさした梨が、甘い生姜水の中に。かつては宮廷の飲みものでした。",
+    "zh": "梨熟（배숙），生姜炖梨甜饮。嵌着胡椒粒的梨，泡在甜甜的姜水里。它曾经是宫廷饮料。",
+    "zht": "梨熟（배숙），生薑燉梨甜飲。嵌著胡椒粒的梨，泡在甜甜的薑水裡。它曾經是宮廷飲料。"
+  },
+  "lead": {
+    "en": "A slice of pear, dotted with peppercorns, resting in sweet ginger water. Once a palace drink.",
+    "ko": "통후추를 박은 배 한 조각이 달콤한 생강물에 잠겨 있어요. 한때는 궁중 음료였어요.",
+    "ja": "粒こしょうをさした梨が、甘い生姜水の中に。かつては宮廷の飲みものでした。",
+    "zh": "嵌着胡椒粒的梨，泡在甜甜的姜水里。它曾经是宫廷饮料。",
+    "zht": "嵌著胡椒粒的梨，泡在甜甜的薑水裡。它曾經是宮廷飲料。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Sweet pear, a hint of ginger and pepper",
+      "ko": "달콤한 배에 생강과 후추 향",
+      "ja": "甘い梨に、生姜とこしょうの香り",
+      "zh": "清甜的梨，带一点姜和胡椒香",
+      "zht": "清甜的梨，帶一點薑和胡椒香"
+    },
+    "served": {
+      "en": "Cold, sometimes warm",
+      "ko": "차갑게, 가끔 따뜻하게",
+      "ja": "冷たく、ときどき温かく",
+      "zh": "冷饮，有时热饮",
+      "zht": "冷飲，有時熱飲"
+    },
+    "alcohol": {
+      "en": "None",
+      "ko": "없어요",
+      "ja": "なし",
+      "zh": "无",
+      "zht": "無"
+    },
+    "allergens": {
+      "en": "Often pine nuts",
+      "ko": "잣을 띄우는 경우가 많아요",
+      "ja": "松の実を浮かべることが多い",
+      "zh": "常撒松子",
+      "zht": "常撒松子"
+    },
+    "where": {
+      "en": "A traditional Korean course restaurant",
+      "ko": "한정식집",
+      "ja": "韓定食のお店",
+      "zh": "韩定食餐厅",
+      "zht": "韓定食餐廳"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "Is that pepper in the pear?",
+        "ko": "배에 박힌 게 후추예요?",
+        "ja": "梨にささっているのは、こしょう？",
+        "zh": "梨上面的是胡椒吗？",
+        "zht": "梨上面的是胡椒嗎？"
+      },
+      "p": [
+        {
+          "en": "Yes. Whole peppercorns are pressed into the pear before it simmers. You don’t have to bite them. They just leave a quiet warmth behind.",
+          "ko": "맞아요. 배에 통후추를 콕콕 박아서 끓여요. 후추를 꼭 씹지 않아도 돼요. 조용한 따뜻함만 남겨 주거든요.",
+          "ja": "そうです。梨に粒こしょうをさしてから煮ます。こしょうは無理にかまなくて大丈夫。静かな温かさだけを残してくれます。",
+          "zh": "是的。人们先把整粒胡椒嵌进梨里，再一起煮。胡椒不用咬，它只会留下一丝温和的暖意。",
+          "zht": "是的。人們先把整粒胡椒嵌進梨裡，再一起煮。胡椒不用咬，它只會留下一絲溫和的暖意。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "From the palace",
+        "ko": "궁궐에서 온 음료",
+        "ja": "宮廷から来た飲みもの",
+        "zh": "来自宫廷的饮料",
+        "zht": "來自宮廷的飲料"
+      },
+      "p": [
+        {
+          "en": "In the Joseon era it was mostly a palace drink, hardly seen in ordinary homes. Now it often arrives as dessert at the end of a traditional course meal.",
+          "ko": "조선 시대에는 주로 궁중에서 마셨고 여염집에서는 보기 어려웠다고 해요. 지금은 한정식의 마지막에 후식으로 자주 나와요.",
+          "ja": "朝鮮時代には主に宮中で飲まれ、ふつうの家ではあまり見られなかったそうです。今は、韓定食の最後にデザートとしてよく出てきます。",
+          "zh": "据说在朝鲜时代，它主要出现在宫里，普通人家很少见到。现在，它常作为韩定食的饭后甜点。",
+          "zht": "據說在朝鮮時代，它主要出現在宮裡，普通人家很少見到。現在，它常作為韓定食的飯後甜點。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "How do you eat it?",
+        "ko": "어떻게 먹어요?",
+        "ja": "どうやって食べる？",
+        "zh": "怎么吃？",
+        "zht": "怎麼吃？"
+      },
+      "p": [
+        {
+          "en": "With a spoon. Sip the ginger water, then cut into the pear. Korean pears are big and juicy, so it stays full of flavour even after cooking.",
+          "ko": "숟가락으로요. 생강물을 먼저 한 모금 마시고, 배를 잘라 드세요. 한국 배는 크고 물이 많아서 익혀도 맛이 가득해요.",
+          "ja": "スプーンで。まず生姜水をひと口、それから梨をくずして食べます。韓国の梨は大きくてみずみずしいので、煮てもしっかりおいしいです。",
+          "zh": "用勺子。先喝一口姜水，再把梨切开吃。韩国梨又大又多汁，煮过之后依然很有味道。",
+          "zht": "用湯匙。先喝一口薑水，再把梨切開吃。韓國梨又大又多汁，煮過之後依然很有味道。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "한국민족문화대백과사전: 배숙",
+      "https://encykorea.aks.ac.kr/Article/E0021894"
+    ],
+    [
+      "Wikipedia: Baesuk",
+      "https://en.wikipedia.org/wiki/Baesuk"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Korean_beverage-Baesuk-01.jpg",
+    "author": "Alan Chan",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+}

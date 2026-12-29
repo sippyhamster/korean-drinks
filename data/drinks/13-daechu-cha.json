@@ -1,0 +1,149 @@
+{
+  "id": "daechu-cha",
+  "name": {
+    "en": "Daechu-cha",
+    "ko": "대추차",
+    "ja": "テチュ茶（なつめ茶）",
+    "zh": "红枣茶",
+    "zht": "紅棗茶"
+  },
+  "hangul": "대추차",
+  "say": "Daechu-cha",
+  "say_ja": "テチュチャ",
+  "keywords": [
+    "daechu",
+    "jujube",
+    "대추차"
+  ],
+  "playlist": "",
+  "kind": {
+    "en": "Jujube tea",
+    "ko": "진하게 달인 대추 차",
+    "ja": "じっくり煮込んだなつめのお茶",
+    "zh": "慢慢熬煮的红枣茶",
+    "zht": "慢慢熬煮的紅棗茶"
+  },
+  "meta": {
+    "en": "Daechu-cha (대추차): Jujube tea. Thick, dark red and naturally sweet. Closer to a warm dessert than a cup of tea.",
+    "ko": "대추차, 진하게 달인 대추 차. 걸쭉하고 검붉고 저절로 달아요. 차라기보다 따뜻한 디저트에 가까워요.",
+    "ja": "テチュ茶（なつめ茶）、じっくり煮込んだなつめのお茶。とろりと濃く、深い赤色で、自然に甘い。お茶というより、温かいデザートのようです。",
+    "zh": "红枣茶（대추차），慢慢熬煮的红枣茶。浓稠、深红，自带甜味。与其说是茶，更像一碗热甜品。",
+    "zht": "紅棗茶（대추차），慢慢熬煮的紅棗茶。濃稠、深紅，自帶甜味。與其說是茶，更像一碗熱甜點。"
+  },
+  "lead": {
+    "en": "Thick, dark red and naturally sweet. Closer to a warm dessert than a cup of tea.",
+    "ko": "걸쭉하고 검붉고 저절로 달아요. 차라기보다 따뜻한 디저트에 가까워요.",
+    "ja": "とろりと濃く、深い赤色で、自然に甘い。お茶というより、温かいデザートのようです。",
+    "zh": "浓稠、深红，自带甜味。与其说是茶，更像一碗热甜品。",
+    "zht": "濃稠、深紅，自帶甜味。與其說是茶，更像一碗熱甜點。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Deep and sweet, like dates",
+      "ko": "대추의 깊고 진한 단맛",
+      "ja": "なつめの深い甘み",
+      "zh": "浓郁的枣香和甜味",
+      "zht": "濃郁的棗香和甜味"
+    },
+    "served": {
+      "en": "Hot",
+      "ko": "뜨겁게",
+      "ja": "熱々で",
+      "zh": "热饮",
+      "zht": "熱飲"
+    },
+    "alcohol": {
+      "en": "None",
+      "ko": "없어요",
+      "ja": "なし",
+      "zh": "无",
+      "zht": "無"
+    },
+    "allergens": {
+      "en": "Often topped with pine nuts",
+      "ko": "잣을 띄우는 경우가 많아요",
+      "ja": "松の実を浮かべることが多い",
+      "zh": "常撒松子",
+      "zht": "常撒松子"
+    },
+    "where": {
+      "en": "An old teahouse, on a cold day",
+      "ko": "추운 날, 오래된 찻집",
+      "ja": "寒い日に、古い茶屋で",
+      "zh": "冷天去老茶馆",
+      "zht": "冷天去老茶館"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "Why is it so thick?",
+        "ko": "왜 이렇게 걸쭉해요?",
+        "ja": "どうしてこんなにとろとろ？",
+        "zh": "为什么这么浓？",
+        "zht": "為什麼這麼濃？"
+      },
+      "p": [
+        {
+          "en": "Time. The jujubes simmer until they fall apart, and one teahouse in Seoul says its pot stays on for eight hours or more. What you drink is almost the whole fruit.",
+          "ko": "시간 덕분이에요. 대추가 다 풀어질 때까지 뭉근히 달여요. 서울의 한 찻집은 여덟 시간 넘게 끓인대요. 그래서 대추를 거의 통째로 마시는 셈이에요.",
+          "ja": "時間のおかげです。なつめがくずれるまで、ことこと煮込みます。ソウルのある茶屋では8時間以上も煮るそうです。実をほとんどまるごと飲んでいるようなものです。",
+          "zh": "靠的是时间。红枣要一直煮到化开，首尔有一家茶馆说要煮八个小时以上。你喝下去的，几乎就是整颗红枣。",
+          "zht": "靠的是時間。紅棗要一直煮到化開，首爾有一家茶館說要煮八個小時以上。你喝下去的，幾乎就是整顆紅棗。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "A fruit for weddings",
+        "ko": "결혼식에 나오는 열매",
+        "ja": "結婚式に出てくる実",
+        "zh": "婚礼上的果子",
+        "zht": "婚禮上的果子"
+      },
+      "p": [
+        {
+          "en": "At a traditional Korean wedding, the parents toss jujubes to the couple as a wish for many children. The same red fruit is all over holiday tables too.",
+          "ko": "전통 혼례에서는 부모님이 신랑 신부에게 대추를 던져 줘요. 아이를 많이 낳고 잘 살라는 마음이에요. 명절 상에도 빠지지 않는 열매예요.",
+          "ja": "韓国の伝統的な婚礼では、親が新郎新婦になつめを投げます。子宝に恵まれますように、という願いをこめて。韓国の名節の食卓にも欠かせません。",
+          "zh": "在韩国传统婚礼上，父母会把红枣抛给新人，祝他们早生贵子、儿孙满堂。逢年过节的餐桌上也少不了它。",
+          "zht": "在韓國傳統婚禮上，父母會把紅棗拋給新人，祝他們早生貴子、兒孫滿堂。逢年過節的餐桌上也少不了它。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Is it sweet?",
+        "ko": "많이 달아요?",
+        "ja": "とても甘い？",
+        "zh": "会很甜吗？",
+        "zht": "會很甜嗎？"
+      },
+      "p": [
+        {
+          "en": "Yes, but it is the fruit talking. Many places add little or no sugar, and some add a spoon of honey.",
+          "ko": "달아요. 하지만 대추에서 나온 단맛이에요. 설탕을 거의 안 넣는 집도 많고, 꿀을 한 숟갈 넣기도 해요.",
+          "ja": "甘いですが、なつめそのものの甘さです。砂糖をほとんど入れないお店も多く、はちみつをひとさじ加えることもあります。",
+          "zh": "会，不过那是红枣自己的甜。很多店几乎不加糖，也有的会加一勺蜂蜜。",
+          "zht": "會，不過那是紅棗自己的甜。很多店幾乎不加糖，也有的會加一匙蜂蜜。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "VISITKOREA: Jujube Tea",
+      "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=181190"
+    ],
+    [
+      "The Korea Herald: Traditional leafless brews",
+      "https://www.koreaherald.com/article/10336019"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Korean.tea-Daechucha-01.jpg",
+    "author": "by LWY",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+}
