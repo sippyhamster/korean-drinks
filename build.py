@@ -137,6 +137,8 @@ def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None):
     if ld:
         ldtag = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c") + "</script>\n"
     mail = f'<p class="contact">{u["contact"]} <a href="mailto:{e(SITE["email"])}">{e(SITE["email"])}</a></p>' if SITE.get("email") else ""
+    if mail and u.get("fix"):  # 원어민이 어색한 번역을 알려 줄 수 있게
+        mail += f'<p class="contact"><a href="mailto:{e(SITE["email"])}?subject=Sippy%20Hamster%20translation%20({lang})">{u["fix"]}</a></p>'
     more_css = f'\n<link rel="stylesheet" href="{up}assets/fonts-{lang}.css">' if lang in ("ja", "zh", "zht") else ""
     return f'''<!DOCTYPE html>
 <html lang="{TAG[lang]}">
