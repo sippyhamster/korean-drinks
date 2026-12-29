@@ -4,7 +4,7 @@
 사용법:  python3 build.py
 음료를 추가하려면 data/drinks/ 에 json, assets/photos/ 에 같은 id 의 사진을 넣고 다시 실행하세요.
 """
-import glob, html, json, os, re, shutil
+import glob, hashlib, html, json, os, re, shutil
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "site")
@@ -284,6 +284,14 @@ def credits(lang):
     return layout(lang, "credits.html", f'{u["credits"]} | Sippy Hamster', u["credits_p"], body)
 
 
+def fresh(text):
+    """파일 내용이 바뀌면 주소도 바뀌게 해서, 방문자가 예전 사진을 보지 않게 함"""
+    def tag(m):
+        with open(os.path.join(ROOT, m.group(1)), "rb") as f:
+            return f"{m.group(1)}?v={hashlib.md5(f.read()).hexdigest()[:8]}"
+    return re.sub(r"(assets/[\w./-]+\.(?:jpg|png|css|js))", tag, text)
+
+
 def main():
     shutil.rmtree(OUT, ignore_errors=True)
     os.makedirs(os.path.join(OUT, "ko"))
@@ -295,7 +303,7 @@ def main():
             made[d["id"] + ".html"] = drink_page(d, i, lang)
         for name, text in made.items():
             with open(os.path.join(OUT, folder, name), "w", encoding="utf-8") as f:
-                f.write(text)
+                f.write(fresh(text))
             pages.append(folder + ("" if name == "index.html" else name))
     if SITE_URL:
         with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as f:
