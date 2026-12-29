@@ -37,6 +37,18 @@
       "author": "Drew Lietzow",
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Korean_yuja_tea.jpg"
+    },
+    "maesil-cha": {
+      "page": "https://commons.wikimedia.org/wiki/File:Maesil-cha.jpg",
+      "author": "lazy fri13th",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "sungnyung": {
+      "page": "https://commons.wikimedia.org/wiki/File:Sungnyung_2.jpg",
+      "author": "국립국어원 (National Institute of Korean Language)",
+      "license": "CC BY-SA 2.0 KR",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/"
     }
   },
   "music": "Poor But Happy, HoliznaCC0 (CC0)",
