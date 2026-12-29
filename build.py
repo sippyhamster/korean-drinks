@@ -43,7 +43,7 @@ UI = {
         "next": "Next drink", "sources": "Where we checked", "credits": "Photo credits", "home": "All drinks",
         "guide": "{} ({}): what it is and how to order it | Sippy Hamster", "say": "Say it like this",
         "adult": "Contains alcohol. For adults only.", "skip": "Skip to content", "other": "한국어",
-        "credits_p": "The photos below were cropped, and the sikhye photo was also colour-adjusted. The edited photos are shared under the same licences. Video thumbnails are from our own channel; photo credits for each video are in its YouTube description.",
+        "credits_p": "The photos below were cropped, and the sikhye and makgeolli photos were also colour-adjusted. Edited versions of the Creative Commons photos are shared under the same licences. Video thumbnails are from our own channel; photo credits for each video are in its YouTube description.",
         "contact": "Work with us",
     },
     "ko": {
@@ -64,7 +64,7 @@ UI = {
         "next": "다음 음료", "sources": "참고한 자료", "credits": "사진 출처", "home": "음료 전체",
         "guide": "{0}는 어떤 음료일까? 맛과 이야기, 주문법 | Sippy Hamster", "say": "이렇게 말해요",
         "adult": "알코올이 들어 있어요. 성인만 마실 수 있어요.", "skip": "본문으로 건너뛰기", "other": "English",
-        "credits_p": "아래 사진은 알맞게 잘라 썼고, 식혜 사진은 색도 보정했어요. 편집한 사진에는 원본과 같은 라이선스가 적용돼요. 영상 썸네일은 저희 채널의 것이고, 영상에 쓴 사진의 출처는 각 유튜브 설명란에 있어요.",
+        "credits_p": "아래 사진은 알맞게 잘라 썼고, 식혜와 막걸리 사진은 색도 보정했어요. 크리에이티브 커먼즈 사진의 편집본에는 원본과 같은 라이선스가 적용돼요. 영상 썸네일은 저희 채널의 것이고, 영상에 쓴 사진의 출처는 각 유튜브 설명란에 있어요.",
         "contact": "협업 문의",
     },
 }
@@ -109,7 +109,7 @@ def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None):
     ldtag = ""
     if ld:
         ldtag = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c") + "</script>\n"
-    mail = f'<li><a href="mailto:{e(SITE["email"])}">{u["contact"]}</a></li>' if SITE.get("email") else ""
+    mail = f'<p class="contact">{u["contact"]} <a href="mailto:{e(SITE["email"])}">{e(SITE["email"])}</a></p>' if SITE.get("email") else ""
     return f'''<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -147,7 +147,7 @@ def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None):
     <p>{u["bye_p"]}</p>
     <p class="actions"><a class="btn" href="{SUBSCRIBE}" target="_blank" rel="noopener">{u["subscribe"]}</a>
     <a class="btn line" href="{IG}" target="_blank" rel="noopener">{u["follow"]}</a></p>
-    <ul class="links"><li><a href="index.html">{u["home"]}</a></li><li><a href="credits.html">{u["credits"]}</a></li>{mail}</ul>
+    {mail}<ul class="links"><li><a href="index.html">{u["home"]}</a></li><li><a href="credits.html">{u["credits"]}</a></li></ul>
   </div>
 </footer>
 <script src="{up}assets/site.js" defer></script>

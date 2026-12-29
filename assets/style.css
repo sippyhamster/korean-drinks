@@ -191,3 +191,6 @@ legend { padding: 0; margin-bottom: .5rem; font-weight: 600; }
   .foot > img { width: 110px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+.contact { margin-bottom: .8rem; }
+.contact a { font-weight: 600; overflow-wrap: anywhere; }
