@@ -1,0 +1,118 @@
+{
+  "id": "yujacha",
+  "name": {
+    "en": "Yuja-cha",
+    "ko": "유자차"
+  },
+  "hangul": "유자차",
+  "say": "Yujacha",
+  "keywords": [
+    "yuja",
+    "유자"
+  ],
+  "playlist": "",
+  "kind": {
+    "en": "Honeyed citrus tea",
+    "ko": "새콤달콤한 유자 차"
+  },
+  "meta": {
+    "en": "Yuja-cha (유자차) is a sweet and tangy Korean citrus tea made from preserved yuja. What it tastes like, where yuja grows and how to order it in Korean.",
+    "ko": "유자차는 설탕이나 꿀에 재운 유자를 따뜻한 물에 풀어 마시는 한국 전통차예요. 맛과 향, 유자가 자라는 곳까지 알아보세요."
+  },
+  "lead": {
+    "en": "A spoonful of preserved citrus stirred into hot water. Part tea, part marmalade, and the peel at the bottom is the best bite.",
+    "ko": "재워 둔 유자를 한 숟갈 떠서 따뜻한 물에 풀어요. 바닥에 가라앉은 유자 껍질까지 떠먹어야 제맛이에요."
+  },
+  "facts": {
+    "taste": {
+      "en": "Sweet, tangy, very fragrant",
+      "ko": "새콤달콤하고 향이 진해요"
+    },
+    "served": {
+      "en": "Hot, sometimes iced",
+      "ko": "주로 따뜻하게, 가끔 차갑게"
+    },
+    "alcohol": {
+      "en": "None",
+      "ko": "없어요"
+    },
+    "allergens": {
+      "en": "Citrus; often honey",
+      "ko": "감귤류, 꿀이 들어가기도 해요"
+    },
+    "where": {
+      "en": "A café or traditional tea house",
+      "ko": "카페나 전통 찻집"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "What is yuja?",
+        "ko": "유자는 어떤 과일일까요?"
+      },
+      "p": [
+        {
+          "en": "Yuja is a bumpy yellow citrus with a scent stronger than its size. You may know it by its Japanese name, yuzu. It is too sour to eat like an orange, so in Korea it is sliced and kept in sugar or honey. That jar is called yuja-cheong.",
+          "ko": "유자는 울퉁불퉁한 노란 감귤류 과일이에요. 크기보다 향이 훨씬 커요. 그냥 먹기엔 시어서 설탕이나 꿀에 재워 두는데, 이걸 유자청이라고 불러요. 해외에는 일본식 이름인 ‘유주’로 더 알려져 있어요."
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Where does it come from?",
+        "ko": "어디에서 자랄까요?"
+      },
+      "p": [
+        {
+          "en": "Mostly from the warm south coast. Goheung, Wando, Jangheung and Jindo in South Jeolla Province are the names to look for on a jar. The fruit is ready in autumn, just in time for cold weather.",
+          "ko": "따뜻한 남해안에서 많이 자라요. 전남 고흥, 완도, 장흥, 진도가 대표 산지예요. 가을에 수확해서 추워질 무렵이면 유자차가 제철을 맞아요."
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "When do Koreans drink it?",
+        "ko": "언제 마실까요?"
+      },
+      "p": [
+        {
+          "en": "Winter, mostly. It is a warm cup after a meal, and what many parents make when someone in the house has a cold. Think of it as comfort rather than medicine.",
+          "ko": "주로 겨울에 마셔요. 밥 먹고 난 뒤에 한 잔, 식구 중 누가 감기 기운이 있을 때 한 잔. 약이라기보다는 마음까지 데워 주는 차예요."
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Is there caffeine?",
+        "ko": "카페인이 있나요?"
+      },
+      "p": [
+        {
+          "en": "No. It is called tea, but there are no tea leaves in it, so it works at any hour.",
+          "ko": "없어요. 이름은 차지만 찻잎이 들어가지 않아서 저녁에도 편하게 마실 수 있어요."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "VisitKorea: Yujacha",
+      "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=181906"
+    ],
+    [
+      "Herald Economy: Korean yuja tea abroad (Korean)",
+      "https://www.heraldk.com/article/2025091018185712993"
+    ],
+    [
+      "Wikipedia: Yuja tea",
+      "https://en.wikipedia.org/wiki/Yuja_tea"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Yujacha.jpg",
+    "author": "국립국어원 (National Institute of Korean Language)",
+    "license": "CC BY-SA 2.0 KR",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/"
+  }
+}

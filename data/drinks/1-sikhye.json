@@ -1,0 +1,118 @@
+{
+  "id": "sikhye",
+  "name": {
+    "en": "Sikhye",
+    "ko": "식혜"
+  },
+  "hangul": "식혜",
+  "say": "Sikhye",
+  "keywords": [
+    "sikhye",
+    "식혜"
+  ],
+  "playlist": "PLUhsiYqqf-_g",
+  "kind": {
+    "en": "Sweet rice drink",
+    "ko": "달콤한 쌀 음료"
+  },
+  "meta": {
+    "en": "Sikhye (식혜) is a sweet, ice-cold Korean rice drink with no alcohol. What it tastes like, why it is a sauna favourite, what to eat with it and how to order it.",
+    "ko": "식혜는 밥과 엿기름으로 만드는 달콤하고 시원한 한국 전통 음료예요. 맛, 찜질방 이야기, 어울리는 간식까지 짧은 영상과 함께 알아보세요."
+  },
+  "lead": {
+    "en": "A sweet, ice-cold rice drink with soft grains floating on top. Drink it, then eat the rice.",
+    "ko": "밥알이 동동 뜬 달콤하고 시원한 쌀 음료예요. 국물을 마시고 밥알까지 먹어요."
+  },
+  "facts": {
+    "taste": {
+      "en": "Mild and sweet",
+      "ko": "은은하고 달콤해요"
+    },
+    "served": {
+      "en": "Ice-cold",
+      "ko": "아주 차갑게"
+    },
+    "alcohol": {
+      "en": "None",
+      "ko": "없어요"
+    },
+    "allergens": {
+      "en": "Barley malt; some have pine nuts",
+      "ko": "보리(엿기름), 잣이 들어가기도 해요"
+    },
+    "where": {
+      "en": "A jjimjilbang, the Korean sauna",
+      "ko": "찜질방"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "How does rice become a drink?",
+        "ko": "밥이 어떻게 음료가 될까요?"
+      },
+      "p": [
+        {
+          "en": "It starts with barley. The grain sprouts, dries and becomes malt. When malt meets cooked rice in warm water, it slowly turns the starch into sugar, and the grains float up.",
+          "ko": "시작은 보리예요. 보리가 싹을 틔우고 마르면 엿기름이 돼요. 엿기름이 따뜻한 물에서 밥을 만나면 전분이 천천히 당으로 바뀌고, 밥알이 하나둘 떠올라요."
+        },
+        {
+          "en": "People once kept the pot warm on a heated floor under a blanket. Today many homes use a rice cooker, and every family does it a little differently.",
+          "ko": "옛날에는 따뜻한 아랫목에 이불을 덮어 두었고, 요즘은 밥솥을 많이 써요. 집집마다 방식은 조금씩 달라요."
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Why do Koreans drink it in a sauna?",
+        "ko": "왜 찜질방에서 식혜를 마실까요?"
+      },
+      "p": [
+        {
+          "en": "A jjimjilbang is a Korean sauna where people sweat, nap and snack for hours. Stepping out of the hot room to a big jug of icy sikhye is half the fun. Roasted eggs usually come along.",
+          "ko": "뜨거운 방에서 땀을 흘리고 나와 살얼음 낀 식혜를 마시는 순간이 찜질방의 재미예요. 옆에는 보통 맥반석 달걀이 있죠."
+        },
+        {
+          "en": "It was not always a summer thing. Sikhye was originally a drink for the cold winter months, and it is still shared on holidays after a big meal.",
+          "ko": "원래 식혜는 추운 겨울에 즐기던 음료였어요. 지금도 명절에 푸짐하게 먹고 나면 식혜를 나눠 마셔요."
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "What should you eat with it?",
+        "ko": "무엇과 함께 먹을까요?"
+      },
+      "p": [
+        {
+          "en": "Try yakgwa (soft honey cookies), songpyeon (half-moon rice cakes), yugwa (crispy puffs that melt), hotteok (hot pancakes with melted sugar) or roasted eggs.",
+          "ko": "약과, 송편, 유과, 호떡, 그리고 맥반석 달걀을 추천해요."
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Are there other kinds?",
+        "ko": "다른 식혜도 있나요?"
+      },
+      "p": [
+        {
+          "en": "Some homes add pumpkin for a golden hobak-sikhye. Andong, a city in the southeast, has a red version with chili, radish and ginger that surprises most first-timers.",
+          "ko": "호박을 넣으면 노란 호박식혜가 돼요. 안동식혜는 고춧가루와 무, 생강이 들어가 붉고 매콤해서 처음 보면 깜짝 놀라요."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Encyclopedia of Korean Culture: Sikhye (Korean)",
+      "https://encykorea.aks.ac.kr/Article/E0032592"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Korean_rice_punch-Sikhye-01A.jpg",
+    "author": "by gliuoo",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+}

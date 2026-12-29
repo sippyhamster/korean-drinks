@@ -1,0 +1,53 @@
+// 1) 영상 썸네일: 세로형이 없으면 다른 크기로 자동 교체
+document.querySelectorAll(".frame img").forEach((img) => {
+  const base = `https://i.ytimg.com/vi/${img.dataset.id}/`;
+  const rest = [base + "maxresdefault.jpg", base + "hqdefault.jpg", img.dataset.local].filter(Boolean);
+  const next = () => {
+    if (rest.length) { img.src = rest.shift(); img.loading = "eager"; }
+    else img.style.visibility = "hidden";
+  };
+  // 유튜브는 없는 썸네일 자리에 120px짜리 회색 그림을 보내므로 크기로 판별
+  const check = () => { if (img.naturalWidth <= 120) next(); };
+  img.addEventListener("error", next);
+  img.addEventListener("load", check);
+  if (img.complete && img.src) check();
+});
+
+// 2) 한국어 주문 문장
+const form = document.getElementById("order");
+if (form) {
+  const $ = (id) => document.getElementById(id);
+  const ko = $("o-ko"), ro = $("o-ro"), mean = $("o-mean"), play = $("o-play"), copy = $("o-copy");
+  const update = () => {
+    const d = form.querySelector("[name=drink]:checked"), n = form.querySelector("[name=num]:checked");
+    ko.textContent = `${d.value} ${n.value} 주세요!`;
+    ro.textContent = `${d.dataset.say} ${n.dataset.say} juseyo`;
+    mean.textContent = form.dataset.please.replace("{n}", n.dataset.name).replace("{d}", d.dataset.name);
+  };
+  form.addEventListener("change", update);
+  form.addEventListener("submit", (ev) => ev.preventDefault());
+  update();
+
+  // 기기에 한국어 음성이 있을 때만 듣기 버튼을 보여 줌
+  if ("speechSynthesis" in window) {
+    const voice = () => speechSynthesis.getVoices().find((v) => v.lang.toLowerCase().startsWith("ko"));
+    const ready = () => { play.hidden = !voice(); };
+    ready();
+    speechSynthesis.addEventListener?.("voiceschanged", ready);
+    play.addEventListener("click", () => {
+      speechSynthesis.cancel();
+      const s = new SpeechSynthesisUtterance(ko.textContent);
+      s.lang = "ko-KR"; s.voice = voice(); s.rate = 0.85;
+      speechSynthesis.speak(s);
+    });
+  }
+  if (navigator.clipboard) {
+    const label = copy.textContent;
+    copy.hidden = false;
+    copy.addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(ko.textContent); } catch { return; }
+      copy.textContent = copy.dataset.done;
+      setTimeout(() => { copy.textContent = label; }, 1600);
+    });
+  }
+}

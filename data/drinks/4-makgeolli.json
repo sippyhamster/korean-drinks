@@ -1,0 +1,116 @@
+{
+  "id": "makgeolli",
+  "name": {
+    "en": "Makgeolli",
+    "ko": "막걸리"
+  },
+  "hangul": "막걸리",
+  "say": "Makgeolli",
+  "keywords": [
+    "makgeolli",
+    "makgeoli",
+    "막걸리"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Cloudy rice wine",
+    "ko": "뽀얀 쌀 술"
+  },
+  "meta": {
+    "en": "Makgeolli (막걸리) is a cloudy, lightly fizzy Korean rice wine. How strong it is, why people drink it on rainy days, what to eat with it and how to order it.",
+    "ko": "막걸리는 쌀과 누룩으로 빚는 뽀얀 한국 전통술이에요. 도수, 비 오는 날과 파전 이야기, 마시는 법까지 알아보세요."
+  },
+  "lead": {
+    "en": "Milky, tangy and a little fizzy. This one is alcohol, and it is made for sharing.",
+    "ko": "뽀얗고 새콤하고 살짝 톡 쏴요. 이건 술이에요. 그리고 나눠 마실 때 제일 맛있어요."
+  },
+  "facts": {
+    "taste": {
+      "en": "Sweet, tangy, lightly fizzy",
+      "ko": "달고 새콤하고 살짝 톡 쏴요"
+    },
+    "served": {
+      "en": "Chilled, in a small bowl",
+      "ko": "차갑게, 작은 사발에"
+    },
+    "alcohol": {
+      "en": "Usually 6 to 8%",
+      "ko": "보통 6~8%"
+    },
+    "allergens": {
+      "en": "Often wheat, from the starter",
+      "ko": "누룩 때문에 밀이 든 경우가 많아요"
+    },
+    "where": {
+      "en": "A jeon (pancake) restaurant",
+      "ko": "전집"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "Why is it cloudy?",
+        "ko": "왜 뽀얀 색일까요?"
+      },
+      "p": [
+        {
+          "en": "Makgeolli is brewed from rice, water and nuruk, a traditional starter, and it is not filtered clear. The rice settles at the bottom of the bottle, so tip it over gently a few times before you pour. It can be fizzy, so open it slowly.",
+          "ko": "막걸리는 쌀과 물, 누룩으로 빚고 맑게 거르지 않아요. 가라앉은 부분이 섞이도록 병을 천천히 몇 번 뒤집은 다음 따라 주세요. 탄산이 있을 수 있으니 뚜껑은 살살 열어요."
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Why do Koreans want it when it rains?",
+        "ko": "비 오는 날엔 왜 막걸리일까요?"
+      },
+      "p": [
+        {
+          "en": "Rain, makgeolli and pajeon (green onion pancake) go together in Korea. One popular story says rain sounds like batter sizzling in the pan. Another says farmers cooked pancakes on days too wet to work.",
+          "ko": "비 오는 날 파전에 막걸리는 한국인의 단골 조합이에요. 빗소리가 전 부치는 소리와 닮아서라는 이야기도 있고, 비가 와서 일을 쉬는 농부들이 전을 부쳐 먹었다는 이야기도 있어요."
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "What should you eat with it?",
+        "ko": "무엇과 함께 먹을까요?"
+      },
+      "p": [
+        {
+          "en": "Start with pancakes: pajeon, kimchi-jeon or bindaetteok, made with mung beans. Tofu with kimchi and acorn jelly salad are good company too.",
+          "ko": "파전, 김치전, 녹두로 부친 빈대떡부터 시작해 보세요. 두부김치와 도토리묵도 잘 어울려요."
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Good to know",
+        "ko": "알아 두세요"
+      },
+      "p": [
+        {
+          "en": "Makgeolli is for adults only. In Korea alcohol is not sold to anyone under 19, so bring your passport. Wherever you are, follow the local drinking age.",
+          "ko": "막걸리는 성인만 마실 수 있어요. 한국에서는 19세 미만에게 술을 팔지 않아요. 다른 나라에서는 그곳의 음주 연령을 따라 주세요."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "MICHELIN Guide: Makgeolli",
+      "https://guide.michelin.com/kr/en/article/features/makgeolli"
+    ],
+    [
+      "Wikipedia: Makgeolli",
+      "https://en.wikipedia.org/wiki/Makgeolli"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Makgeolli_2.jpg",
+    "author": "국립국어원 (National Institute of Korean Language)",
+    "license": "CC BY-SA 2.0 KR",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/"
+  }
+}

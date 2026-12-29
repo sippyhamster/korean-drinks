@@ -1,0 +1,33 @@
+# Sippy Hamster 홈페이지
+
+## 먼저 보기
+`preview` 폴더의 `index.html` 을 더블클릭하세요. 설치할 것은 없습니다.
+
+## 인터넷에 올리기 (처음 한 번, 무료)
+1. github.com 에 가입하고 New repository 를 누릅니다. 이름은 예를 들어 `korean-drinks`, 공개 범위는 Public.
+2. `uploading an existing file` 을 누르고, `github-upload` 폴더를 **열어서 안에 있는 것을 전부** 끌어다 놓은 뒤 Commit 합니다.
+   올린 목록에 `.github` 가 있는지 꼭 확인하세요. 이 폴더가 자동 반영을 담당합니다.
+3. Settings > Pages > Source 를 **GitHub Actions** 로 바꿉니다.
+4. Actions 탭 > Update and publish site > Run workflow 를 누릅니다.
+   (2번 직후 자동 실행이 빨간색으로 실패해 있어도 정상입니다. 3번 전이라 그렇습니다)
+5. 초록색 체크가 뜨면 `https://내아이디.github.io/korean-drinks/` 가 열립니다. 주소는 사이트 안에 자동으로 들어갑니다.
+
+이 주소를 인스타 프로필, 유튜브 채널 링크, 영상 설명란에 넣으세요.
+
+## 그다음부터 자동으로 되는 일
+- 30분마다 유튜브 채널을 확인해 새 영상을 올립니다. GitHub 사정에 따라 조금 늦을 수 있습니다.
+- 제목이나 설명에 음료 이름이 있으면 그 음료 페이지에도 들어갑니다.
+- 유튜브에서 지운 최근 영상은 사이트에서도 빠집니다.
+- 유튜브 설명에 `KR: 한글 제목` 한 줄이 있으면 한국어 페이지에 그 제목이 나옵니다. 없으면 영어 제목이 나옵니다.
+
+## 직접 바꿀 때 (github-upload 안의 파일)
+| 바꿀 것 | 파일 |
+|---|---|
+| 문의 이메일, 계정 이름 | `data/site.json` (email 이 비어 있으면 화면에 안 나옴) |
+| 음료 설명 | `data/drinks/` 의 음료별 파일 |
+| 영상 제목과 음료 분류 | `data/videos.json` |
+| 음료 사진 | `assets/photos/` 의 같은 이름 파일. 바꾸면 음료 파일의 photo 출처도 수정 |
+
+새 음료는 `data/drinks/` 에 파일 하나, `assets/photos/` 에 정사각형 사진 하나를 더하면 카드, 페이지, 비교표, 주문 문장에 모두 추가됩니다.
+
+GitHub에서 파일을 고치면 사이트가 자동으로 다시 만들어집니다. 예약 실행은 저장소에 60일간 변화가 없으면 멈출 수 있으니, 그때는 Actions 탭에서 다시 켜세요.

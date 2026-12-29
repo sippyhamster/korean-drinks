@@ -1,0 +1,55 @@
+name: Update and publish site
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "7,37 * * * *" # 30분마다
+  workflow_dispatch:
+
+permissions:
+  contents: write # 새 영상 목록 저장
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Get new videos
+        run: python3 update_videos.py
+      - name: Save the video list
+        id: save
+        run: |
+          if git diff --quiet -- data/videos.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update videos" -- data/videos.json
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - id: pages
+        if: github.event_name != 'schedule' || steps.save.outputs.changed == 'true'
+        uses: actions/configure-pages@v6
+      - name: Build
+        if: steps.pages.outcome == 'success'
+        run: python3 build.py
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+      - if: steps.pages.outcome == 'success'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deploy
+        if: steps.pages.outcome == 'success'
+        uses: actions/deploy-pages@v5
