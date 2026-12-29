@@ -68,9 +68,10 @@ UI = {
         "contact": "협업 문의",
     },
 }
-UI.update(load("data/ui_more.json"))  # 일본어, 중국어
+UI.update(load("data/ui_more.json"))  # 일본어, 중국어 간체(zh)와 번체(zht)
 # (코드, 메뉴에 보이는 이름, html 언어 태그, 폴더)
-LANGS = [("en", "English", "en", ""), ("ko", "한국어", "ko", "ko/"), ("ja", "日本語", "ja", "ja/"), ("zh", "简体中文", "zh-Hans", "zh/")]
+LANGS = [("en", "English", "en", ""), ("ko", "한국어", "ko", "ko/"), ("ja", "日本語", "ja", "ja/"), ("zh", "简体中文", "zh-Hans", "zh/"),
+         ("zht", "繁體中文", "zh-Hant", "zh-hant/")]
 TAG = {c: t for c, _, t, _ in LANGS}
 KO_NUM = ["하나", "두 개", "세 개"]
 RO_NUM = {"en": ["hana", "du gae", "se gae"], "ja": ["ハナ", "トゥ ゲ", "セ ゲ"]}
@@ -87,7 +88,7 @@ def clean(title):
 
 
 def video_card(v, lang, up):
-    t = clean(v["title"].get(lang) or v["title"]["en"])
+    t = clean(v["title"].get(lang) or (v["title"].get("zh") if lang == "zht" else "") or v["title"]["en"])
     vid = e(v["id"])
     local = f"assets/thumbs/{v['id']}.jpg"
     fb = f' data-local="{up}{local}"' if os.path.exists(os.path.join(ROOT, local)) else ""
@@ -120,7 +121,7 @@ def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None):
     if ld:
         ldtag = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c") + "</script>\n"
     mail = f'<p class="contact">{u["contact"]} <a href="mailto:{e(SITE["email"])}">{e(SITE["email"])}</a></p>' if SITE.get("email") else ""
-    more_css = f'\n<link rel="stylesheet" href="{up}assets/fonts-{lang}.css">' if lang in ("ja", "zh") else ""
+    more_css = f'\n<link rel="stylesheet" href="{up}assets/fonts-{lang}.css">' if lang in ("ja", "zh", "zht") else ""
     return f'''<!DOCTYPE html>
 <html lang="{TAG[lang]}">
 <head>

@@ -21,6 +21,7 @@ body { margin: 0; background: #fff; color: var(--ink); font: 400 1.0625rem/1.65 
 body { word-break: keep-all; overflow-wrap: break-word; }
 html:lang(ja) { --display: Jua, "Mochiy Pop One", "Hiragino Maru Gothic ProN", sans-serif; --body: "Albert Sans", "Hiragino Sans", "Yu Gothic Medium", "Yu Gothic", Meiryo, "Noto Sans JP", "Noto Sans CJK JP", sans-serif; }
 html:lang(zh) { --display: Jua, "ZCOOL KuaiLe", "PingFang SC", sans-serif; --body: "Albert Sans", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; }
+html:lang(zh-Hant) { --display: Jua, Huninn, "PingFang TC", sans-serif; --body: "Albert Sans", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", "Noto Sans CJK TC", sans-serif; }
 html:lang(ja) body, html:lang(zh) body { word-break: normal; line-break: strict; }
 html:lang(ja) h1, html:lang(ja) h2, html:lang(ja) .btn { word-break: auto-phrase; }
 img { display: block; max-width: 100%; height: auto; }
@@ -231,3 +232,7 @@ legend { padding: 0; margin-bottom: .5rem; font-weight: 600; }
   .brand img { width: 34px; height: 34px; }
   .top .btn { padding-inline: .9rem; }
 }
+
+/* 번체 제목 글꼴은 가늘어서 굵게 맞춤 */
+html:lang(zh-Hant) :is(h1, h2, .btn, .circles b, .later b, .next b, .compare tbody th a) { font-weight: 700; }
+html:lang(zh-Hant) :lang(ko) { font-weight: 400; }
