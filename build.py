@@ -31,7 +31,7 @@ UI = {
         "h1a": "What do people", "h1b": "drink in Korea?",
         "lead": "Meet Korean drinks one at a time, in videos of about 30 seconds. Then come and taste them here.",
         "watch": "Watch on YouTube", "follow": "Follow on Instagram", "subscribe": "Subscribe",
-        "pick": "Pick a drink", "latest": "Fresh from the channel", "all": "See every video on YouTube",
+        "pick": "Pick a drink", "later": "Coming soon", "latest": "Fresh from the channel", "all": "See every video on YouTube",
         "order_h": "Order it in Korean", "order_p": "Choose a drink and how many. Add “juseyo” and you have a polite order.",
         "drink": "Drink", "many": "How many?", "nums": ["One", "Two", "Three"], "listen": "Hear it", "copy": "Copy it", "copied": "Copied",
         "please": "{n} {d}, please", "side": "Which one would you try first?",
@@ -39,7 +39,7 @@ UI = {
         "cols": {"taste": "Taste", "served": "Served", "alcohol": "Alcohol", "allergens": "Contains", "where": "Try it at"},
         "bye_h": "New drinks are on the way", "bye_p": "Subscribe and you will meet the next one first.",
         "videos_of": "{} in short videos", "playlist": "Play the whole {} series",
-        "soon_h": "The {} videos are not out yet", "soon_p": "Subscribe and you will see them first.",
+        "soon_h": "The {} videos are coming soon", "soon_p": "Subscribe and you will see them first.",
         "next": "Next drink", "sources": "Where we checked", "credits": "Photo credits", "home": "All drinks",
         "guide": "{} ({}): what it is and how to order it | Sippy Hamster", "say": "Say it like this",
         "adult": "Contains alcohol. For adults only.", "skip": "Skip to content", "other": "한국어",
@@ -52,7 +52,7 @@ UI = {
         "h1a": "한국에는 어떤", "h1b": "음료가 있을까?",
         "lead": "한국 음료를 30초 안팎의 영상으로 하나씩 만나 보세요. 그리고 직접 맛보러 오세요.",
         "watch": "유튜브에서 보기", "follow": "인스타그램 팔로우", "subscribe": "구독하기",
-        "pick": "음료를 골라 보세요", "latest": "새로 올라온 영상", "all": "유튜브에서 전체 영상 보기",
+        "pick": "음료를 골라 보세요", "later": "곧 만나요", "latest": "새로 올라온 영상", "all": "유튜브에서 전체 영상 보기",
         "order_h": "한국어로 주문해 봐요", "order_p": "음료와 개수를 고르고 “주세요”만 붙이면 공손한 주문이 돼요.",
         "drink": "음료", "many": "몇 개?", "nums": ["하나", "두 개", "세 개"], "listen": "들어 보기", "copy": "복사하기", "copied": "복사했어요",
         "please": "", "side": "무엇부터 마셔 볼까요?",
@@ -60,7 +60,7 @@ UI = {
         "cols": {"taste": "맛", "served": "온도", "alcohol": "알코올", "allergens": "알레르기", "where": "마실 곳"},
         "bye_h": "다음 음료도 준비하고 있어요", "bye_p": "구독하면 가장 먼저 만날 수 있어요.",
         "videos_of": "짧은 영상으로 만나는 {}", "playlist": "{} 시리즈 이어 보기",
-        "soon_h": "{} 영상은 아직 올라오지 않았어요", "soon_p": "구독하면 가장 먼저 볼 수 있어요.",
+        "soon_h": "{} 영상, 곧 만나요", "soon_p": "구독하면 가장 먼저 볼 수 있어요.",
         "next": "다음 음료", "sources": "참고한 자료", "credits": "사진 출처", "home": "음료 전체",
         "guide": "{0}는 어떤 음료일까? 맛과 이야기, 주문법 | Sippy Hamster", "say": "이렇게 말해요",
         "adult": "알코올이 들어 있어요. 성인만 마실 수 있어요.", "skip": "본문으로 건너뛰기", "other": "English",
@@ -190,9 +190,17 @@ def order_widget(lang):
 def home(lang):
     u = UI[lang]
     up = "" if lang == "en" else "../"
-    circles = "".join(
-        f'<li><a href="{d["id"]}.html">{photo(d, up, eager=True)}<b>{e(d["name"][lang])}</b><span>{e(d["kind"][lang])}</span></a></li>'
-        for d in DRINKS)
+    # 영상이 있는 음료는 크게, 아직 없는 음료는 "곧 만나요"로. 영상이 올라오면 저절로 옮겨 감
+    ready = {v.get("drink") for v in VIDEOS}
+    circle = lambda d: (f'<li><a href="{d["id"]}.html">{photo(d, up, eager=True)}<b>{e(d["name"][lang])}</b>'
+                        f'<span>{e(d["kind"][lang])}</span></a></li>')
+    now = [d for d in DRINKS if d["id"] in ready]
+    later = [d for d in DRINKS if d["id"] not in ready]
+    circles = ""
+    if now:
+        circles += f'<ul class="circles n{min(len(now), 3)}" aria-label="{u["pick"]}">{"".join(map(circle, now))}</ul>'
+    if later:
+        circles += f'<h2 class="later-h">{u["later"]}</h2><ul class="later">{"".join(map(circle, later))}</ul>'
     vids = "".join(video_card(v, lang, up) for v in VIDEOS[: SITE["home_video_count"]])
     cols = u["cols"]
     rows = ""
@@ -207,7 +215,7 @@ def home(lang):
       <p class="actions"><a class="btn" href="{YT}/shorts" target="_blank" rel="noopener">{u["watch"]}</a>
       <a class="btn line" href="{IG}" target="_blank" rel="noopener">{u["follow"]}</a></p>
     </div>
-    <ul class="circles" aria-label="{u["pick"]}">{circles}</ul>
+    <div class="menu">{circles}</div>
   </div>
 </section>
 <section class="block wrap" aria-labelledby="new-h">
