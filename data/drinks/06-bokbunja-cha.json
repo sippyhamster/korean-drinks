@@ -1,11 +1,11 @@
 {
   "id": "bokbunja-cha",
   "name": {
-    "en": "Bokbunja-cha",
-    "ko": "복분자차",
-    "ja": "ポップンジャ茶",
-    "zh": "覆盆子茶",
-    "zht": "覆盆子茶"
+    "en": "Bokbunja",
+    "ko": "복분자",
+    "ja": "覆盆子（ポップンジャ）",
+    "zh": "覆盆子",
+    "zht": "覆盆子"
   },
   "hangul": "복분자차",
   "say": "Bokbunja-cha",
@@ -17,18 +17,18 @@
   ],
   "playlist": "",
   "kind": {
-    "en": "Black raspberry tea",
-    "ko": "한국 산딸기로 만든 차",
-    "ja": "韓国の黒いラズベリーのお茶",
-    "zh": "韩国黑树莓茶",
-    "zht": "韓國黑樹莓茶"
+    "en": "Korean black raspberry drink",
+    "ko": "한국 산딸기로 만든 음료",
+    "ja": "韓国の黒いラズベリーの飲みもの",
+    "zh": "韩国黑树莓饮料",
+    "zht": "韓國黑樹莓飲料"
   },
   "meta": {
-    "en": "Bokbunja-cha (복분자차): Black raspberry tea. Deep purple and full of berry. Pour it over ice in summer or drink it warm when the air turns cold.",
-    "ko": "복분자차, 한국 산딸기로 만든 차. 짙은 보랏빛에 베리 향이 가득해요. 여름엔 얼음 위에, 쌀쌀한 날엔 따뜻하게 마셔요.",
-    "ja": "ポップンジャ茶、韓国の黒いラズベリーのお茶。深い紫色に、ベリーの香りがたっぷり。夏は氷を入れて、肌寒い日は温かく。",
-    "zh": "覆盆子茶（복분자차），韩国黑树莓茶。深深的紫色，满满的莓果香。夏天加冰喝，天凉了就喝热的。",
-    "zht": "覆盆子茶（복분자차），韓國黑樹莓茶。深深的紫色，滿滿的莓果香。夏天加冰喝，天涼了就喝熱的。"
+    "en": "Bokbunja (복분자): Korean black raspberry drink. Deep purple and full of berry. Pour it over ice in summer or drink it warm when the air turns cold.",
+    "ko": "복분자, 한국 산딸기로 만든 음료. 짙은 보랏빛에 베리 향이 가득해요. 여름엔 얼음 위에, 쌀쌀한 날엔 따뜻하게 마셔요.",
+    "ja": "覆盆子（ポップンジャ）、韓国の黒いラズベリーの飲みもの。深い紫色に、ベリーの香りがたっぷり。夏は氷を入れて、肌寒い日は温かく。",
+    "zh": "覆盆子（복분자），韩国黑树莓饮料。深深的紫色，满满的莓果香。夏天加冰喝，天凉了就喝热的。",
+    "zht": "覆盆子（복분자），韓國黑樹莓飲料。深深的紫色，滿滿的莓果香。夏天加冰喝，天涼了就喝熱的。"
   },
   "lead": {
     "en": "Deep purple and full of berry. Pour it over ice in summer or drink it warm when the air turns cold.",

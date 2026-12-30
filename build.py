@@ -195,7 +195,7 @@ def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None):
 def order_widget(lang):
     u = UI[lang]
     d0 = DRINKS[0]
-    label = lambda d: d["name"][lang] if lang == "ko" else f'{d["name"][lang]} ({d["hangul"]})'
+    label = lambda d: d["name"][lang] if lang == "ko" else f'{d["name"][lang]} ({d["name"]["ko"]})'
     drinks = "".join(
         f'<option value="{e(d["hangul"])}" data-say="{e(say(d, lang))}" data-name="{e(d["name"][lang].lower())}">{e(label(d))}</option>'
         for d in DRINKS)
@@ -404,7 +404,7 @@ def drink_page(d, i, lang):
     nxt = DRINKS[(i + 1) % len(DRINKS)]
     band = quiz_band(lang) + "\n" if d["id"] == QUIZ["drink"] else ""
     adult = f'<p class="adult">{u["adult"]}</p>' if d.get("adult") else ""
-    second = f'<span class="stick sun" lang="ko">{d["hangul"]}</span>' if lang != "ko" else ""
+    second = f'<span class="stick sun" lang="ko">{d["name"]["ko"]}</span>' if lang != "ko" else ""
     first = f'<span class="stick{" sun" if lang == "ko" else ""}">{e(name)}</span>'
     ro = f'<span class="ro">{e(say(d, lang))} {juseyo(lang)}</span>'
     body = f'''{band}<section class="hero drink">
@@ -424,11 +424,11 @@ def drink_page(d, i, lang):
   <section class="sources"><h2>{u["sources"]}</h2><ul>{src}</ul></section>
   <a class="next" href="{nxt["id"]}.html">{photo(nxt, up)}<span>{u["next"]}<b>{e(nxt["name"][lang])}</b></span></a>
 </div>{signup(lang)}'''
-    ld = {"@context": "https://schema.org", "@type": "Article", "headline": f'{name} ({d["hangul"]})' if lang != "ko" else name,
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": f'{name} ({d["name"]["ko"]})' if lang != "ko" else name,
           "description": d["meta"][lang], "inLanguage": TAG[lang], "author": {"@type": "Organization", "name": "Sippy Hamster", "url": YT}}
     if SITE_URL:
         ld["image"] = f'{SITE_URL}/assets/photos/{d["id"]}.jpg'
-    return layout(lang, d["id"] + ".html", u["guide"].format(name, d["hangul"], eun(d["hangul"])), d["meta"][lang], body, ld=ld)
+    return layout(lang, d["id"] + ".html", u["guide"].format(name, d["name"]["ko"], eun(d["name"]["ko"])), d["meta"][lang], body, ld=ld)
 
 
 def credits(lang):
