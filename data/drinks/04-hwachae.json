@@ -85,11 +85,18 @@
       },
       "p": [
         {
-          "en": "It changes with the season. Azalea petals in spring, sweet-tart fruit such as cherries and peaches, then yuja and pear in autumn.",
+          "en": "It changes with the season. Petals of jindallae, an edible Korean azalea, in spring, sweet-tart fruit such as cherries and peaches, then yuja and pear in autumn.",
           "ko": "철마다 달라요. 봄에는 진달래 꽃잎을, 가을에는 유자와 배를 띄워요. 앵두나 복숭아 같은 새콤한 과일도 잘 어울려요.",
-          "ja": "季節ごとに変わります。春はツツジの花びら、秋はユズと梨。サクランボや桃のような甘ずっぱい果物もよく合います。",
-          "zh": "随季节变化。春天放杜鹃花瓣，秋天放柚子和梨，樱桃、桃子这样酸甜的水果也很合适。",
-          "zht": "隨季節變化。春天放杜鵑花瓣，秋天放柚子和梨，櫻桃、桃子這樣酸甜的水果也很合適。"
+          "ja": "季節ごとに変わります。春は食用になるチンダルレ（カラムラサキツツジ）の花びら、秋はユズと梨。サクランボや桃のような甘ずっぱい果物もよく合います。",
+          "zh": "随季节变化。春天放可食用的金达莱花瓣，秋天放柚子和梨，樱桃、桃子这样酸甜的水果也很合适。",
+          "zht": "隨季節變化。春天放可食用的金達萊花瓣，秋天放柚子和梨，櫻桃、桃子這樣酸甜的水果也很合適。"
+        },
+        {
+          "en": "Please do not pick flowers to copy the photo. Garden azaleas look similar but are poisonous.",
+          "ko": "사진처럼 만들려고 꽃을 직접 따지는 마세요. 진달래와 닮은 철쭉과 영산홍에는 독이 있어요.",
+          "ja": "写真をまねて花を摘まないでください。よく似た庭のツツジには毒があります。",
+          "zh": "请不要自己摘花来模仿照片。外形相似的普通杜鹃花有毒。",
+          "zht": "請不要自己摘花來模仿照片。外形相似的普通杜鵑花有毒。"
         }
       ]
     },
@@ -138,11 +145,15 @@
     [
       "Wikipedia: Hwachae",
       "https://en.wikipedia.org/wiki/Hwachae"
+    ],
+    [
+      "코메디닷컴: 식용할 수 있는 꽃 (식품의약품안전처 자료)",
+      "https://kormedi.com/1222673/"
     ]
   ],
   "photo": {
-    "page": "https://commons.wikimedia.org/wiki/File:Korean_fruit_punch-Milgam_hwachae-02.jpg",
-    "author": "Nisa (Flickr)",
+    "page": "https://commons.wikimedia.org/wiki/File:Hwachae_Cooking_09_%2825875613300%29.jpg",
+    "author": "Korea.net / KOCIS",
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
   }

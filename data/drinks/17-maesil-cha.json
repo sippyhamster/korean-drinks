@@ -61,11 +61,11 @@
       "zht": "無"
     },
     "allergens": {
-      "en": "None typical",
-      "ko": "흔한 알레르기 재료는 없어요",
-      "ja": "とくになし",
-      "zh": "一般没有",
-      "zht": "一般沒有"
+      "en": "None typical; sometimes pine nuts on top",
+      "ko": "흔한 알레르기 재료는 없지만, 잣을 띄우기도 해요",
+      "ja": "とくになし。松の実をのせることも",
+      "zh": "一般没有，有时会放松子",
+      "zht": "一般沒有，有時會放松子"
     },
     "where": {
       "en": "A Korean barbecue restaurant or a cafe",
@@ -142,9 +142,9 @@
     ]
   ],
   "photo": {
-    "page": "https://commons.wikimedia.org/wiki/File:Imsilgun_County_48_(16850101222).jpg",
-    "author": "Korea.net / KOCIS (Jeon Han)",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    "page": "https://commons.wikimedia.org/wiki/File:Korean_beverage-Maesil_cha-01.jpg",
+    "author": "shootages",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/"
   }
 }
