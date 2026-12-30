@@ -345,7 +345,7 @@ html:lang(zh-Hant) :is(.quiz-band, .q-why b, .q-big) { font-weight: 700; }
 
 /* 한국 전통 배경: 경회루(첫 화면), 조각보(띠), 북촌 한옥 지붕(주문), 일월오봉도(맨 아래와 퀴즈) */
 .hero:not(.quiz) { background:
-  linear-gradient(rgb(42 21 96 / .5), rgb(42 21 96 / .42) 45%, var(--night)) top / 100% var(--sky) no-repeat,
+  linear-gradient(rgb(42 21 96 / .5), rgb(42 21 96 / .42) 45%, var(--night)) top / 100% calc(var(--sky) + 2px) no-repeat,
   url(tradition/palace.jpg) 50% 0 / auto var(--sky) no-repeat,
   radial-gradient(closest-side, var(--violet), transparent) 100% var(--sky) / 92% calc(100% - var(--sky)) no-repeat var(--night); --sky: 660px; }
 @media (min-width: 1373px) { .hero:not(.quiz) { --sky: 48.1vw; } }
@@ -380,6 +380,7 @@ html:lang(zh-Hant) :is(.quiz-band, .q-why b, .q-big) { font-weight: 700; }
 .about-art { margin: 1.1rem 0; font-size: .95rem; line-height: 1.5; }
 html:lang(zh-Hant) .trad h3 { font-weight: 700; }
 @media (max-width: 900px) { .trad ul { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 641px) and (max-width: 960px) { .hero:not(.quiz) { --sky: calc(56vw + 540px); } }
 @media (max-width: 640px) {
   .hero:not(.quiz) { --sky: 620px; background-position: top, 53% 0, 50% var(--sky); }
   .hero::after, .order::before, .foot::before { height: 32px; background-size: 64px 32px; }
