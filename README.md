@@ -27,7 +27,7 @@
 | 음료 설명 | `data/drinks/` 의 음료별 파일 |
 | 일본어·중국어 화면 문구 | `data/ui_more.json` |
 | 영상 제목과 음료 분류 | `data/videos.json` |
-| 식혜 퀴즈 문제와 문구 | `data/quiz.json` (`ok` 는 정답 번호, 0부터 셈) |
+| 식혜 퀴즈 문제와 문구 | `data/quiz.json` (`ok` 는 정답 번호, 0부터 셈. 화면에는 맞았는지만 나오고 정답은 나오지 않음) |
 | 음료 사진 | `assets/photos/` 의 같은 이름 파일(720px)과 `assets/photos/s/` 의 작은 파일(240px). 바꾸면 둘 다 바꾸고 음료 파일의 photo 출처도 수정 |
 | 첫 화면 소개 영상 | `assets/intro.mp4`, 멈춘 화면은 `assets/intro.jpg`, 사진과 음악 출처는 `data/intro.json` |
 

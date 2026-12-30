@@ -46,15 +46,13 @@ function answer(pick) {
   if (right) score += 1;
   [...q$("list").children].forEach((b, i) => {
     b.disabled = true;
-    if (i === item.ok) b.classList.add("good");
-    else if (i === pick) b.classList.add("bad");
+    // 고른 답이 맞았는지만 표시하고, 틀려도 정답은 알려 주지 않음
+    if (i === pick) b.classList.add(right ? "good" : "bad");
   });
   dots();
   const head = document.createElement("b");
   head.textContent = right ? quiz.ui.yes : quiz.ui.no;
-  const lines = [head];
-  if (!right) lines.push(quiz.ui.answer.replace("{x}", item.a[item.ok]), document.createElement("br"));
-  q$("why").replaceChildren(...lines, item.why);
+  q$("why").replaceChildren(head);
   q$("next").textContent = at + 1 < total ? quiz.ui.next : quiz.ui.end;
   q$("next").hidden = false;
   q$("next").focus({ preventScroll: true });

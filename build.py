@@ -287,9 +287,9 @@ def quiz_page(lang):
     d = next(x for x in DRINKS if x["id"] == QUIZ["drink"])
     folder = {c: f for c, _, _, f in LANGS}[lang]
     pic = lambda n: f'{up}assets/{n if n.startswith("quiz/") else "photos/" + n}.jpg'
-    data = {"ui": {k: q[k] for k in ("of", "yes", "no", "answer", "next", "end", "score", "ranks", "shared", "share_text")},
+    data = {"ui": {k: q[k] for k in ("of", "yes", "no", "next", "end", "score", "ranks", "shared", "share_text")},
             "url": f"{SITE_URL}/{folder}quiz.html" if SITE_URL else "",
-            "questions": [{"photo": pic(x["photo"]), "ok": x["ok"], "q": x["q"][lang], "a": [a[lang] for a in x["a"]], "why": x["why"][lang]} for x in QUIZ["questions"]]}
+            "questions": [{"photo": pic(x["photo"]), "ok": x["ok"], "q": x["q"][lang], "a": [a[lang] for a in x["a"]]} for x in QUIZ["questions"]]}
     blob = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
     link = lambda href, text: f'<a href="{e(href)}" target="_blank" rel="noopener">{e(text)}</a>' if href else e(text)
     pics = ", ".join(f"{e(n)}: {link(page, who)} ({link(url, lic)})" for n, who, page, lic, url in QUIZ["photos"])
