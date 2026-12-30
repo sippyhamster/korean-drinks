@@ -1,0 +1,155 @@
+{
+  "drink": "sikhye",
+  "ui": {
+    "en": {
+      "title": "The Sikhye Quiz: can you get all 8? | Sippy Hamster",
+      "meta": "Eight quick questions about sikhye, the sweet Korean rice drink. Play free, see your score and share it.",
+      "h1a": "The sikhye", "h1b": "quiz",
+      "lead": "Eight quick questions about Korea's sweet rice drink. No sign-up, about one minute.",
+      "start": "Start the quiz", "of": "Question {a} of {b}", "yes": "Correct!", "no": "Not quite!", "answer": "Answer: {x}",
+      "next": "Next question", "end": "See my score", "score": "You got {a} out of {b}",
+      "ranks": ["Your first sip! Watch the videos and try again.", "Nice sipping! You are almost there.", "So close to perfect!", "Perfect! You are a sikhye master."],
+      "share": "Share my score", "shared": "Copied. Paste it anywhere!", "share_text": "I got {a} out of {b} on the sikhye quiz! Can you beat me?",
+      "again": "Play again", "watch": "Watch the sikhye videos", "read": "Read about sikhye",
+      "band": "New: the sikhye quiz. Can you get all 8?", "play": "Play now", "nojs": "Please turn on JavaScript to play the quiz.", "photos": "Quiz photos"
+    },
+    "ko": {
+      "title": "식혜 퀴즈: 8문제 다 맞힐 수 있어요? | Sippy Hamster",
+      "meta": "달콤한 한국 음료 식혜에 대한 짧은 퀴즈 8문제. 무료로 풀고 점수를 친구와 나눠 보세요.",
+      "h1a": "식혜", "h1b": "퀴즈",
+      "lead": "달콤한 식혜에 대한 짧은 퀴즈 8문제예요. 가입 없이 1분이면 끝나요.",
+      "start": "퀴즈 시작하기", "of": "{b}문제 중 {a}번째", "yes": "정답이에요!", "no": "아쉬워요!", "answer": "정답: {x}",
+      "next": "다음 문제", "end": "내 점수 보기", "score": "{b}문제 중 {a}개를 맞혔어요",
+      "ranks": ["식혜 첫 모금! 영상을 보고 다시 도전해 보세요.", "꽤 잘 아시네요! 조금만 더요.", "아깝다, 거의 다 맞혔어요!", "만점! 식혜 박사님이에요."],
+      "share": "내 점수 공유하기", "shared": "복사했어요. 원하는 곳에 붙여 넣으세요!", "share_text": "식혜 퀴즈 {b}문제 중 {a}개 맞혔어요! 저를 이길 수 있어요?",
+      "again": "다시 풀기", "watch": "식혜 영상 보기", "read": "식혜 이야기 읽기",
+      "band": "새로 나왔어요: 식혜 퀴즈! 8문제 다 맞힐 수 있어요?", "play": "풀어 보기", "nojs": "퀴즈를 풀려면 자바스크립트를 켜 주세요.", "photos": "퀴즈 사진"
+    },
+    "ja": {
+      "title": "シッケクイズ：8問ぜんぶ正解できる？ | Sippy Hamster",
+      "meta": "甘いお米の韓国ドリンク、シッケのミニクイズ8問。無料で遊んで、点数をシェアしよう。",
+      "h1a": "シッケ", "h1b": "クイズ",
+      "lead": "韓国の甘いお米ドリンクのミニクイズ8問。登録なし、約1分で終わります。",
+      "start": "クイズを始める", "of": "{b}問中 {a}問目", "yes": "正解！", "no": "残念！", "answer": "正解：{x}",
+      "next": "次の問題", "end": "点数を見る", "score": "{b}問中 {a}問正解",
+      "ranks": ["シッケはじめの一口！動画を見てもう一度どうぞ。", "なかなか詳しいですね！あと少し。", "惜しい！ほぼ満点です。", "満点！あなたはシッケ博士です。"],
+      "share": "点数をシェア", "shared": "コピーしました。好きな場所に貼り付けてください！", "share_text": "シッケクイズで{b}問中{a}問正解！あなたは何問できる？",
+      "again": "もう一度", "watch": "シッケの動画を見る", "read": "シッケについて読む",
+      "band": "新登場：シッケクイズ！8問ぜんぶ正解できる？", "play": "挑戦する", "nojs": "クイズで遊ぶには JavaScript をオンにしてください。", "photos": "クイズの写真"
+    },
+    "zh": {
+      "title": "甜米露小测验：8题能全对吗？ | Sippy Hamster",
+      "meta": "关于韩国甜米露（식혜）的8道小题。免费玩，看看得分，分享给朋友。",
+      "h1a": "甜米露", "h1b": "小测验",
+      "lead": "关于韩国甜米露的8道小题。无需注册，大约一分钟。",
+      "start": "开始答题", "of": "第 {a} 题，共 {b} 题", "yes": "答对了！", "no": "差一点！", "answer": "正确答案：{x}",
+      "next": "下一题", "end": "查看得分", "score": "{b} 题答对 {a} 题",
+      "ranks": ["第一口甜米露！看看视频再来一次吧。", "很不错！再加把劲。", "好可惜，差一点就满分！", "满分！你是甜米露达人。"],
+      "share": "分享我的得分", "shared": "已复制，粘贴到任何地方吧！", "share_text": "韩国甜米露小测验 {b} 题我答对了 {a} 题！你能超过我吗？",
+      "again": "再玩一次", "watch": "观看甜米露视频", "read": "了解甜米露",
+      "band": "新上线：甜米露小测验！8题能全对吗？", "play": "马上玩", "nojs": "请开启 JavaScript 后再玩。", "photos": "测验照片"
+    },
+    "zht": {
+      "title": "甜米露小測驗：8題能全對嗎？ | Sippy Hamster",
+      "meta": "關於韓國甜米露（식혜）的8道小題。免費玩，看看分數，分享給朋友。",
+      "h1a": "甜米露", "h1b": "小測驗",
+      "lead": "關於韓國甜米露的8道小題。不用註冊，大約一分鐘。",
+      "start": "開始作答", "of": "第 {a} 題，共 {b} 題", "yes": "答對了！", "no": "差一點！", "answer": "正確答案：{x}",
+      "next": "下一題", "end": "看我的分數", "score": "{b} 題答對 {a} 題",
+      "ranks": ["第一口甜米露！看看影片再來一次吧。", "很不錯！再加把勁。", "好可惜，差一點就滿分！", "滿分！你是甜米露達人。"],
+      "share": "分享我的分數", "shared": "已複製，貼到任何地方吧！", "share_text": "韓國甜米露小測驗 {b} 題我答對了 {a} 題！你能贏過我嗎？",
+      "again": "再玩一次", "watch": "觀看甜米露影片", "read": "認識甜米露",
+      "band": "新上線：甜米露小測驗！8題能全對嗎？", "play": "馬上玩", "nojs": "請開啟 JavaScript 後再玩。", "photos": "測驗照片"
+    }
+  },
+  "questions": [
+    {
+      "photo": "quiz/sikhye", "ok": 0,
+      "q": {"en": "What is sikhye made from?", "ko": "식혜는 무엇으로 만들까요?", "ja": "シッケは何から作る？", "zh": "甜米露是用什么做的？", "zht": "甜米露是用什麼做的？"},
+      "a": [
+        {"en": "Rice", "ko": "쌀", "ja": "お米", "zh": "大米", "zht": "米"},
+        {"en": "Milk", "ko": "우유", "ja": "牛乳", "zh": "牛奶", "zht": "牛奶"},
+        {"en": "Soybeans", "ko": "콩", "ja": "大豆", "zh": "黄豆", "zht": "黃豆"}
+      ],
+      "why": {"en": "It is cooked rice and barley malt. That is why you find soft grains in the bowl.", "ko": "밥과 엿기름으로 만들어요. 그래서 그릇 안에 부드러운 밥알이 있어요.", "ja": "ご飯と麦芽で作ります。だから器の中にやわらかいお米の粒があります。", "zh": "用米饭和麦芽做成，所以碗里有软软的米粒。", "zht": "用米飯和麥芽做成，所以碗裡有軟軟的米粒。"}
+    },
+    {
+      "photo": "quiz/ice", "ok": 1,
+      "q": {"en": "Does sikhye have alcohol?", "ko": "식혜에는 술이 들어 있을까요?", "ja": "シッケにアルコールは入っている？", "zh": "甜米露含酒精吗？", "zht": "甜米露含酒精嗎？"},
+      "a": [
+        {"en": "Yes, a little", "ko": "네, 조금요", "ja": "はい、少し", "zh": "有一点", "zht": "有一點"},
+        {"en": "No", "ko": "아니요", "ja": "いいえ", "zh": "没有", "zht": "沒有"},
+        {"en": "Only in winter", "ko": "겨울에만요", "ja": "冬だけ", "zh": "只有冬天有", "zht": "只有冬天有"}
+      ],
+      "why": {"en": "It is a soft drink: sweet, mild and served ice cold.", "ko": "술이 아닌 달콤한 음료예요. 아주 차갑게 마셔요.", "ja": "お酒ではなく甘い飲み物です。よく冷やして飲みます。", "zh": "它不是酒，而是冰凉的甜饮料。", "zht": "它不是酒，而是冰涼的甜飲料。"}
+    },
+    {
+      "photo": "quiz/andong", "ok": 2,
+      "q": {"en": "In the city of Andong, sikhye is red. Why?", "ko": "안동의 식혜는 빨개요. 왜 그럴까요?", "ja": "安東（アンドン）のシッケは赤い。なぜ？", "zh": "安东的甜米露是红色的，为什么？", "zht": "安東的甜米露是紅色的，為什麼？"},
+      "a": [
+        {"en": "Tomato", "ko": "토마토", "ja": "トマト", "zh": "番茄", "zht": "番茄"},
+        {"en": "Strawberry", "ko": "딸기", "ja": "いちご", "zh": "草莓", "zht": "草莓"},
+        {"en": "Chili powder", "ko": "고춧가루", "ja": "唐辛子の粉", "zh": "辣椒粉", "zht": "辣椒粉"}
+      ],
+      "why": {"en": "Andong-sikhye has chili powder, radish and ginger, so it is cold, sweet and spicy.", "ko": "안동식혜에는 고춧가루와 무, 생강이 들어가요. 차갑고 달콤하면서 매콤해요.", "ja": "安東シッケには唐辛子の粉、大根、しょうがが入ります。冷たくて甘くて、ピリ辛です。", "zh": "安东甜米露加了辣椒粉、萝卜和生姜，又凉又甜又辣。", "zht": "安東甜米露加了辣椒粉、蘿蔔和薑，又涼又甜又辣。"}
+    },
+    {
+      "photo": "hobak-sikhye", "ok": 0,
+      "q": {"en": "What makes this sikhye golden?", "ko": "이 식혜는 왜 노란색일까요?", "ja": "このシッケはなぜ黄金色？", "zh": "这碗甜米露为什么是金黄色？", "zht": "這碗甜米露為什麼是金黃色？"},
+      "a": [
+        {"en": "Pumpkin", "ko": "호박", "ja": "かぼちゃ", "zh": "南瓜", "zht": "南瓜"},
+        {"en": "Mango", "ko": "망고", "ja": "マンゴー", "zh": "芒果", "zht": "芒果"},
+        {"en": "Egg yolk", "ko": "달걀노른자", "ja": "卵の黄身", "zh": "蛋黄", "zht": "蛋黃"}
+      ],
+      "why": {"en": "This is hobak-sikhye (호박식혜). Hobak means pumpkin.", "ko": "호박을 넣은 호박식혜예요.", "ja": "かぼちゃ入りのホバクシッケ（호박식혜）です。ホバクはかぼちゃのこと。", "zh": "这是加了南瓜的南瓜甜米露（호박식혜）。", "zht": "這是加了南瓜的南瓜甜米露（호박식혜）。"}
+    },
+    {
+      "photo": "quiz/market", "ok": 1,
+      "q": {"en": "How do you order sikhye in Korean?", "ko": "식혜를 주문할 때는 뭐라고 할까요?", "ja": "韓国語でシッケを注文するには？", "zh": "用韩语怎么点甜米露？", "zht": "用韓語怎麼點甜米露？"},
+      "a": [
+        {"en": "Sikhye annyeong! (식혜 안녕!)", "ko": "식혜 안녕!", "ja": "シッケ アンニョン！（식혜 안녕!）", "zh": "식혜 안녕! (annyeong)", "zht": "식혜 안녕! (annyeong)"},
+        {"en": "Sikhye juseyo! (식혜 주세요!)", "ko": "식혜 주세요!", "ja": "シッケ ジュセヨ！（식혜 주세요!）", "zh": "식혜 주세요! (juseyo)", "zht": "식혜 주세요! (juseyo)"},
+        {"en": "Sikhye saranghae! (식혜 사랑해!)", "ko": "식혜 사랑해!", "ja": "シッケ サランヘ！（식혜 사랑해!）", "zh": "식혜 사랑해! (saranghae)", "zht": "식혜 사랑해! (saranghae)"}
+      ],
+      "why": {"en": "Juseyo means \"please give me\". Annyeong is hi, and saranghae is I love you.", "ko": "“주세요”를 붙이면 공손한 주문이 돼요.", "ja": "ジュセヨは「ください」。アンニョンは「やあ」、サランヘは「愛してる」です。", "zh": "juseyo 是“请给我”。annyeong 是“你好”，saranghae 是“我爱你”。", "zht": "juseyo 是「請給我」。annyeong 是「你好」，saranghae 是「我愛你」。"}
+    },
+    {
+      "photo": "quiz/sauna", "ok": 2,
+      "q": {"en": "Where is ice-cold sikhye a classic, next to roasted eggs?", "ko": "시원한 식혜와 맥반석 달걀, 어디에서 함께 먹을까요?", "ja": "冷たいシッケと焼き卵が定番の場所は？", "zh": "冰甜米露配烤鸡蛋，是哪里的经典？", "zht": "冰甜米露配烤雞蛋，是哪裡的經典？"},
+      "a": [
+        {"en": "At the cinema", "ko": "영화관", "ja": "映画館", "zh": "电影院", "zht": "電影院"},
+        {"en": "On the subway", "ko": "지하철", "ja": "地下鉄", "zh": "地铁上", "zht": "捷運上"},
+        {"en": "At a Korean sauna", "ko": "찜질방", "ja": "韓国式サウナ", "zh": "韩式汗蒸幕", "zht": "韓式汗蒸幕"}
+      ],
+      "why": {"en": "A jjimjilbang (찜질방) is a Korean sauna. People step out of the hot room straight to the sikhye.", "ko": "찜질방에서 땀을 흘리고 나와 마시는 식혜가 별미예요.", "ja": "チムジルバン（찜질방）は韓国式サウナ。熱い部屋を出てすぐのシッケが最高です。", "zh": "汗蒸幕（찜질방）里，大家从热房出来就喝一口甜米露。", "zht": "汗蒸幕（찜질방）裡，大家從熱房出來就喝一口甜米露。"}
+    },
+    {
+      "photo": "quiz/malt", "ok": 0,
+      "q": {"en": "What turns the starch in rice into sugar?", "ko": "밥의 전분을 당으로 바꿔 주는 재료는 무엇일까요?", "ja": "お米のでんぷんを糖に変えるのは？", "zh": "是什么把米饭里的淀粉变成糖？", "zht": "是什麼把米飯裡的澱粉變成糖？"},
+      "a": [
+        {"en": "Barley malt", "ko": "엿기름", "ja": "麦芽", "zh": "麦芽", "zht": "麥芽"},
+        {"en": "Salt", "ko": "소금", "ja": "塩", "zh": "盐", "zht": "鹽"},
+        {"en": "Lemon juice", "ko": "레몬즙", "ja": "レモン汁", "zh": "柠檬汁", "zht": "檸檬汁"}
+      ],
+      "why": {"en": "Malt is sprouted, dried barley. In warm water it slowly sweetens the rice.", "ko": "엿기름은 싹을 틔워 말린 보리예요. 따뜻한 물에서 천천히 단맛을 만들어요.", "ja": "麦芽は芽を出して乾かした大麦。ぬるま湯の中でゆっくり甘みを作ります。", "zh": "麦芽是发芽后晒干的大麦，在温水里慢慢让米饭变甜。", "zht": "麥芽是發芽後曬乾的大麥，在溫水裡慢慢讓米飯變甜。"}
+    },
+    {
+      "photo": "sujeonggwa", "ok": 1,
+      "q": {"en": "Which Korean drink is made with cinnamon and ginger?", "ko": "계피와 생강으로 만드는 한국 음료는 무엇일까요?", "ja": "シナモンとしょうがで作る韓国の飲み物は？", "zh": "哪种韩国饮料用肉桂和生姜做成？", "zht": "哪種韓國飲料用肉桂和薑做成？"},
+      "a": [
+        {"en": "Misugaru", "ko": "미숫가루", "ja": "ミスッカル", "zh": "多谷茶", "zht": "多穀茶"},
+        {"en": "Sujeonggwa", "ko": "수정과", "ja": "スジョングァ", "zh": "水正果", "zht": "水正果"},
+        {"en": "Boricha", "ko": "보리차", "ja": "ポリ茶", "zh": "大麦茶", "zht": "大麥茶"}
+      ],
+      "why": {"en": "Sujeonggwa has a little kick. Misugaru is a grain powder drink, and boricha is barley tea.", "ko": "수정과는 알싸한 맛이 매력이에요. 미숫가루는 곡물 가루 음료, 보리차는 보리로 우린 차예요.", "ja": "スジョングァは少しピリッとします。ミスッカルは穀物の粉の飲み物、ポリ茶は麦茶です。", "zh": "水正果（수정과）带一点辛香。多谷茶是谷物粉饮料，大麦茶用炒大麦泡成。", "zht": "水正果（수정과）帶一點辛香。多穀茶是穀物粉飲料，大麥茶用炒大麥泡成。"}
+    }
+  ],
+  "photos": [
+    ["Sikhye", "gliuoo", "https://commons.wikimedia.org/wiki/File:Korean_rice_punch-Sikhye-01.jpg", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/"],
+    ["Andong-sikhye", "Chae Ji-hyeong", "https://commons.wikimedia.org/wiki/File:Andong_Sikhye-_%EC%95%88%EB%8F%99%EC%8B%9D%ED%98%9C.jpg", "Donated work", "https://commons.wikimedia.org/wiki/File:Andong_Sikhye-_%EC%95%88%EB%8F%99%EC%8B%9D%ED%98%9C.jpg"],
+    ["Gwangjang Market", "Dr. Thomas Liptak", "https://commons.wikimedia.org/wiki/File:Seoul,_Jongno_District,_Gwangjang_Market,_Jeon.jpg", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/"],
+    ["Barley malt", "Eugene Kim", "https://commons.wikimedia.org/wiki/File:Yeot-gireum.jpg", "CC BY 2.5", "https://creativecommons.org/licenses/by/2.5/"],
+    ["Jjimjilbang", "Choikwangmo9", "", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/"],
+    ["Ice", "Unsplash", "", "Unsplash License", "https://unsplash.com/license"]
+  ]
+}

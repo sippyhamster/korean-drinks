@@ -19,6 +19,7 @@ def load(path):
 SITE = load("data/site.json")
 VIDEOS = sorted(load("data/videos.json"), key=lambda v: v["published"], reverse=True)
 INTRO = load("data/intro.json")
+QUIZ = load("data/quiz.json")
 DRINKS = [load(p) for p in sorted(glob.glob(os.path.join(ROOT, "data/drinks/*.json")))]
 YT = f'https://www.youtube.com/@{SITE["youtube_handle"]}'
 SUBSCRIBE = YT + "?sub_confirmation=1"
@@ -238,7 +239,8 @@ def home(lang):
     for d in DRINKS:
         cells = "".join(f'<td data-label="{e(cols[k])}">{e(d["facts"][k][lang])}</td>' for k in cols)
         rows += f'<tr><th scope="row"><a href="{d["id"]}.html">{photo(d, up)}<span>{e(d["name"][lang])}</span></a></th>{cells}</tr>'
-    body = f'''<section class="hero">
+    body = f'''{quiz_band(lang)}
+<section class="hero">
   <div class="wrap top-row">
     <div class="intro">
       <video id="intro" src="{up}{INTRO["file"]}" poster="{up}{INTRO["poster"]}" width="1280" height="720" muted loop playsinline controls preload="metadata" aria-label="{e(u["intro"])}"></video>
@@ -272,6 +274,63 @@ def home(lang):
     return layout(lang, "index.html", u["home_title"], u["home_meta"], body, ld=ld)
 
 
+def quiz_band(lang):
+    """홈과 식혜 페이지에 보이는 퀴즈 안내 띠"""
+    q = QUIZ["ui"][lang]
+    return f'<a class="quiz-band" href="quiz.html"><span>{e(q["band"])}</span><b>{e(q["play"])}</b></a>'
+
+
+def quiz_page(lang):
+    """data/quiz.json 의 문제로 만드는 퀴즈 페이지. 움직임은 assets/quiz.js"""
+    q = QUIZ["ui"][lang]
+    up = "" if lang == "en" else "../"
+    d = next(x for x in DRINKS if x["id"] == QUIZ["drink"])
+    folder = {c: f for c, _, _, f in LANGS}[lang]
+    pic = lambda n: f'{up}assets/{n if n.startswith("quiz/") else "photos/" + n}.jpg'
+    data = {"ui": {k: q[k] for k in ("of", "yes", "no", "answer", "next", "end", "score", "ranks", "shared", "share_text")},
+            "url": f"{SITE_URL}/{folder}quiz.html" if SITE_URL else "",
+            "questions": [{"photo": pic(x["photo"]), "ok": x["ok"], "q": x["q"][lang], "a": [a[lang] for a in x["a"]], "why": x["why"][lang]} for x in QUIZ["questions"]]}
+    blob = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
+    link = lambda href, text: f'<a href="{e(href)}" target="_blank" rel="noopener">{e(text)}</a>' if href else e(text)
+    pics = ", ".join(f"{e(n)}: {link(page, who)} ({link(url, lic)})" for n, who, page, lic, url in QUIZ["photos"])
+    watch = f'https://www.youtube.com/playlist?list={e(d["playlist"])}' if d.get("playlist") else YT + "/shorts"
+    body = f'''<section class="hero quiz">
+  <div class="wrap">
+    <div class="quiz-start" id="q-start">
+      <img src="{up}assets/sippy.jpg" alt="" width="180" height="180">
+      <h1><span class="stick">{e(q["h1a"])}</span> <span class="stick sun">{e(q["h1b"])}</span></h1>
+      <p class="lead">{e(q["lead"])}</p>
+      <button class="btn" type="button" id="q-go" hidden>{e(q["start"])}</button>
+      <noscript><p>{e(q["nojs"])}</p></noscript>
+    </div>
+    <div class="board" id="q-board" hidden>
+      <p class="q-step" id="q-step"></p>
+      <ol class="q-dots" id="q-dots" aria-hidden="true"></ol>
+      <img id="q-pic" alt="" width="900" height="600">
+      <h2 id="q-text" tabindex="-1"></h2>
+      <div class="q-list" id="q-list"></div>
+      <div class="q-why" id="q-why" role="status"></div>
+      <button class="btn dark" type="button" id="q-next" hidden></button>
+    </div>
+    <div class="board q-end" id="q-end" hidden>
+      <img src="{up}assets/sippy.jpg" alt="" width="150" height="150">
+      <p class="q-big" id="q-big" aria-hidden="true"></p>
+      <h2 id="q-score" tabindex="-1"></h2>
+      <p id="q-rank"></p>
+      <p class="actions"><button class="btn" type="button" id="q-share">{e(q["share"])}</button>
+      <button class="btn ghost" type="button" id="q-again">{e(q["again"])}</button></p>
+      <p class="q-said" id="q-said" role="status"></p>
+      <p class="actions"><a class="btn dark" href="{watch}" target="_blank" rel="noopener">{e(q["watch"])}</a>
+      <a class="btn ghost" href="{d["id"]}.html">{e(q["read"])}</a></p>
+    </div>
+  </div>
+</section>
+<p class="q-photos wrap">{e(q["photos"])}: {pics}</p>
+<script type="application/json" id="quiz-data">{blob}</script>
+<script src="{up}assets/quiz.js" defer></script>'''
+    return layout(lang, "quiz.html", q["title"], q["meta"], body, image="assets/share-quiz.jpg")
+
+
 def drink_page(d, i, lang):
     u = UI[lang]
     up = "" if lang == "en" else "../"
@@ -290,11 +349,12 @@ def drink_page(d, i, lang):
     secs = "".join(f'<section><h2>{e(s["h"][lang])}</h2>{"".join(f"<p>{e(p[lang])}</p>" for p in s["p"])}</section>' for s in d["sections"])
     src = "".join(f'<li><a href="{e(h)}" target="_blank" rel="noopener">{e(t)}</a></li>' for t, h in d["sources"])
     nxt = DRINKS[(i + 1) % len(DRINKS)]
+    band = quiz_band(lang) + "\n" if d["id"] == QUIZ["drink"] else ""
     adult = f'<p class="adult">{u["adult"]}</p>' if d.get("adult") else ""
     second = f'<span class="stick sun" lang="ko">{d["hangul"]}</span>' if lang != "ko" else ""
     first = f'<span class="stick{" sun" if lang == "ko" else ""}">{e(name)}</span>'
     ro = f'<span class="ro">{e(say(d, lang))} {juseyo(lang)}</span>'
-    body = f'''<section class="hero drink">
+    body = f'''{band}<section class="hero drink">
   <div class="wrap">
     <div class="hero-copy">
       <h1{" class=long" if len(name) > 9 else ""}>{first} {second}</h1>
@@ -348,7 +408,7 @@ def main():
     shutil.copytree(os.path.join(ROOT, "assets"), os.path.join(OUT, "assets"))
     pages = []
     for lang, _, _, folder in LANGS:
-        made = {"index.html": home(lang), "credits.html": credits(lang)}
+        made = {"index.html": home(lang), "credits.html": credits(lang), "quiz.html": quiz_page(lang)}
         for i, d in enumerate(DRINKS):
             made[d["id"] + ".html"] = drink_page(d, i, lang)
         for name, text in made.items():
