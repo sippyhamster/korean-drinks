@@ -21,6 +21,8 @@ VIDEOS = sorted(load("data/videos.json"), key=lambda v: v["published"], reverse=
 INTRO = load("data/intro.json")
 QUIZ = load("data/quiz.json")
 SIGNUP = load("data/signup.json")
+TRAD = load("data/tradition.json")  # 전통 배경과 전통 사진 칸
+MOVED = {"subak-hwachae": "hwachae", "nokcha": "index"}  # 없어진 페이지 주소로 오면 새 페이지로 보냄
 KIT = re.sub(r"\D", "", str(os.environ.get("KIT_FORM") or SITE.get("kit_form", "")))  # Kit 폼 번호. 비어 있으면 메일 신청 칸이 안 나옴
 DRINKS = [load(p) for p in sorted(glob.glob(os.path.join(ROOT, "data/drinks/*.json")))]
 YT = f'https://www.youtube.com/@{SITE["youtube_handle"]}'
@@ -181,7 +183,7 @@ def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None):
     <p>{u["bye_p"]}</p>
     <p class="actions"><a class="btn" href="{SUBSCRIBE}" target="_blank" rel="noopener">{u["subscribe"]}</a>
     <a class="btn line" href="{IG}" target="_blank" rel="noopener">{u["follow"]}</a></p>
-    {mail}<ul class="links"><li><a href="index.html">{u["home"]}</a></li><li><a href="credits.html">{u["credits"]}</a></li>{privacy_link}</ul>
+    {mail}<p class="about-art">{e(TRAD["ui"][lang]["foot"])}</p><ul class="links"><li><a href="index.html">{u["home"]}</a></li><li><a href="credits.html">{u["credits"]}</a></li>{privacy_link}</ul>
   </div>
 </footer>
 <script src="{up}assets/site.js" defer></script>
@@ -244,6 +246,24 @@ def signup(lang):
 </section>'''
 
 
+def tradition(lang):
+    """전통 문화 사진 칸. 내용은 data/tradition.json"""
+    t = TRAD["ui"][lang]
+    up = "" if lang == "en" else "../"
+    sub = lambda c: "" if lang == "ko" else f' <span lang="ko">{e(c["name"]["ko"])}</span>'
+    cards = "".join(
+        f'<li><img src="{up}assets/tradition/{c["id"]}.jpg" alt="" width="640" height="800" loading="lazy">'
+        f'<div><h3>{e(c["name"][lang])}{sub(c)}</h3><p>{e(c["text"][lang])}</p></div></li>' for c in TRAD["cards"])
+    return f'''<section class="trad" aria-labelledby="trad-h">
+  <div class="wrap">
+    <h2 id="trad-h">{e(t["h"])}</h2>
+    <p class="under">{e(t["p"])}</p>
+    <ul>{cards}</ul>
+  </div>
+</section>
+'''
+
+
 def privacy(lang):
     s = SIGNUP[lang]
     mail = f' <a href="mailto:{e(SITE["email"])}">{e(SITE["email"])}</a>'
@@ -285,13 +305,14 @@ def home(lang):
       <a class="btn line" href="{IG}" target="_blank" rel="noopener">{u["follow"]}</a></p>
     </div>
   </div>
+  <p class="place wrap">{e(TRAD["ui"][lang]["hero"])}</p>
   <div class="wrap menu{" few" if len(now) < 3 else ""}">{circles}</div>
 </section>
 <section class="block wrap" aria-labelledby="new-h">
   <div class="head"><h2 id="new-h">{u["latest"]}</h2><a href="{YT}/shorts" target="_blank" rel="noopener">{u["all"]}</a></div>
   <ul class="shorts">{vids}</ul>
 </section>
-{order_widget(lang)}
+{tradition(lang)}{order_widget(lang)}
 <section class="block wrap" aria-labelledby="side-h">
   <div class="head"><h2 id="side-h">{u["side"]}</h2></div>
   <p class="under">{u["side_p"]}</p>
@@ -418,10 +439,13 @@ def credits(lang):
         f'<a href="{e(d["photo"]["license_url"])}" target="_blank" rel="noopener">{e(d["photo"]["license"])}</a></p></li>' for d in DRINKS)
     names = {d["id"]: d["name"][lang] for d in DRINKS}
     link = lambda href, text: f'<a href="{e(href)}" target="_blank" rel="noopener">{e(text)}</a>'
-    others = "".join(f'<li><b>{e(names[k])}</b>: {link(p["page"], p["author"])}, {link(p["license_url"], p["license"])}</li>' for k, p in INTRO["other_photos"].items())
+    others = "".join(f'<li><b>{e(p["name"][lang] if "name" in p else names[k])}</b>: {link(p["page"], p["author"])}, {link(p["license_url"], p["license"])}</li>' for k, p in INTRO["other_photos"].items())
     intro = (f'<h2>{u["intro_h"]}</h2><p>{u["intro_p"]}</p><ul class="plain">{others}<li><b>{u["music"]}</b>: {e(INTRO["music"])}</li></ul>'
              f'<p>{u["intro_lic"].format(link(INTRO["license_url"], INTRO["license"]))}</p>')
-    body = f'<section class="credits wrap"><h1>{u["credits"]}</h1><p>{u["credits_p"]}</p><ul>{items}</ul>{intro}</section>'
+    trad = f'<h2>{e(TRAD["ui"][lang]["credits"])}</h2><ul class="plain">' + "".join(
+        f'<li><b>{e(c["name"][lang])}</b>: {link(c["photo"]["page"], c["photo"]["author"])}, {link(c["photo"]["license_url"], c["photo"]["license"])}</li>'
+        for c in TRAD["cards"] + TRAD["backgrounds"]) + "</ul>"
+    body = f'<section class="credits wrap"><h1>{u["credits"]}</h1><p>{u["credits_p"]}</p><ul>{items}</ul>{trad}{intro}</section>'
     return layout(lang, "credits.html", f'{u["credits"]} | Sippy Hamster', u["credits_p"], body)
 
 
@@ -449,6 +473,10 @@ def main():
             with open(os.path.join(OUT, folder, name), "w", encoding="utf-8") as f:
                 f.write(fresh(text))
             pages.append(folder + ("" if name == "index.html" else name))
+        for old, new in MOVED.items():
+            with open(os.path.join(OUT, folder, old + ".html"), "w", encoding="utf-8") as f:
+                f.write(f'<!DOCTYPE html><html lang="{TAG[lang]}"><meta charset="utf-8"><meta name="robots" content="noindex">'
+                        f'<title>Sippy Hamster</title><meta http-equiv="refresh" content="0; url={new}.html"><a href="{new}.html">Sippy Hamster</a></html>')
     if SITE_URL:
         with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as f:
             f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')

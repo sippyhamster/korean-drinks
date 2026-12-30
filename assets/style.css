@@ -342,3 +342,53 @@ html:lang(zh-Hant) :is(.quiz-band, .q-why b, .q-big) { font-weight: 700; }
   .signup form, .privacy dl div { grid-template-columns: 1fr; }
   .signup form .btn { grid-area: auto; }
 }
+
+/* 한국 전통 배경: 경회루(첫 화면), 조각보(띠), 북촌 한옥 지붕(주문), 일월오봉도(맨 아래와 퀴즈) */
+.hero:not(.quiz) { background:
+  linear-gradient(rgb(42 21 96 / .5), rgb(42 21 96 / .42) 45%, var(--night)) top / 100% var(--sky) no-repeat,
+  url(tradition/palace.jpg) 50% 0 / auto var(--sky) no-repeat,
+  radial-gradient(closest-side, var(--violet), transparent) 100% var(--sky) / 92% calc(100% - var(--sky)) no-repeat var(--night); --sky: 660px; }
+@media (min-width: 1373px) { .hero:not(.quiz) { --sky: 48.1vw; } }
+.hero.quiz, .foot { background: linear-gradient(rgb(42 21 96 / .8), rgb(42 21 96 / .8)), url(tradition/irworo.jpg) center / cover var(--night); }
+.hero-copy .lead { text-shadow: 0 1px 10px var(--night), 0 0 3px var(--night); }
+.hero .btn.line, .foot .btn.line { background: rgb(42 21 96 / .55); }
+.hero .btn.line:hover, .foot .btn.line:hover { background: #fff; }
+.hero .place { display: block; padding-block: 0; text-align: right; font-size: .92rem; text-shadow: 0 1px 8px var(--night), 0 0 3px var(--night); }
+.hero::after, .order::before, .foot::before { content: ""; display: block; height: 44px; background: url(tradition/jogakbo.jpg) center / 88px 44px repeat-x; }
+
+.trad { margin-top: 5.5rem; padding-block: 4.5rem; background: var(--night); color: #fff; }
+.trad h2 + .under { margin: .6rem 0 2rem; color: #e6dcf6; }
+.trad ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+.trad li { display: flex; flex-direction: column; overflow: hidden; border-radius: 22px; background: #fff; color: var(--ink); }
+.trad img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.trad li:nth-child(1) img, .trad li:nth-child(6) img { object-position: 50% 12%; }
+.trad li:nth-child(2) img { object-position: 50% 90%; }
+.trad li div { padding: 1.1rem 1.3rem 1.4rem; }
+.trad h3 { margin: 0 0 .3rem; font: 400 1.45rem/1.25 var(--display); }
+.trad h3 span { color: var(--violet); font-size: 1.15rem; white-space: nowrap; }
+.trad li p { line-height: 1.5; }
+
+.trad + .order { margin-top: 0; }
+.order { background: linear-gradient(rgb(42 21 96 / .72), rgb(42 21 96 / .72)), url(tradition/roofs.jpg) center / cover var(--night); color: #fff; }
+.order .chips span { color: var(--ink); }
+.order .chips input:checked + span { color: #fff; border-color: #fff; }
+.order .chips input:focus-visible + span { outline-color: var(--sun); }
+
+.foot { flex-wrap: wrap; padding-top: 0; }
+.foot::before { flex: 0 0 calc(100% + 2.5rem); margin-inline: -1.25rem; margin-bottom: 1.4rem; }
+.foot > div { max-width: 34rem; }
+.about-art { margin: 1.1rem 0; font-size: .95rem; line-height: 1.5; }
+html:lang(zh-Hant) .trad h3 { font-weight: 700; }
+@media (max-width: 900px) { .trad ul { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) {
+  .hero:not(.quiz) { --sky: 620px; background-position: top, 53% 0, 50% var(--sky); }
+  .hero::after, .order::before, .foot::before { height: 32px; background-size: 64px 32px; }
+  .foot::before { flex: none; width: calc(100% + 2.5rem); }
+  .trad { margin-top: 3.6rem; padding-block: 3rem; }
+  .trad ul { gap: .8rem; }
+  .trad li { border-radius: 16px; }
+  .trad li div { padding: .8rem .85rem 1rem; }
+  .trad h3 { font-size: 1.2rem; }
+  .trad h3 span { font-size: 1rem; }
+  .trad li p { font-size: .95rem; }
+}

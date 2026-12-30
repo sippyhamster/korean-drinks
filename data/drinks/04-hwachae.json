@@ -1,0 +1,149 @@
+{
+  "id": "hwachae",
+  "name": {
+    "en": "Hwachae",
+    "ko": "화채",
+    "ja": "花菜（ファチェ）",
+    "zh": "花菜",
+    "zht": "花菜"
+  },
+  "hangul": "화채",
+  "say": "Hwachae",
+  "say_ja": "ファチェ",
+  "keywords": [
+    "hwachae",
+    "화채",
+    "korean punch"
+  ],
+  "playlist": "",
+  "kind": {
+    "en": "Fruit and flower punch",
+    "ko": "과일과 꽃잎을 띄운 음료",
+    "ja": "果物や花びらを浮かべた飲みもの",
+    "zh": "漂着水果和花瓣的甜饮",
+    "zht": "漂著水果和花瓣的甜飲"
+  },
+  "meta": {
+    "en": "Hwachae (화채): Korea's traditional punch. Fruit or flower petals floating in honey water or red omija juice, with a few pine nuts on top.",
+    "ko": "화채, 과일과 꽃잎을 띄운 음료. 꿀물이나 오미자 우린 물에 과일과 꽃잎을 띄우고 잣을 올린 전통 음료예요.",
+    "ja": "花菜（ファチェ）、韓国の伝統パンチ。はちみつ水や五味子の赤い汁に、果物や花びらを浮かべて松の実をのせた伝統の飲みものです。",
+    "zh": "花菜（화채），韩国传统甜饮。在蜂蜜水或五味子汁里放上水果或花瓣，再撒几粒松子的传统饮料。",
+    "zht": "花菜（화채），韓國傳統甜飲。在蜂蜜水或五味子汁裡放上水果或花瓣，再撒幾粒松子的傳統飲料。"
+  },
+  "lead": {
+    "en": "Fruit or flower petals floating in honey water or red omija juice, with a few pine nuts on top.",
+    "ko": "꿀물이나 오미자 우린 물에 과일과 꽃잎을 띄우고 잣을 올린 전통 음료예요.",
+    "ja": "はちみつ水や五味子の赤い汁に、果物や花びらを浮かべて松の実をのせた伝統の飲みものです。",
+    "zh": "在蜂蜜水或五味子汁里放上水果或花瓣，再撒几粒松子的传统饮料。",
+    "zht": "在蜂蜜水或五味子汁裡放上水果或花瓣，再撒幾粒松子的傳統飲料。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Sweet, light and fruity",
+      "ko": "달콤하고 산뜻해요",
+      "ja": "甘くてさっぱり",
+      "zh": "清甜爽口",
+      "zht": "清甜爽口"
+    },
+    "served": {
+      "en": "Cold, in a bowl",
+      "ko": "그릇에 담아 차갑게",
+      "ja": "冷やして器で",
+      "zh": "冰凉，用碗装",
+      "zht": "冰涼，用碗裝"
+    },
+    "alcohol": {
+      "en": "None",
+      "ko": "없어요",
+      "ja": "なし",
+      "zh": "无",
+      "zht": "無"
+    },
+    "allergens": {
+      "en": "Often pine nuts; milk in some modern versions",
+      "ko": "잣을 띄우는 경우가 많고, 요즘은 우유를 넣기도 해요",
+      "ja": "松の実をのせることが多く、最近は牛乳を入れることも",
+      "zh": "常放松子，现代做法有时会加牛奶",
+      "zht": "常放松子，現代做法有時會加牛奶"
+    },
+    "where": {
+      "en": "Traditional tea houses, or at home",
+      "ko": "전통 찻집이나 집",
+      "ja": "伝統茶屋や家庭",
+      "zh": "传统茶馆或家里",
+      "zht": "傳統茶館或家裡"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "What floats in the bowl?",
+        "ko": "무엇을 띄울까요?",
+        "ja": "何を浮かべるの？",
+        "zh": "碗里漂着什么？",
+        "zht": "碗裡漂著什麼？"
+      },
+      "p": [
+        {
+          "en": "It changes with the season. Azalea petals in spring, sweet-tart fruit such as cherries and peaches, then yuja and pear in autumn.",
+          "ko": "철마다 달라요. 봄에는 진달래 꽃잎을, 가을에는 유자와 배를 띄워요. 앵두나 복숭아 같은 새콤한 과일도 잘 어울려요.",
+          "ja": "季節ごとに変わります。春はツツジの花びら、秋はユズと梨。サクランボや桃のような甘ずっぱい果物もよく合います。",
+          "zh": "随季节变化。春天放杜鹃花瓣，秋天放柚子和梨，樱桃、桃子这样酸甜的水果也很合适。",
+          "zht": "隨季節變化。春天放杜鵑花瓣，秋天放柚子和梨，櫻桃、桃子這樣酸甜的水果也很合適。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Honey water or omija",
+        "ko": "꿀물과 오미자",
+        "ja": "はちみつ水と五味子",
+        "zh": "蜂蜜水和五味子",
+        "zht": "蜂蜜水和五味子"
+      },
+      "p": [
+        {
+          "en": "There are two classic bases. One is clear honey water. The other is water in which omija berries have soaked, which turns pink and pleasantly sour.",
+          "ko": "바탕이 되는 국물은 두 가지예요. 하나는 맑은 꿀물, 또 하나는 오미자를 우린 물이에요. 오미자를 우리면 고운 분홍빛에 새콤한 맛이 나요.",
+          "ja": "ベースは二つ。ひとつは澄んだはちみつ水、もうひとつは五味子を浸した水です。五味子の水はきれいなピンク色で、ほどよい酸味があります。",
+          "zh": "汤底有两种。一种是清澈的蜂蜜水，另一种是泡过五味子的水，颜色粉红，味道微酸。",
+          "zht": "湯底有兩種。一種是清澈的蜂蜜水，另一種是泡過五味子的水，顏色粉紅，味道微酸。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "A drink of the royal court",
+        "ko": "궁중에서도 즐겼어요",
+        "ja": "宮中でも楽しまれた味",
+        "zh": "宫廷里也喝",
+        "zht": "宮廷裡也喝"
+      },
+      "p": [
+        {
+          "en": "Yuja hwachae was often made at the royal court. Fine strips of yuja and pear float in the bowl with red pomegranate seeds and pine nuts.",
+          "ko": "유자화채는 궁중에서 많이 만들었어요. 가늘게 채 썬 유자와 배를 띄우고, 붉은 석류알과 잣을 올려 멋을 냈어요.",
+          "ja": "ユズのファチェは宮中でよく作られました。細く切ったユズと梨を浮かべ、赤いザクロの粒と松の実を飾ります。",
+          "zh": "柚子花菜是宫廷里常做的饮料。把柚子和梨切成细丝，再点缀红石榴籽和松子。",
+          "zht": "柚子花菜是宮廷裡常做的飲料。把柚子和梨切成細絲，再點綴紅石榴籽和松子。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "한국민족문화대백과사전: 화채",
+      "https://encykorea.aks.ac.kr/Article/E0064885"
+    ],
+    [
+      "Wikipedia: Hwachae",
+      "https://en.wikipedia.org/wiki/Hwachae"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Korean_fruit_punch-Milgam_hwachae-02.jpg",
+    "author": "Nisa (Flickr)",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+}

@@ -6,11 +6,9 @@
     "sikhye",
     "omija",
     "sujeonggwa",
-    "subak-hwachae",
     "misugaru",
     "bokbunja-cha",
     "hobak-sikhye",
-    "nokcha",
     "gyulgang-cha",
     "boricha",
     "yujacha",
@@ -55,6 +53,32 @@
       "author": "abex",
       "license": "CC BY-SA 2.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "background-watermelon": {
+      "name": {
+        "en": "Watermelon (small, in the background)",
+        "ko": "수박 (배경에 작게)",
+        "ja": "スイカ（背景に小さく）",
+        "zh": "西瓜（背景小图）",
+        "zht": "西瓜（背景小圖）"
+      },
+      "page": "https://commons.wikimedia.org/wiki/File:Subak_hwachae%2C_made_with_watermelon.jpg",
+      "author": "Donghwan Seong",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "background-tea": {
+      "name": {
+        "en": "Tea cup (small, in the background)",
+        "ko": "찻잔 (배경에 작게)",
+        "ja": "茶碗（背景に小さく）",
+        "zh": "茶杯（背景小图）",
+        "zht": "茶杯（背景小圖）"
+      },
+      "page": "https://unsplash.com/photos/white-ceramic-teacup-on-brown-wooden-table-3hRRT4qztzs",
+      "author": "Na visky, Unsplash",
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license"
     }
   },
   "music": "Poor But Happy, HoliznaCC0 (CC0)",

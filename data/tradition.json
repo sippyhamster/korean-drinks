@@ -1,0 +1,246 @@
+{
+  "설명": "한국 전통 배경과 '한국의 멋' 칸. 사진은 assets/tradition/ 의 같은 id 파일",
+  "ui": {
+    "en": {
+      "h": "The Korea around the cup",
+      "p": "These drinks grew up alongside palaces, pottery and dance. Here is a little of that world.",
+      "hero": "Gyeonghoeru Pavilion, Gyeongbokgung Palace, Seoul",
+      "foot": "Behind this text: Irworobongdo, the sun, moon and five peaks. This painting stood behind the king’s throne.",
+      "credits": "Traditional Korea photos"
+    },
+    "ko": {
+      "h": "음료 곁의 한국",
+      "p": "우리 음료는 궁궐과 그릇, 춤과 함께 이어져 왔어요. 그 멋을 조금 보여 드릴게요.",
+      "hero": "서울 경복궁 경회루",
+      "foot": "뒤에 보이는 그림은 일월오봉도예요. 해와 달, 다섯 봉우리를 그려 임금님 자리 뒤에 세웠어요.",
+      "credits": "전통 사진"
+    },
+    "ja": {
+      "h": "飲みもののそばにある韓国",
+      "p": "韓国の飲みものは、宮殿や器、踊りとともに受けつがれてきました。その美しさを少しだけご紹介します。",
+      "hero": "ソウル・景福宮の慶会楼（キョンフェル）",
+      "foot": "背景の絵は日月五峰図（イルォルオボンド）。太陽と月、五つの峰を描き、王の座の後ろに立てられました。",
+      "credits": "伝統の写真"
+    },
+    "zh": {
+      "h": "饮料身边的韩国",
+      "p": "韩国饮料与宫殿、器皿和舞蹈一起流传至今。来看看其中的一点美。",
+      "hero": "首尔景福宫庆会楼",
+      "foot": "背景是《日月五峰图》。画中有太阳、月亮和五座山峰，立在国王的宝座后面。",
+      "credits": "传统照片"
+    },
+    "zht": {
+      "h": "飲料身邊的韓國",
+      "p": "韓國飲料與宮殿、器皿和舞蹈一起流傳至今。來看看其中的一點美。",
+      "hero": "首爾景福宮慶會樓",
+      "foot": "背景是《日月五峰圖》。畫中有太陽、月亮和五座山峰，立在國王的寶座後面。",
+      "credits": "傳統照片"
+    }
+  },
+  "cards": [
+    {
+      "id": "dancheong",
+      "name": {
+        "en": "Dancheong",
+        "ko": "단청",
+        "ja": "丹青（タンチョン）",
+        "zh": "丹青",
+        "zht": "丹青"
+      },
+      "text": {
+        "en": "Bright patterns painted on palace and temple eaves. They also protect the wood.",
+        "ko": "궁궐과 절의 처마에 그린 고운 무늬예요. 나무를 보호하는 일도 해요.",
+        "ja": "宮殿やお寺の軒に描かれた色あざやかな模様。木を守る役目もあります。",
+        "zh": "画在宫殿和寺庙屋檐上的鲜艳花纹，也能保护木材。",
+        "zht": "畫在宮殿和寺廟屋簷上的鮮豔花紋，也能保護木材。"
+      },
+      "photo": {
+        "page": "https://commons.wikimedia.org/wiki/File:Painted_Eaves_at_Changdeok_Palace.jpg",
+        "author": "laszlo-photo (Flickr)",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    },
+    {
+      "id": "hanbok",
+      "name": {
+        "en": "Hanbok",
+        "ko": "한복",
+        "ja": "韓服（ハンボク）",
+        "zh": "韩服",
+        "zht": "韓服"
+      },
+      "text": {
+        "en": "Korea’s traditional dress. Many visitors rent one for a walk around the palaces.",
+        "ko": "우리나라의 전통 옷이에요. 빌려 입고 궁궐을 걷는 여행자도 많아요.",
+        "ja": "韓国の伝統衣装。レンタルして宮殿を歩く旅行者もたくさんいます。",
+        "zh": "韩国的传统服装。很多游客会租一套，穿着逛宫殿。",
+        "zht": "韓國的傳統服裝。很多遊客會租一套，穿著逛宮殿。"
+      },
+      "photo": {
+        "page": "https://commons.wikimedia.org/wiki/File:Two_girls_wearing_traditional_Korean_costumes_in_Gyeongbokgung%2Cthe_Seoul_palace_01.jpg",
+        "author": "Andamy",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    {
+      "id": "celadon",
+      "name": {
+        "en": "Goryeo celadon",
+        "ko": "고려청자",
+        "ja": "高麗青磁",
+        "zh": "高丽青瓷",
+        "zht": "高麗青瓷"
+      },
+      "text": {
+        "en": "Soft green pottery of the Goryeo dynasty, inlaid here with cranes and clouds.",
+        "ko": "은은한 푸른빛의 고려 시대 도자기예요. 학과 구름을 새겨 넣었어요.",
+        "ja": "やわらかな緑色の高麗時代の焼きもの。鶴と雲が象嵌されています。",
+        "zh": "高丽时代的淡青色瓷器，上面镶嵌着仙鹤和云朵。",
+        "zht": "高麗時代的淡青色瓷器，上面鑲嵌著仙鶴和雲朵。"
+      },
+      "photo": {
+        "page": "https://commons.wikimedia.org/wiki/File:%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240199.jpg",
+        "author": "The Metropolitan Museum of Art",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "id": "moonjar",
+      "name": {
+        "en": "Moon jar",
+        "ko": "달항아리",
+        "ja": "タルハンアリ（月の壺）",
+        "zh": "月亮罐",
+        "zht": "月亮罐"
+      },
+      "text": {
+        "en": "White Joseon porcelain, round as a full moon. Two bowls were joined to make one jar.",
+        "ko": "보름달처럼 둥근 조선 백자예요. 큰 사발 두 개를 이어 붙여 만들었어요.",
+        "ja": "満月のように丸い朝鮮時代の白磁。大きな鉢を二つ合わせて作りました。",
+        "zh": "像满月一样圆的朝鲜时代白瓷，由两只大碗上下拼接而成。",
+        "zht": "像滿月一樣圓的朝鮮時代白瓷，由兩只大碗上下拼接而成。"
+      },
+      "photo": {
+        "page": "https://commons.wikimedia.org/wiki/File:%EB%B0%B1%EC%9E%90_%EB%8B%AC%ED%95%AD%EC%95%84%EB%A6%AC%28310%ED%98%B8%29.jpg",
+        "author": "Cultural Heritage Administration of Korea",
+        "license": "KOGL Type 1",
+        "license_url": "https://www.kogl.or.kr/info/licenseType1.do"
+      }
+    },
+    {
+      "id": "onggi",
+      "name": {
+        "en": "Jangdokdae",
+        "ko": "장독대",
+        "ja": "チャンドクテ",
+        "zh": "酱缸台",
+        "zht": "醬缸臺"
+      },
+      "text": {
+        "en": "A sunny spot for clay onggi jars, where soy sauce and chilli paste slowly age.",
+        "ko": "볕이 잘 드는 곳에 옹기를 모아 둔 자리예요. 간장과 고추장이 천천히 익어요.",
+        "ja": "日当たりのよい場所に甕（オンギ）を並べた所。しょうゆやコチュジャンがゆっくり熟成します。",
+        "zh": "在阳光充足的地方摆放陶缸，让酱油和辣椒酱慢慢发酵。",
+        "zht": "在陽光充足的地方擺放陶缸，讓醬油和辣椒醬慢慢發酵。"
+      },
+      "photo": {
+        "page": "https://commons.wikimedia.org/wiki/File:Jangdokdae_Gyeongbokgung.JPG",
+        "author": "Adbar",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    },
+    {
+      "id": "talchum",
+      "name": {
+        "en": "Talchum",
+        "ko": "탈춤",
+        "ja": "タルチュム（仮面劇）",
+        "zh": "假面舞",
+        "zht": "假面舞"
+      },
+      "text": {
+        "en": "Mask dance that pokes fun at the powerful. On UNESCO’s heritage list since 2022.",
+        "ko": "탈을 쓰고 양반을 놀리던 춤이에요. 2022년 유네스코 무형유산에 올랐어요.",
+        "ja": "仮面をつけて両班（貴族）をからかう踊り。2022年にユネスコ無形文化遺産に登録されました。",
+        "zh": "戴着面具调侃贵族的舞蹈，2022年列入联合国教科文组织非物质文化遗产。",
+        "zht": "戴著面具調侃貴族的舞蹈，2022年列入聯合國教科文組織非物質文化遺產。"
+      },
+      "photo": {
+        "page": "https://commons.wikimedia.org/wiki/File:Hahoe_byeolsingut_talnori_2013.jpg",
+        "author": "Bencowburn",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "palace",
+      "name": {
+        "en": "Gyeonghoeru Pavilion",
+        "ko": "경회루",
+        "ja": "慶会楼",
+        "zh": "庆会楼",
+        "zht": "慶會樓"
+      },
+      "photo": {
+        "page": "https://commons.wikimedia.org/wiki/File:%EA%B2%BD%EB%B3%B5%EA%B6%81_%EA%B2%BD%ED%9A%8C%EB%A3%A8_%EC%95%BC%EA%B2%BD%28%EA%B6%81%EB%8A%A5%EC%9C%A0%EC%A0%81%EB%B3%B8%EB%B6%80%29-min.jpg",
+        "author": "Royal Palaces and Tombs Center",
+        "license": "KOGL Type 1",
+        "license_url": "https://www.kogl.or.kr/info/licenseType1.do"
+      }
+    },
+    {
+      "id": "roofs",
+      "name": {
+        "en": "Bukchon hanok roofs",
+        "ko": "북촌 한옥 지붕",
+        "ja": "北村の韓屋の屋根",
+        "zh": "北村韩屋屋顶",
+        "zht": "北村韓屋屋頂"
+      },
+      "photo": {
+        "page": "https://commons.wikimedia.org/wiki/File:Hanok_Roofs_at_Night%2C_Bukcheon_Village%2C_Seoul.jpg",
+        "author": "Ken Eckert",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    {
+      "id": "irworo",
+      "name": {
+        "en": "Irworobongdo",
+        "ko": "일월오봉도",
+        "ja": "日月五峰図",
+        "zh": "日月五峰图",
+        "zht": "日月五峰圖"
+      },
+      "photo": {
+        "page": "https://commons.wikimedia.org/wiki/File:Irworobongdo.jpg",
+        "author": "Joseon court painting",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Irworobongdo.jpg"
+      }
+    },
+    {
+      "id": "jogakbo",
+      "name": {
+        "en": "Jogakbo (patchwork cloth)",
+        "ko": "조각보",
+        "ja": "チョガッポ（パッチワーク布）",
+        "zh": "拼布包袱",
+        "zht": "拼布包袱"
+      },
+      "photo": {
+        "page": "https://commons.wikimedia.org/wiki/File:%EC%A1%B0%EA%B0%81%EB%B3%B4-Patchwork_wrapping_cloth_%28jogakbo%29_MET_DP158239.jpg",
+        "author": "The Metropolitan Museum of Art",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    }
+  ]
+}

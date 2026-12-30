@@ -30,6 +30,7 @@
 | 영상 제목과 음료 분류 | `data/videos.json` |
 | 식혜 퀴즈 문제와 문구 | `data/quiz.json` (`ok` 는 정답 번호, 0부터 셈. 화면에는 맞았는지만 나오고 정답은 나오지 않음) |
 | 음료 사진 | `assets/photos/` 의 같은 이름 파일(720px)과 `assets/photos/s/` 의 작은 파일(240px). 바꾸면 둘 다 바꾸고 음료 파일의 photo 출처도 수정 |
+| 전통 배경과 전통 사진 칸 | 사진은 `assets/tradition/`, 글과 출처는 `data/tradition.json` |
 | 첫 화면 소개 영상 | `assets/intro.mp4`, 멈춘 화면은 `assets/intro.jpg`, 사진과 음악 출처는 `data/intro.json` |
 
 새 음료는 `data/drinks/` 에 파일 하나, `assets/photos/` 에 정사각형 사진 하나를 더하면 카드, 페이지, 비교표, 주문 문장에 모두 추가됩니다.
