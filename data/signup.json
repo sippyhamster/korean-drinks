@@ -1,0 +1,62 @@
+{
+  "en": {
+    "h": "Get a note when a new drink arrives",
+    "p": "One short email when we start a new drink. Not for every video.",
+    "label": "Email address", "btn": "Let me know",
+    "agree": "I am 16 or older, and I agree that my email is collected and sent to Kit (USA) so I can get news about new drink videos.",
+    "more": "How we use your email",
+    "after": "A new tab opens. If a confirmation email arrives, press the button in it to finish. You can unsubscribe from any email.",
+    "title": "How we use your email",
+    "rows": [["Who collects it", "Sippy Hamster"], ["What we collect", "Your email address"], ["Why", "To email you when videos about a new Korean drink begin"],
+      ["How long", "Until you unsubscribe or ask us to delete it"], ["Where it is kept", "Kit, an email service in the USA. Your address is sent there over the internet when you press the button, and kept for the same period."],
+      ["Your choice", "You can say no. Every video and page stays free to use; you just will not get the emails."], ["See, fix or delete it", "Unsubscribe in any email, or write to"]]
+  },
+  "ko": {
+    "h": "새 음료 영상이 나오면 메일로 알려드려요",
+    "p": "영상마다 보내지 않고, 새로운 음료를 시작할 때만 짧게 보내요.",
+    "label": "이메일 주소", "btn": "알림 받기",
+    "agree": "16세 이상이며, 새 음료 영상 소식을 받기 위해 이메일을 수집하고 미국의 메일 서비스 Kit으로 보내는 데 동의해요.",
+    "more": "이메일을 어떻게 쓰나요?",
+    "after": "새 창이 열려요. 확인 메일이 오면 메일 속 버튼을 눌러야 신청이 끝나요. 수신 거부는 받은 메일에서 언제든 할 수 있어요.",
+    "title": "이메일을 이렇게 써요",
+    "rows": [["수집하는 곳", "Sippy Hamster"], ["수집 항목", "이메일 주소"], ["쓰는 목적", "새로운 한국 음료 영상이 시작될 때 메일로 알리기"],
+      ["보관 기간", "수신을 거부하거나 삭제를 요청할 때까지"], ["보관하는 곳", "미국의 메일 서비스 Kit. 신청 버튼을 누를 때 인터넷으로 이메일 주소가 전송되고, 같은 기간 동안 보관돼요."],
+      ["동의하지 않을 권리", "동의하지 않아도 돼요. 영상과 홈페이지는 그대로 볼 수 있고, 알림 메일만 받지 못해요."], ["확인, 수정, 삭제", "받은 메일에서 수신을 거부하거나 여기로 알려 주세요:"]]
+  },
+  "ja": {
+    "h": "新しい飲みものが登場したらメールでお知らせ",
+    "p": "動画のたびには送りません。新しい飲みものが始まるときだけ、短いメールを1通。",
+    "label": "メールアドレス", "btn": "お知らせを受け取る",
+    "agree": "16歳以上です。新しい飲みものの動画のお知らせを受け取るため、メールアドレスの収集と、米国のメール配信サービスKitへの送信に同意します。",
+    "more": "メールアドレスの使い方",
+    "after": "新しいタブが開きます。確認メールが届いたら、メール内のボタンを押すと登録が完了します。配信停止はメールからいつでもできます。",
+    "title": "メールアドレスの使い方",
+    "rows": [["収集者", "Sippy Hamster"], ["収集する情報", "メールアドレス"], ["目的", "新しい韓国の飲みものの動画が始まるときにメールでお知らせするため"],
+      ["保管期間", "配信停止、または削除のご依頼があるまで"], ["保管場所", "米国のメール配信サービスKit。ボタンを押すとインターネット経由で送信され、同じ期間保管されます。"],
+      ["同意しない場合", "同意しなくてもかまいません。動画もサイトもそのまま見られ、お知らせメールだけが届きません。"], ["確認・訂正・削除", "メールから配信停止するか、こちらへご連絡ください："]]
+  },
+  "zh": {
+    "h": "新饮料登场时，发邮件告诉你",
+    "p": "不会每个视频都发，只在开始介绍新饮料时发一封短邮件。",
+    "label": "邮箱地址", "btn": "通知我",
+    "agree": "我已年满16岁，并同意收集我的邮箱地址并发送给美国的邮件服务 Kit，用于接收新饮料视频的消息。",
+    "more": "我们如何使用你的邮箱",
+    "after": "会打开一个新页面。如果收到确认邮件，请点击邮件里的按钮完成订阅。你可以随时在邮件中退订。",
+    "title": "我们如何使用你的邮箱",
+    "rows": [["收集者", "Sippy Hamster"], ["收集内容", "邮箱地址"], ["用途", "开始介绍新的韩国饮料时，用邮件通知你"],
+      ["保存期限", "直到你退订或要求删除"], ["保存地点", "美国的邮件服务 Kit。点击按钮时，邮箱地址会通过网络发送过去，并保存同样的期限。"],
+      ["你可以不同意", "不同意也没关系。视频和网站照常可以看，只是收不到通知邮件。"], ["查看、更正或删除", "在邮件中退订，或写信到："]]
+  },
+  "zht": {
+    "h": "新飲料登場時，寄信告訴你",
+    "p": "不會每支影片都寄，只在開始介紹新飲料時寄一封短信。",
+    "label": "電子郵件地址", "btn": "通知我",
+    "agree": "我已年滿16歲，並同意收集我的電子郵件地址並傳送給美國的郵件服務 Kit，用於接收新飲料影片的消息。",
+    "more": "我們如何使用你的電子郵件",
+    "after": "會開啟一個新分頁。如果收到確認信，請點擊信中的按鈕完成訂閱。你可以隨時在信中取消訂閱。",
+    "title": "我們如何使用你的電子郵件",
+    "rows": [["收集者", "Sippy Hamster"], ["收集內容", "電子郵件地址"], ["用途", "開始介紹新的韓國飲料時，寄信通知你"],
+      ["保存期限", "直到你取消訂閱或要求刪除"], ["保存地點", "美國的郵件服務 Kit。按下按鈕時，電子郵件地址會透過網路傳送過去，並保存同樣的期限。"],
+      ["你可以不同意", "不同意也沒關係。影片和網站照常可以看，只是收不到通知信。"], ["查看、更正或刪除", "在信中取消訂閱，或寫信到："]]
+  }
+}

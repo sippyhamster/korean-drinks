@@ -24,6 +24,7 @@
 | 바꿀 것 | 파일 |
 |---|---|
 | 문의 이메일, 계정 이름 | `data/site.json` (email 이 비어 있으면 화면에 안 나옴) |
+| 새 음료 메일 알림 | `data/site.json` 의 `kit_form` 에 Kit 폼 번호를 넣으면 신청 칸과 개인정보 안내 페이지가 나타남 (비우면 사라짐). 문구는 `data/signup.json` |
 | 음료 설명 | `data/drinks/` 의 음료별 파일 |
 | 일본어·중국어 화면 문구 | `data/ui_more.json` |
 | 영상 제목과 음료 분류 | `data/videos.json` |

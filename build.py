@@ -20,6 +20,8 @@ SITE = load("data/site.json")
 VIDEOS = sorted(load("data/videos.json"), key=lambda v: v["published"], reverse=True)
 INTRO = load("data/intro.json")
 QUIZ = load("data/quiz.json")
+SIGNUP = load("data/signup.json")
+KIT = re.sub(r"\D", "", str(os.environ.get("KIT_FORM") or SITE.get("kit_form", "")))  # Kit 폼 번호. 비어 있으면 메일 신청 칸이 안 나옴
 DRINKS = [load(p) for p in sorted(glob.glob(os.path.join(ROOT, "data/drinks/*.json")))]
 YT = f'https://www.youtube.com/@{SITE["youtube_handle"]}'
 SUBSCRIBE = YT + "?sub_confirmation=1"
@@ -140,6 +142,7 @@ def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None):
     mail = f'<p class="contact">{u["contact"]} <a href="mailto:{e(SITE["email"])}">{e(SITE["email"])}</a></p>' if SITE.get("email") else ""
     if mail and u.get("fix"):  # 원어민이 어색한 번역을 알려 줄 수 있게
         mail += f'<p class="contact"><a href="mailto:{e(SITE["email"])}?subject=Sippy%20Hamster%20translation%20({lang})">{u["fix"]}</a></p>'
+    privacy_link = f'<li><a href="privacy.html">{e(SIGNUP[lang]["more"])}</a></li>' if KIT else ""
     more_css = f'\n<link rel="stylesheet" href="{up}assets/fonts-{lang}.css">' if lang in ("ja", "zh", "zht") else ""
     return f'''<!DOCTYPE html>
 <html lang="{TAG[lang]}">
@@ -178,7 +181,7 @@ def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None):
     <p>{u["bye_p"]}</p>
     <p class="actions"><a class="btn" href="{SUBSCRIBE}" target="_blank" rel="noopener">{u["subscribe"]}</a>
     <a class="btn line" href="{IG}" target="_blank" rel="noopener">{u["follow"]}</a></p>
-    {mail}<ul class="links"><li><a href="index.html">{u["home"]}</a></li><li><a href="credits.html">{u["credits"]}</a></li></ul>
+    {mail}<ul class="links"><li><a href="index.html">{u["home"]}</a></li><li><a href="credits.html">{u["credits"]}</a></li>{privacy_link}</ul>
   </div>
 </footer>
 <script src="{up}assets/site.js" defer></script>
@@ -217,6 +220,35 @@ def order_widget(lang):
     </div>
   </div>
 </section>'''
+
+
+def signup(lang):
+    """새 음료 메일 알림 신청 칸. data/site.json 의 kit_form 에 번호가 있을 때만 나옴"""
+    if not KIT:
+        return ""
+    s = SIGNUP[lang]
+    up = "" if lang == "en" else "../"
+    return f'''
+<section class="signup wrap" aria-labelledby="mail-h">
+  <img src="{up}assets/sippy.jpg" alt="" width="150" height="150" loading="lazy">
+  <div>
+    <h2 id="mail-h">{e(s["h"])}</h2>
+    <p>{e(s["p"])}</p>
+    <form action="https://app.kit.com/forms/{KIT}/subscriptions" method="post" target="_blank">
+      <label class="mail"><b>{e(s["label"])}</b><input type="email" name="email_address" autocomplete="email" required></label>
+      <label class="agree"><input type="checkbox" required><span>{e(s["agree"])}</span></label>
+      <button class="btn dark" type="submit">{e(s["btn"])}</button>
+    </form>
+    <p class="fine">{e(s["after"])} <a href="privacy.html">{e(s["more"])}</a></p>
+  </div>
+</section>'''
+
+
+def privacy(lang):
+    s = SIGNUP[lang]
+    mail = f' <a href="mailto:{e(SITE["email"])}">{e(SITE["email"])}</a>'
+    rows = "".join(f"<div><dt>{e(k)}</dt><dd>{e(v)}{mail if i == len(s['rows']) - 1 else ''}</dd></div>" for i, (k, v) in enumerate(s["rows"]))
+    return layout(lang, "privacy.html", f'{s["title"]} | Sippy Hamster', s["p"], f'<section class="privacy wrap"><h1>{e(s["title"])}</h1><dl>{rows}</dl></section>')
 
 
 def home(lang):
@@ -265,7 +297,7 @@ def home(lang):
   <p class="under">{u["side_p"]}</p>
   <table class="compare" id="compare"><thead><tr><td></td>{"".join(f'<th scope="col">{e(c)}</th>' for c in cols.values())}</tr></thead><tbody>{rows}</tbody></table>
   <p class="more"><button class="btn dark" type="button" id="more" hidden>{u["more"]}</button></p>
-</section>'''
+</section>{signup(lang)}'''
     ld = {"@context": "https://schema.org", "@type": "Organization", "name": "Sippy Hamster",
           "description": u["home_meta"], "sameAs": [YT, IG]}
     if SITE_URL:
@@ -370,7 +402,7 @@ def drink_page(d, i, lang):
 <div class="after wrap">
   <section class="sources"><h2>{u["sources"]}</h2><ul>{src}</ul></section>
   <a class="next" href="{nxt["id"]}.html">{photo(nxt, up)}<span>{u["next"]}<b>{e(nxt["name"][lang])}</b></span></a>
-</div>'''
+</div>{signup(lang)}'''
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": f'{name} ({d["hangul"]})' if lang != "ko" else name,
           "description": d["meta"][lang], "inLanguage": TAG[lang], "author": {"@type": "Organization", "name": "Sippy Hamster", "url": YT}}
     if SITE_URL:
@@ -409,6 +441,8 @@ def main():
     pages = []
     for lang, _, _, folder in LANGS:
         made = {"index.html": home(lang), "credits.html": credits(lang), "quiz.html": quiz_page(lang)}
+        if KIT:
+            made["privacy.html"] = privacy(lang)
         for i, d in enumerate(DRINKS):
             made[d["id"] + ".html"] = drink_page(d, i, lang)
         for name, text in made.items():
