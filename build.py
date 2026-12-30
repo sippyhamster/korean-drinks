@@ -29,7 +29,7 @@ e = lambda s: html.escape(str(s), quote=True)
 UI = {
     "en": {
         "home_title": "What do people drink in Korea? | Sippy Hamster",
-        "home_meta": "Meet {n} Korean drinks, from sikhye and omija punch to ssanghwa-cha and makgeolli. What they taste like, the story behind them and how to order them in Korean.",
+        "home_meta": "Meet {n} Korean drinks, from sikhye and omija to ssanghwa-cha and makgeolli. What they taste like, the story behind them and how to order them in Korean.",
         "h1a": "What do people", "h1b": "drink in Korea?",
         "lead": "Meet Korean drinks one at a time, in videos of about 30 seconds. Then come and taste them here.",
         "watch": "Watch on YouTube", "follow": "Follow on Instagram", "subscribe": "Subscribe",
@@ -54,7 +54,7 @@ UI = {
     },
     "ko": {
         "home_title": "한국에는 어떤 음료가 있을까? | Sippy Hamster",
-        "home_meta": "식혜, 오미자화채, 쌍화차, 막걸리까지 한국 음료 {n}가지를 만나 보세요. 맛과 이야기, 주문하는 말까지 알려 드려요.",
+        "home_meta": "식혜, 오미자, 쌍화차, 막걸리까지 한국 음료 {n}가지를 만나 보세요. 맛과 이야기, 주문하는 말까지 알려 드려요.",
         "h1a": "한국에는 어떤", "h1b": "음료가 있을까?",
         "lead": "한국 음료를 30초 안팎의 영상으로 하나씩 만나 보세요. 그리고 직접 맛보러 오세요.",
         "watch": "유튜브에서 보기", "follow": "인스타그램 팔로우", "subscribe": "구독하기",

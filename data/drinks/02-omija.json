@@ -1,40 +1,40 @@
 {
   "id": "omija",
   "name": {
-    "en": "Omija-hwachae",
-    "ko": "오미자화채",
-    "ja": "五味子ファチェ",
-    "zh": "五味子花菜",
-    "zht": "五味子花菜"
+    "en": "Omija",
+    "ko": "오미자",
+    "ja": "五味子（オミジャ）",
+    "zh": "五味子",
+    "zht": "五味子"
   },
-  "hangul": "오미자화채",
-  "say": "Omija-hwachae",
-  "say_ja": "オミジャファチェ",
+  "hangul": "오미자차",
+  "say": "Omija-cha",
+  "say_ja": "オミジャチャ",
   "keywords": [
     "omija",
     "오미자"
   ],
   "playlist": "PLaXxJJA0Kg2E",
   "kind": {
-    "en": "Omija berry punch",
-    "ko": "오미자 우린 물에 띄운 배",
-    "ja": "五味子（オミジャ）の冷たいパンチ",
-    "zh": "五味子冷饮",
-    "zht": "五味子冷飲"
+    "en": "Five-flavour berry tea",
+    "ko": "다섯 가지 맛의 열매 차",
+    "ja": "五つの味の実のお茶",
+    "zh": "五种味道的果子茶",
+    "zht": "五種味道的果子茶"
   },
   "meta": {
-    "en": "Omija-hwachae (오미자화채): Omija berry punch. A ruby-red punch with slices of pear floating on top. One sip is sour, sweet and a little salty all at once.",
-    "ko": "오미자화채, 오미자 우린 물에 띄운 배. 루비처럼 붉은 물에 배가 꽃처럼 떠 있어요. 한 모금에 신맛, 단맛, 짠맛이 차례로 찾아와요.",
-    "ja": "五味子ファチェ、五味子（オミジャ）の冷たいパンチ。ルビー色の冷たい汁に、花のような梨が浮かびます。ひと口で、すっぱさ、甘さ、ほのかな塩気が順番にやってきます。",
-    "zh": "五味子花菜（오미자화채），五味子冷饮。像红宝石一样的茶汤，上面漂着花朵般的梨片。一口下去，酸、甜，还有一点点咸，依次出现。",
-    "zht": "五味子花菜（오미자화채），五味子冷飲。像紅寶石一樣的茶湯，上面漂著花朵般的梨片。一口下去，酸、甜，還有一點點鹹，依次出現。"
+    "en": "Omija (오미자): Korea's five-flavour berry. A ruby-red drink made from one small berry. Sip it as an iced or warm tea, or as a cold punch with fruit on top.",
+    "ko": "오미자, 다섯 가지 맛의 열매. 작은 빨간 열매로 우린 루비색 음료예요. 차갑거나 따뜻한 차로도, 과일을 띄운 화채로도 즐겨요.",
+    "ja": "五味子（オミジャ）、五つの味の実。小さな赤い実からできる、ルビー色の飲みもの。冷たいお茶でも温かいお茶でも、果物を浮かべたファチェでも楽しめます。",
+    "zh": "五味子（오미자），五种味道的果子。用小小的红果子泡出的红宝石色饮料。可以做成冰茶或热茶，也可以做成漂着水果的冰凉花菜。",
+    "zht": "五味子（오미자），五種味道的果子。用小小的紅果子泡出的紅寶石色飲料。可以做成冰茶或熱茶，也可以做成漂著水果的冰涼花菜。"
   },
   "lead": {
-    "en": "A ruby-red punch with slices of pear floating on top. One sip is sour, sweet and a little salty all at once.",
-    "ko": "루비처럼 붉은 물에 배가 꽃처럼 떠 있어요. 한 모금에 신맛, 단맛, 짠맛이 차례로 찾아와요.",
-    "ja": "ルビー色の冷たい汁に、花のような梨が浮かびます。ひと口で、すっぱさ、甘さ、ほのかな塩気が順番にやってきます。",
-    "zh": "像红宝石一样的茶汤，上面漂着花朵般的梨片。一口下去，酸、甜，还有一点点咸，依次出现。",
-    "zht": "像紅寶石一樣的茶湯，上面漂著花朵般的梨片。一口下去，酸、甜，還有一點點鹹，依次出現。"
+    "en": "A ruby-red drink made from one small berry. Sip it as an iced or warm tea, or as a cold punch with fruit on top.",
+    "ko": "작은 빨간 열매로 우린 루비색 음료예요. 차갑거나 따뜻한 차로도, 과일을 띄운 화채로도 즐겨요.",
+    "ja": "小さな赤い実からできる、ルビー色の飲みもの。冷たいお茶でも温かいお茶でも、果物を浮かべたファチェでも楽しめます。",
+    "zh": "用小小的红果子泡出的红宝石色饮料。可以做成冰茶或热茶，也可以做成漂着水果的冰凉花菜。",
+    "zht": "用小小的紅果子泡出的紅寶石色飲料。可以做成冰茶或熱茶，也可以做成漂著水果的冰涼花菜。"
   },
   "facts": {
     "taste": {
@@ -45,11 +45,11 @@
       "zht": "先酸後甜"
     },
     "served": {
-      "en": "Cold",
-      "ko": "차갑게",
-      "ja": "冷たく",
-      "zh": "冷饮",
-      "zht": "冷飲"
+      "en": "Iced or warm",
+      "ko": "차갑게 또는 따뜻하게",
+      "ja": "冷たくても温かくても",
+      "zh": "冷热都可以",
+      "zht": "冷熱都可以"
     },
     "alcohol": {
       "en": "None",
@@ -59,11 +59,11 @@
       "zht": "無"
     },
     "allergens": {
-      "en": "Often topped with pine nuts",
-      "ko": "잣을 띄우는 경우가 많아요",
-      "ja": "松の実を浮かべることが多い",
-      "zh": "常撒松子",
-      "zht": "常撒松子"
+      "en": "Sometimes topped with pine nuts",
+      "ko": "잣을 띄우기도 해요",
+      "ja": "松の実を浮かべることもある",
+      "zh": "有时会撒松子",
+      "zht": "有時會撒松子"
     },
     "where": {
       "en": "A traditional teahouse",
@@ -94,19 +94,26 @@
     },
     {
       "h": {
-        "en": "Why are there flowers in it?",
-        "ko": "왜 꽃이 떠 있어요?",
-        "ja": "どうして花が浮いているの？",
-        "zh": "为什么上面漂着花？",
-        "zht": "為什麼上面漂著花？"
+        "en": "Tea or hwachae?",
+        "ko": "오미자차와 오미자화채, 뭐가 달라요?",
+        "ja": "お茶とファチェ、どう違うの？",
+        "zh": "茶和花菜有什么不同？",
+        "zht": "茶和花菜有什麼不同？"
       },
       "p": [
         {
-          "en": "Hwachae is the Korean word for punches with fruit or petals floating in them. In spring it was azalea petals, and at other times pear cut into little flowers. It is a drink you look at before you sip.",
-          "ko": "화채는 과일이나 꽃잎을 띄운 음료를 말해요. 봄에는 진달래 꽃잎을, 다른 때는 배를 꽃 모양으로 띄웠어요. 마시기 전에 먼저 눈으로 즐기는 음료예요.",
-          "ja": "ファチェ（花菜）は、果物や花びらを浮かべた飲みもののこと。春はツツジの仲間の花びら、ほかの季節は花の形に切った梨を浮かべました。飲む前に、まず目で楽しみます。",
-          "zh": "“花菜”在韩语里指漂着水果或花瓣的饮料，和蔬菜没有关系。春天放杜鹃花瓣，其他季节放切成花形的梨。喝之前，先用眼睛欣赏。",
-          "zht": "「花菜」在韓語裡指漂著水果或花瓣的飲料，和蔬菜沒有關係。春天放杜鵑花瓣，其他季節放切成花形的梨。喝之前，先用眼睛欣賞。"
+          "en": "Omija-cha (오미자차) is the tea. The dried berries soak in cold water, and the water slowly turns red. It is often sweetened with a little honey or sugar.",
+          "ko": "오미자차는 말린 열매를 찬물에 담가 천천히 붉게 우린 차예요. 꿀이나 설탕을 조금 넣어 마시는 경우가 많아요.",
+          "ja": "五味子茶（오미자차）は、乾燥させた実を冷たい水にひたし、ゆっくり赤く出したお茶。はちみつや砂糖を少し加えることが多いです。",
+          "zh": "五味子茶（오미자차）是把晒干的果子泡在冷水里，慢慢泡出红色的茶，常常加一点蜂蜜或糖。",
+          "zht": "五味子茶（오미자차）是把曬乾的果子泡在冷水裡，慢慢泡出紅色的茶，常常加一點蜂蜜或糖。"
+        },
+        {
+          "en": "Omija-hwachae (오미자화채) is a cold punch. The same red water is served in a bowl with fruit, such as slices of pear, floating on top.",
+          "ko": "오미자화채는 시원한 음료예요. 같은 붉은 물을 그릇에 담고 배 같은 과일을 띄워요.",
+          "ja": "五味子ファチェ（오미자화채）は冷たい飲みもの。同じ赤い汁を器に入れ、梨などの果物を浮かべます。",
+          "zh": "五味子花菜（오미자화채）是冰凉的饮料，把同样的红色茶汤盛在碗里，再放上梨等水果。这里的“花菜”和蔬菜没有关系。",
+          "zht": "五味子花菜（오미자화채）是冰涼的飲料，把同樣的紅色茶湯盛在碗裡，再放上梨等水果。這裡的「花菜」和蔬菜沒有關係。"
         }
       ]
     },
@@ -120,16 +127,27 @@
       },
       "p": [
         {
-          "en": "From spring to autumn, and most of all in summer. In colder months the same berry turns up as a warm tea.",
-          "ko": "봄부터 가을까지, 그중에서도 여름에 많이 마셔요. 추운 날에는 같은 열매를 따뜻한 오미자차로 만나요.",
-          "ja": "春から秋まで、とくに夏によく飲みます。寒い日は、同じ実を温かい五味子茶で楽しみます。",
-          "zh": "从春天到秋天都有，夏天喝得最多。天冷的时候，同样的果子会变成一杯热热的五味子茶。",
-          "zht": "從春天到秋天都有，夏天喝得最多。天冷的時候，同樣的果子會變成一杯熱熱的五味子茶。"
+          "en": "All year round. In summer people like it iced, and in colder months it is served as a warm tea.",
+          "ko": "일 년 내내 마셔요. 여름에는 얼음을 넣어 시원하게, 추운 날에는 따뜻한 차로 마셔요.",
+          "ja": "一年中楽しめます。夏は氷を入れて冷たく、寒い日は温かいお茶で。",
+          "zh": "一年四季都可以喝。夏天加冰，天冷时喝热茶。",
+          "zht": "一年四季都可以喝。夏天加冰，天冷時喝熱茶。"
+        },
+        {
+          "en": "Omija is also used as an herb, so ask first if you take medicine or are pregnant.",
+          "ko": "오미자는 약재로도 쓰여요. 약을 먹고 있거나 임신 중이라면 먼저 물어보세요.",
+          "ja": "五味子は生薬としても使われます。薬を飲んでいる方や妊娠中の方は、先に相談してください。",
+          "zh": "五味子也是一种药材，正在服药或怀孕的人请先咨询。",
+          "zht": "五味子也是一種藥材，正在服藥或懷孕的人請先諮詢。"
         }
       ]
     }
   ],
   "sources": [
+    [
+      "Wikipedia: Omija-cha",
+      "https://en.wikipedia.org/wiki/Omija-cha"
+    ],
     [
       "한국민족문화대백과사전: 화채",
       "https://encykorea.aks.ac.kr/Article/E0064885"
@@ -140,9 +158,9 @@
     ]
   ],
   "photo": {
-    "page": "https://commons.wikimedia.org/wiki/File:Omija_punch_07.jpg",
-    "author": "Korea.net / KOCIS (Jeon Han)",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    "page": "https://commons.wikimedia.org/wiki/File:Omija-cha_and_yugwa.jpg",
+    "author": "Chad Jimison",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
   }
 }
