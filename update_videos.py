@@ -58,7 +58,9 @@ def merge(videos, feed, drinks):
                 v["title"][lang] = found.group(1)
     if feed:
         live, oldest = {x["id"] for x in feed}, min(x["published"] for x in feed)
-        known = {k: v for k, v in known.items() if k in live or v["published"] < oldest}
+        # 유튜브 피드는 늦게 갱신되므로, 막 올린 영상은 피드에 아직 없어도 2시간 동안 빼지 않습니다.
+        fresh = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - 2 * 3600))
+        known = {k: v for k, v in known.items() if k in live or v["published"] < oldest or v["published"] > fresh}
     return sorted(known.values(), key=lambda v: v["published"], reverse=True)
 
 
