@@ -18,11 +18,18 @@ const form = document.getElementById("order");
 if (form) {
   const $ = (id) => document.getElementById(id);
   const ko = $("o-ko"), ro = $("o-ro"), mean = $("o-mean"), play = $("o-play"), copy = $("o-copy");
+  const many = form.querySelector("legend"), cups = many.textContent;
   const update = () => {
     const d = form.drink.selectedOptions[0], n = form.querySelector("[name=num]:checked");
-    ko.textContent = `${d.value} ${n.value} 주세요!`;
-    ro.textContent = `${d.dataset.say} ${n.dataset.say} ${form.dataset.juseyo}`;
-    mean.textContent = form.dataset.please.replace("{n}", n.dataset.name).replace("{d}", d.dataset.name);
+    // 화채와 숭늉은 잔 대신 그릇으로 셈
+    const bowl = "bowl" in d.dataset;
+    const unit = (x) => bowl ? x.dataset.bowl.split("|") : [x.value, x.dataset.say, x.dataset.name];
+    form.querySelectorAll("[name=num]").forEach((x) => { x.nextElementSibling.textContent = unit(x)[2]; });
+    many.textContent = bowl ? many.dataset.bowl : cups;
+    const [count, sound, name] = unit(n);
+    ko.textContent = `${d.value} ${count} 주세요!`;
+    ro.textContent = `${d.dataset.say} ${sound} ${form.dataset.juseyo}`;
+    mean.textContent = form.dataset.please.replace("{n}", name).replace("{d}", d.dataset.name);
   };
   form.addEventListener("change", update);
   form.addEventListener("submit", (ev) => ev.preventDefault());
@@ -37,7 +44,7 @@ if (form) {
   form.addEventListener("change", stop);
   play.addEventListener("click", () => {
     const n = [...form.querySelectorAll("[name=num]")].findIndex((x) => x.checked) + 1;
-    const src = `${form.dataset.voice}${form.drink.selectedOptions[0].dataset.id}-${n}.mp3`;
+    const src = `${form.dataset.voice}${form.drink.selectedOptions[0].dataset.id}-${n}.mp3?v=2`;
     if (voice.getAttribute("src") !== src) voice.src = src;
     voice.currentTime = 0;
     play.classList.add("on");

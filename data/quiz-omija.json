@@ -31,7 +31,8 @@
    "band": "New: the omija quiz. Can you get all 8?",
    "play": "Play now",
    "nojs": "Please turn on JavaScript to play the quiz.",
-   "photos": "Quiz photos"
+   "photos": "Quiz photos",
+   "ans": "The answer is: {x}"
   },
   "ko": {
    "title": "오미자 퀴즈: 8문제 다 맞힐 수 있어요? | Sippy Hamster",
@@ -61,7 +62,8 @@
    "band": "새로 나왔어요: 오미자 퀴즈! 8문제 다 맞힐 수 있어요?",
    "play": "풀어 보기",
    "nojs": "퀴즈를 풀려면 자바스크립트를 켜 주세요.",
-   "photos": "퀴즈 사진"
+   "photos": "퀴즈 사진",
+   "ans": "정답: {x}"
   },
   "ja": {
    "title": "五味子（オミジャ）クイズ：8問ぜんぶ正解できる？ | Sippy Hamster",
@@ -91,7 +93,8 @@
    "band": "新登場：オミジャクイズ！8問ぜんぶ正解できる？",
    "play": "挑戦する",
    "nojs": "クイズで遊ぶには JavaScript をオンにしてください。",
-   "photos": "クイズの写真"
+   "photos": "クイズの写真",
+   "ans": "正解：{x}"
   },
   "zh": {
    "title": "五味子小测验：8题能全对吗？ | Sippy Hamster",
@@ -121,7 +124,8 @@
    "band": "新上线：五味子小测验！8题能全对吗？",
    "play": "马上玩",
    "nojs": "请开启 JavaScript 后再玩。",
-   "photos": "测验照片"
+   "photos": "测验照片",
+   "ans": "正确答案：{x}"
   },
   "zht": {
    "title": "五味子小測驗：8題能全對嗎？ | Sippy Hamster",
@@ -151,7 +155,8 @@
    "band": "新上線：五味子小測驗！8題能全對嗎？",
    "play": "馬上玩",
    "nojs": "請開啟 JavaScript 後再玩。",
-   "photos": "測驗照片"
+   "photos": "測驗照片",
+   "ans": "正確答案：{x}"
   }
  },
  "questions": [

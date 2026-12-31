@@ -38,8 +38,8 @@ UI = {
         "lead": "Meet Korean drinks one at a time, in videos of about 30 seconds. Then come and taste them here.",
         "watch": "Watch on YouTube", "follow": "Follow on Instagram", "subscribe": "Subscribe",
         "pick": "Pick a drink", "later": "Coming soon", "latest": "Fresh from the channel", "all": "See every video on YouTube",
-        "order_h": "Order it in Korean", "order_p": "Choose a drink and how many cups. Add “juseyo” and you have a polite order.",
-        "drink": "Drink", "many": "How many cups?", "nums": ["One cup", "Two cups", "Three cups"], "listen": "Hear it", "copy": "Copy it", "copied": "Copied",
+        "order_h": "Order it in Korean", "order_p": "Choose a drink and how many. Add “juseyo” and you have a polite order.",
+        "drink": "Drink", "many": "How many cups?", "nums": ["One cup", "Two cups", "Three cups"], "many_bowl": "How many bowls?", "bowls": ["One bowl", "Two bowls", "Three bowls"], "listen": "Hear it", "copy": "Copy it", "copied": "Copied",
         "please": "{n} of {d}, please", "voice": "Computer-generated voice", "voice_by": "Order voice", "side": "Which one would you try first?",
         "side_p": "The quick version, before you travel or shop.",
         "cols": {"taste": "Taste", "served": "Served", "alcohol": "Alcohol", "allergens": "Contains", "where": "Try it at"},
@@ -63,8 +63,8 @@ UI = {
         "lead": "한국 음료를 30초 안팎의 영상으로 하나씩 만나 보세요. 그리고 직접 맛보러 오세요.",
         "watch": "유튜브에서 보기", "follow": "인스타그램 팔로우", "subscribe": "구독하기",
         "pick": "음료를 골라 보세요", "later": "곧 만나요", "latest": "새로 올라온 영상", "all": "유튜브에서 전체 영상 보기",
-        "order_h": "한국어로 주문해 봐요", "order_p": "음료와 잔 수를 고르고 “주세요”만 붙이면 공손한 주문이 돼요.",
-        "drink": "음료", "many": "몇 잔?", "nums": ["한 잔", "두 잔", "세 잔"], "listen": "들어 보기", "copy": "복사하기", "copied": "복사했어요",
+        "order_h": "한국어로 주문해 봐요", "order_p": "음료와 수량을 고르고 “주세요”만 붙이면 공손한 주문이 돼요.",
+        "drink": "음료", "many": "몇 잔?", "nums": ["한 잔", "두 잔", "세 잔"], "many_bowl": "몇 그릇?", "bowls": ["한 그릇", "두 그릇", "세 그릇"], "listen": "들어 보기", "copy": "복사하기", "copied": "복사했어요",
         "please": "", "voice": "컴퓨터로 만든 음성이에요", "voice_by": "주문 음성", "side": "무엇부터 마셔 볼까요?",
         "side_p": "여행이나 장보기 전에 한눈에 비교해 보세요.",
         "cols": {"taste": "맛", "served": "온도", "alcohol": "알코올", "allergens": "알레르기", "where": "마실 곳"},
@@ -93,6 +93,8 @@ LANGS = [("en", "English", "en", ""), ("ko", "한국어", "ko", "ko/"), ("ja", "
 TAG = {c: t for c, _, t, _ in LANGS}
 KO_NUM = ["한 잔", "두 잔", "세 잔"]
 RO_NUM = {"en": ["han jan", "du jan", "se jan"], "ja": ["ハン ジャン", "トゥ ジャン", "セ ジャン"]}
+KO_BOWL = ["한 그릇", "두 그릇", "세 그릇"]  # 음료 파일에 "bowl": true 가 있으면 잔 대신 그릇으로 셈
+RO_BOWL = {"en": ["han geureut", "du geureut", "se geureut"], "ja": ["ハン グルッ", "トゥ グルッ", "セ グルッ"]}
 JUSEYO = {"en": "juseyo", "ja": "ジュセヨ"}
 ro_num = lambda lang: RO_NUM.get(lang, RO_NUM["en"])
 juseyo = lambda lang: JUSEYO.get(lang, JUSEYO["en"])
@@ -197,10 +199,10 @@ def order_widget(lang):
     d0 = DRINKS[0]
     label = lambda d: d["name"][lang] if lang == "ko" else f'{d["name"][lang]} ({d["name"]["ko"]})'
     drinks = "".join(
-        f'<option value="{e(d["hangul"])}" data-id="{d["id"]}" data-say="{e(say(d, lang))}" data-name="{e(d["name"][lang].lower())}">{e(label(d))}</option>'
+        f'<option value="{e(d["hangul"])}" data-id="{d["id"]}"{" data-bowl" if d.get("bowl") else ""} data-say="{e(say(d, lang))}" data-name="{e(d["name"][lang].lower())}">{e(label(d))}</option>'
         for d in DRINKS)
     nums = "".join(
-        f'<label><input type="radio" name="num" value="{KO_NUM[i]}" data-say="{ro_num(lang)[i]}" data-name="{n}"{" checked" if i == 0 else ""}><span>{n}</span></label>'
+        f'<label><input type="radio" name="num" value="{KO_NUM[i]}" data-say="{ro_num(lang)[i]}" data-name="{n}" data-bowl="{KO_BOWL[i]}|{RO_BOWL.get(lang, RO_BOWL["en"])[i]}|{u["bowls"][i]}"{" checked" if i == 0 else ""}><span>{n}</span></label>'
         for i, n in enumerate(u["nums"]))
     meaning = u["please"].format(n=u["nums"][0], d=d0["name"][lang].lower())
     return f'''<section class="order" aria-labelledby="order-h">
@@ -210,7 +212,7 @@ def order_widget(lang):
       <p>{u["order_p"]}</p>
       <form id="order" data-please="{e(u["please"])}" data-juseyo="{juseyo(lang)}" data-voice="{"" if lang == "en" else "../"}assets/voice/">
         <label class="pick"><b>{u["drink"]}</b><select name="drink" autocomplete="off">{drinks}</select></label>
-        <fieldset><legend>{u["many"]}</legend><div class="chips">{nums}</div></fieldset>
+        <fieldset><legend data-bowl="{u["many_bowl"]}">{u["many"]}</legend><div class="chips">{nums}</div></fieldset>
       </form>
     </div>
     <div class="bubble">
@@ -341,7 +343,7 @@ def quiz_page(lang, quiz):
     d = next(x for x in DRINKS if x["id"] == quiz["drink"])
     folder = {c: f for c, _, _, f in LANGS}[lang]
     pic = lambda n: f'{up}assets/{n if n.startswith("quiz/") else "photos/" + n}.jpg'
-    data = {"ui": {k: q[k] for k in ("of", "yes", "no", "next", "end", "score", "ranks", "shared", "share_text")},
+    data = {"ui": {k: q[k] for k in ("of", "yes", "no", "ans", "next", "end", "score", "ranks", "shared", "share_text")},
             "url": f"{SITE_URL}/{folder}{quiz["page"]}" if SITE_URL else "",
             "questions": [{"photo": pic(x["photo"]), "ok": x["ok"], "q": x["q"][lang], "a": [a[lang] for a in x["a"]]} for x in quiz["questions"]]}
     blob = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")

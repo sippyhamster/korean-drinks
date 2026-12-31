@@ -28,8 +28,8 @@
 | 음료 설명 | `data/drinks/` 의 음료별 파일 |
 | 일본어·중국어 화면 문구 | `data/ui_more.json` |
 | 영상 제목과 음료 분류 | `data/videos.json` |
-| 주문하기 음성 | `assets/voice/음료id-잔수.mp3` (한 잔, 두 잔, 세 잔). 음료를 추가하면 음성 3개도 추가 |
-| 퀴즈 문제와 문구 | 식혜 `data/quiz.json`, 오미자 `data/quiz-omija.json` (`ok` 는 정답 번호, 0부터 셈. 화면에는 맞았는지만 나오고 정답은 나오지 않음) |
+| 주문하기 음성 | `assets/voice/음료id-잔수.mp3` (한 잔, 두 잔, 세 잔). 음료를 추가하면 음성 3개도 추가. 음료 파일에 `"bowl": true` 를 넣으면 그릇으로 셈 |
+| 퀴즈 문제와 문구 | 식혜 `data/quiz.json`, 오미자 `data/quiz-omija.json` (`ok` 는 정답 번호, 0부터 셈. 틀리면 정답을 보여 준 뒤 다음 문제로 넘어감) |
 | 음료 사진 | `assets/photos/` 의 같은 이름 파일(720~900px)과 `assets/photos/s/` 의 작은 파일(240px). 바꾸면 둘 다 바꾸고 음료 파일의 photo 출처도 수정 |
 | 전통 배경과 전통 사진 칸 | 사진은 `assets/tradition/`, 글과 출처는 `data/tradition.json` |
 | 첫 화면 소개 영상 | `assets/intro.mp4`, 멈춘 화면은 `assets/intro.jpg`, 사진과 음악 출처는 `data/intro.json` |
