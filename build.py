@@ -19,7 +19,7 @@ def load(path):
 SITE = load("data/site.json")
 VIDEOS = sorted(load("data/videos.json"), key=lambda v: v["published"], reverse=True)
 INTRO = load("data/intro.json")
-QUIZ = load("data/quiz.json")
+QUIZZES = [load("data/quiz-omija.json"), load("data/quiz.json")]  # 맨 앞이 홈 화면 띠에 나오는 최신 퀴즈
 SIGNUP = load("data/signup.json")
 TRAD = load("data/tradition.json")  # 전통 배경과 전통 사진 칸
 MOVED = {"subak-hwachae": "hwachae", "nokcha": "index"}  # 없어진 페이지 주소로 오면 새 페이지로 보냄
@@ -38,9 +38,9 @@ UI = {
         "lead": "Meet Korean drinks one at a time, in videos of about 30 seconds. Then come and taste them here.",
         "watch": "Watch on YouTube", "follow": "Follow on Instagram", "subscribe": "Subscribe",
         "pick": "Pick a drink", "later": "Coming soon", "latest": "Fresh from the channel", "all": "See every video on YouTube",
-        "order_h": "Order it in Korean", "order_p": "Choose a drink and how many. Add “juseyo” and you have a polite order.",
-        "drink": "Drink", "many": "How many?", "nums": ["One", "Two", "Three"], "listen": "Hear it", "copy": "Copy it", "copied": "Copied",
-        "please": "{n} {d}, please", "side": "Which one would you try first?",
+        "order_h": "Order it in Korean", "order_p": "Choose a drink and how many cups. Add “juseyo” and you have a polite order.",
+        "drink": "Drink", "many": "How many cups?", "nums": ["One cup", "Two cups", "Three cups"], "listen": "Hear it", "copy": "Copy it", "copied": "Copied",
+        "please": "{n} of {d}, please", "voice": "Computer-generated voice", "voice_by": "Order voice", "side": "Which one would you try first?",
         "side_p": "The quick version, before you travel or shop.",
         "cols": {"taste": "Taste", "served": "Served", "alcohol": "Alcohol", "allergens": "Contains", "where": "Try it at"},
         "bye_h": "New drinks are on the way", "bye_p": "Subscribe and you will meet the next one first.",
@@ -63,9 +63,9 @@ UI = {
         "lead": "한국 음료를 30초 안팎의 영상으로 하나씩 만나 보세요. 그리고 직접 맛보러 오세요.",
         "watch": "유튜브에서 보기", "follow": "인스타그램 팔로우", "subscribe": "구독하기",
         "pick": "음료를 골라 보세요", "later": "곧 만나요", "latest": "새로 올라온 영상", "all": "유튜브에서 전체 영상 보기",
-        "order_h": "한국어로 주문해 봐요", "order_p": "음료와 개수를 고르고 “주세요”만 붙이면 공손한 주문이 돼요.",
-        "drink": "음료", "many": "몇 개?", "nums": ["하나", "두 개", "세 개"], "listen": "들어 보기", "copy": "복사하기", "copied": "복사했어요",
-        "please": "", "side": "무엇부터 마셔 볼까요?",
+        "order_h": "한국어로 주문해 봐요", "order_p": "음료와 잔 수를 고르고 “주세요”만 붙이면 공손한 주문이 돼요.",
+        "drink": "음료", "many": "몇 잔?", "nums": ["한 잔", "두 잔", "세 잔"], "listen": "들어 보기", "copy": "복사하기", "copied": "복사했어요",
+        "please": "", "voice": "컴퓨터로 만든 음성이에요", "voice_by": "주문 음성", "side": "무엇부터 마셔 볼까요?",
         "side_p": "여행이나 장보기 전에 한눈에 비교해 보세요.",
         "cols": {"taste": "맛", "served": "온도", "alcohol": "알코올", "allergens": "알레르기", "where": "마실 곳"},
         "bye_h": "다음 음료도 준비하고 있어요", "bye_p": "구독하면 가장 먼저 만날 수 있어요.",
@@ -91,8 +91,8 @@ eun = lambda w: "은" if (ord(w[-1]) - 0xAC00) % 28 else "는"  # 숭늉은, 식
 LANGS = [("en", "English", "en", ""), ("ko", "한국어", "ko", "ko/"), ("ja", "日本語", "ja", "ja/"), ("zh", "简体中文", "zh-Hans", "zh/"),
          ("zht", "繁體中文", "zh-Hant", "zh-hant/")]
 TAG = {c: t for c, _, t, _ in LANGS}
-KO_NUM = ["하나", "두 개", "세 개"]
-RO_NUM = {"en": ["hana", "du gae", "se gae"], "ja": ["ハナ", "トゥ ゲ", "セ ゲ"]}
+KO_NUM = ["한 잔", "두 잔", "세 잔"]
+RO_NUM = {"en": ["han jan", "du jan", "se jan"], "ja": ["ハン ジャン", "トゥ ジャン", "セ ジャン"]}
 JUSEYO = {"en": "juseyo", "ja": "ジュセヨ"}
 ro_num = lambda lang: RO_NUM.get(lang, RO_NUM["en"])
 juseyo = lambda lang: JUSEYO.get(lang, JUSEYO["en"])
@@ -197,7 +197,7 @@ def order_widget(lang):
     d0 = DRINKS[0]
     label = lambda d: d["name"][lang] if lang == "ko" else f'{d["name"][lang]} ({d["name"]["ko"]})'
     drinks = "".join(
-        f'<option value="{e(d["hangul"])}" data-say="{e(say(d, lang))}" data-name="{e(d["name"][lang].lower())}">{e(label(d))}</option>'
+        f'<option value="{e(d["hangul"])}" data-id="{d["id"]}" data-say="{e(say(d, lang))}" data-name="{e(d["name"][lang].lower())}">{e(label(d))}</option>'
         for d in DRINKS)
     nums = "".join(
         f'<label><input type="radio" name="num" value="{KO_NUM[i]}" data-say="{ro_num(lang)[i]}" data-name="{n}"{" checked" if i == 0 else ""}><span>{n}</span></label>'
@@ -208,17 +208,18 @@ def order_widget(lang):
     <div class="order-pick">
       <h2 id="order-h">{u["order_h"]}</h2>
       <p>{u["order_p"]}</p>
-      <form id="order" data-please="{e(u["please"])}" data-juseyo="{juseyo(lang)}">
+      <form id="order" data-please="{e(u["please"])}" data-juseyo="{juseyo(lang)}" data-voice="{"" if lang == "en" else "../"}assets/voice/">
         <label class="pick"><b>{u["drink"]}</b><select name="drink" autocomplete="off">{drinks}</select></label>
         <fieldset><legend>{u["many"]}</legend><div class="chips">{nums}</div></fieldset>
       </form>
     </div>
     <div class="bubble">
-      <p aria-live="polite"><span class="ko" lang="ko" id="o-ko">{d0["hangul"]} 하나 주세요!</span>
+      <p aria-live="polite"><span class="ko" lang="ko" id="o-ko">{d0["hangul"]} {KO_NUM[0]} 주세요!</span>
       <span class="ro" id="o-ro">{say(d0, lang)} {ro_num(lang)[0]} {juseyo(lang)}</span>
       <span class="mean" id="o-mean">{e(meaning)}</span></p>
-      <p class="actions"><button class="btn small dark" type="button" id="o-play" hidden>{u["listen"]}</button>
+      <p class="actions"><button class="btn small dark hear" type="button" id="o-play" hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.6 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>{u["listen"]}</button>
       <button class="btn small ghost" type="button" id="o-copy" data-done="{u["copied"]}" hidden>{u["copy"]}</button></p>
+      <p class="voice-note">{u["voice"]}</p>
     </div>
   </div>
 </section>'''
@@ -291,7 +292,7 @@ def home(lang):
     for d in DRINKS:
         cells = "".join(f'<td data-label="{e(cols[k])}">{e(d["facts"][k][lang])}</td>' for k in cols)
         rows += f'<tr><th scope="row"><a href="{d["id"]}.html">{photo(d, up)}<span>{e(d["name"][lang])}</span></a></th>{cells}</tr>'
-    body = f'''{quiz_band(lang)}
+    body = f'''{quiz_band(lang, QUIZZES[0])}
 <section class="hero">
   <div class="wrap top-row">
     <div class="intro">
@@ -327,27 +328,29 @@ def home(lang):
     return layout(lang, "index.html", u["home_title"], u["home_meta"], body, ld=ld)
 
 
-def quiz_band(lang):
-    """홈과 식혜 페이지에 보이는 퀴즈 안내 띠"""
-    q = QUIZ["ui"][lang]
-    return f'<a class="quiz-band" href="quiz.html"><span>{e(q["band"])}</span><b>{e(q["play"])}</b></a>'
+def quiz_band(lang, quiz):
+    """홈과 음료 페이지, 다른 퀴즈 페이지에 보이는 퀴즈 안내 띠"""
+    q = quiz["ui"][lang]
+    return f'<a class="quiz-band" href="{quiz["page"]}"><span>{e(q["band"])}</span><b>{e(q["play"])}</b></a>'
 
 
-def quiz_page(lang):
-    """data/quiz.json 의 문제로 만드는 퀴즈 페이지. 움직임은 assets/quiz.js"""
-    q = QUIZ["ui"][lang]
+def quiz_page(lang, quiz):
+    """data/quiz*.json 의 문제로 만드는 퀴즈 페이지. 움직임은 assets/quiz.js"""
+    q = quiz["ui"][lang]
     up = "" if lang == "en" else "../"
-    d = next(x for x in DRINKS if x["id"] == QUIZ["drink"])
+    d = next(x for x in DRINKS if x["id"] == quiz["drink"])
     folder = {c: f for c, _, _, f in LANGS}[lang]
     pic = lambda n: f'{up}assets/{n if n.startswith("quiz/") else "photos/" + n}.jpg'
     data = {"ui": {k: q[k] for k in ("of", "yes", "no", "next", "end", "score", "ranks", "shared", "share_text")},
-            "url": f"{SITE_URL}/{folder}quiz.html" if SITE_URL else "",
-            "questions": [{"photo": pic(x["photo"]), "ok": x["ok"], "q": x["q"][lang], "a": [a[lang] for a in x["a"]]} for x in QUIZ["questions"]]}
+            "url": f"{SITE_URL}/{folder}{quiz["page"]}" if SITE_URL else "",
+            "questions": [{"photo": pic(x["photo"]), "ok": x["ok"], "q": x["q"][lang], "a": [a[lang] for a in x["a"]]} for x in quiz["questions"]]}
     blob = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
     link = lambda href, text: f'<a href="{e(href)}" target="_blank" rel="noopener">{e(text)}</a>' if href else e(text)
-    pics = ", ".join(f"{e(n)}: {link(page, who)} ({link(url, lic)})" for n, who, page, lic, url in QUIZ["photos"])
+    pics = ", ".join(f"{e(n)}: {link(page, who)} ({link(url, lic)})" for n, who, page, lic, url in quiz["photos"])
     watch = f'https://www.youtube.com/playlist?list={e(d["playlist"])}' if d.get("playlist") else YT + "/shorts"
-    body = f'''<section class="hero quiz">
+    other = next(x for x in QUIZZES if x is not quiz)
+    body = f'''{quiz_band(lang, other)}
+<section class="hero quiz">
   <div class="wrap">
     <div class="quiz-start" id="q-start">
       <img src="{up}assets/sippy.jpg" alt="" width="180" height="180">
@@ -381,7 +384,7 @@ def quiz_page(lang):
 <p class="q-photos wrap">{e(q["photos"])}: {pics}</p>
 <script type="application/json" id="quiz-data">{blob}</script>
 <script src="{up}assets/quiz.js" defer></script>'''
-    return layout(lang, "quiz.html", q["title"], q["meta"], body, image="assets/share-quiz.jpg")
+    return layout(lang, quiz["page"], q["title"], q["meta"], body, image=quiz["share"])
 
 
 def drink_page(d, i, lang):
@@ -402,7 +405,7 @@ def drink_page(d, i, lang):
     secs = "".join(f'<section><h2>{e(s["h"][lang])}</h2>{"".join(f"<p>{e(p[lang])}</p>" for p in s["p"])}</section>' for s in d["sections"])
     src = "".join(f'<li><a href="{e(h)}" target="_blank" rel="noopener">{e(t)}</a></li>' for t, h in d["sources"])
     nxt = DRINKS[(i + 1) % len(DRINKS)]
-    band = quiz_band(lang) + "\n" if d["id"] == QUIZ["drink"] else ""
+    band = "".join(quiz_band(lang, x) + "\n" for x in QUIZZES if x["drink"] == d["id"])
     adult = f'<p class="adult">{u["adult"]}</p>' if d.get("adult") else ""
     second = f'<span class="stick sun" lang="ko">{d["name"]["ko"]}</span>' if lang != "ko" else ""
     first = f'<span class="stick{" sun" if lang == "ko" else ""}">{e(name)}</span>'
@@ -445,7 +448,7 @@ def credits(lang):
     trad = f'<h2>{e(TRAD["ui"][lang]["credits"])}</h2><ul class="plain">' + "".join(
         f'<li><b>{e(c["name"][lang])}</b>: {link(c["photo"]["page"], c["photo"]["author"])}, {link(c["photo"]["license_url"], c["photo"]["license"])}</li>'
         for c in TRAD["cards"] + TRAD["backgrounds"]) + "</ul>"
-    body = f'<section class="credits wrap"><h1>{u["credits"]}</h1><p>{u["credits_p"]}</p><ul>{items}</ul>{trad}{intro}</section>'
+    body = f'<section class="credits wrap"><h1>{u["credits"]}</h1><p>{u["credits_p"]}</p><ul>{items}</ul>{trad}{intro}<h2>{u["voice_by"]}</h2><p>{u["voice"]}: {link("https://github.com/supertone-inc/supertonic", "Supertonic 2, Supertone Inc.")}</p></section>'
     return layout(lang, "credits.html", f'{u["credits"]} | Sippy Hamster', u["credits_p"], body)
 
 
@@ -464,7 +467,7 @@ def main():
     shutil.copytree(os.path.join(ROOT, "assets"), os.path.join(OUT, "assets"))
     pages = []
     for lang, _, _, folder in LANGS:
-        made = {"index.html": home(lang), "credits.html": credits(lang), "quiz.html": quiz_page(lang)}
+        made = {"index.html": home(lang), "credits.html": credits(lang), **{x["page"]: quiz_page(lang, x) for x in QUIZZES}}
         if KIT:
             made["privacy.html"] = privacy(lang)
         for i, d in enumerate(DRINKS):

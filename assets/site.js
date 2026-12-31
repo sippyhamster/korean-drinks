@@ -28,19 +28,21 @@ if (form) {
   form.addEventListener("submit", (ev) => ev.preventDefault());
   update();
 
-  // 기기에 한국어 음성이 있을 때만 듣기 버튼을 보여 줌
-  if ("speechSynthesis" in window) {
-    const voice = () => speechSynthesis.getVoices().find((v) => v.lang.toLowerCase().startsWith("ko"));
-    const ready = () => { play.hidden = !voice(); };
-    ready();
-    speechSynthesis.addEventListener?.("voiceschanged", ready);
-    play.addEventListener("click", () => {
-      speechSynthesis.cancel();
-      const s = new SpeechSynthesisUtterance(ko.textContent);
-      s.lang = "ko-KR"; s.voice = voice(); s.rate = 0.85;
-      speechSynthesis.speak(s);
-    });
-  }
+  // 주문 문장 듣기: assets/voice/음료-잔수.mp3
+  const voice = new Audio();
+  voice.preload = "none";
+  play.hidden = false;
+  const stop = () => { voice.pause(); play.classList.remove("on"); };
+  ["ended", "error"].forEach((n) => voice.addEventListener(n, () => play.classList.remove("on")));
+  form.addEventListener("change", stop);
+  play.addEventListener("click", () => {
+    const n = [...form.querySelectorAll("[name=num]")].findIndex((x) => x.checked) + 1;
+    const src = `${form.dataset.voice}${form.drink.selectedOptions[0].dataset.id}-${n}.mp3`;
+    if (voice.getAttribute("src") !== src) voice.src = src;
+    voice.currentTime = 0;
+    play.classList.add("on");
+    voice.play().catch(() => play.classList.remove("on"));
+  });
   if (navigator.clipboard) {
     const label = copy.textContent;
     copy.hidden = false;

@@ -393,3 +393,9 @@ html:lang(zh-Hant) .trad h3 { font-weight: 700; }
   .trad h3 span { font-size: 1rem; }
   .trad li p { font-size: .95rem; }
 }
+
+/* 주문 문장 듣기 */
+.hear { display: inline-flex; align-items: center; gap: .5rem; }
+.hear svg { flex: none; }
+.hear.on { background: #d92672; border-color: #d92672; color: #fff; }
+.bubble .voice-note { margin-top: .8rem; color: var(--soft); font-size: .85rem; }

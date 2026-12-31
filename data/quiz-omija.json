@@ -1,0 +1,489 @@
+{
+ "page": "quiz-omija.html",
+ "share": "assets/share-quiz-omija.jpg",
+ "drink": "omija",
+ "ui": {
+  "en": {
+   "title": "The Omija Quiz: can you get all 8? | Sippy Hamster",
+   "meta": "Eight quick questions about omija, Korea's five-flavour berry. Play free, see your score and share it.",
+   "h1a": "The omija",
+   "h1b": "quiz",
+   "lead": "Eight quick questions about Korea's five-flavour berry. No sign-up, about one minute.",
+   "start": "Start the quiz",
+   "of": "Question {a} of {b}",
+   "yes": "Correct!",
+   "no": "Not quite!",
+   "next": "Next question",
+   "end": "See my score",
+   "score": "You got {a} out of {b}",
+   "ranks": [
+    "Your first sip! Watch the videos and try again.",
+    "Nice sipping! You are almost there.",
+    "So close to perfect!",
+    "Perfect! You are an omija master."
+   ],
+   "share": "Share my score",
+   "shared": "Copied. Paste it anywhere!",
+   "share_text": "I got {a} out of {b} on the omija quiz! Can you beat me?",
+   "again": "Play again",
+   "watch": "Watch the omija videos",
+   "read": "Read about omija",
+   "band": "New: the omija quiz. Can you get all 8?",
+   "play": "Play now",
+   "nojs": "Please turn on JavaScript to play the quiz.",
+   "photos": "Quiz photos"
+  },
+  "ko": {
+   "title": "오미자 퀴즈: 8문제 다 맞힐 수 있어요? | Sippy Hamster",
+   "meta": "다섯 가지 맛이 나는 열매, 오미자에 대한 짧은 퀴즈 8문제. 무료로 풀고 점수를 친구와 나눠 보세요.",
+   "h1a": "오미자",
+   "h1b": "퀴즈",
+   "lead": "다섯 가지 맛이 나는 오미자에 대한 짧은 퀴즈 8문제예요. 가입 없이 1분이면 끝나요.",
+   "start": "퀴즈 시작하기",
+   "of": "{b}문제 중 {a}번째",
+   "yes": "정답이에요!",
+   "no": "아쉬워요!",
+   "next": "다음 문제",
+   "end": "내 점수 보기",
+   "score": "{b}문제 중 {a}개를 맞혔어요",
+   "ranks": [
+    "오미자 첫 모금! 영상을 보고 다시 도전해 보세요.",
+    "꽤 잘 아시네요! 조금만 더요.",
+    "아깝다, 거의 다 맞혔어요!",
+    "만점! 오미자 박사님이에요."
+   ],
+   "share": "내 점수 공유하기",
+   "shared": "복사했어요. 원하는 곳에 붙여 넣으세요!",
+   "share_text": "오미자 퀴즈 {b}문제 중 {a}개 맞혔어요! 저를 이길 수 있어요?",
+   "again": "다시 풀기",
+   "watch": "오미자 영상 보기",
+   "read": "오미자 이야기 읽기",
+   "band": "새로 나왔어요: 오미자 퀴즈! 8문제 다 맞힐 수 있어요?",
+   "play": "풀어 보기",
+   "nojs": "퀴즈를 풀려면 자바스크립트를 켜 주세요.",
+   "photos": "퀴즈 사진"
+  },
+  "ja": {
+   "title": "五味子（オミジャ）クイズ：8問ぜんぶ正解できる？ | Sippy Hamster",
+   "meta": "五つの味がする韓国の実、五味子（オミジャ）のミニクイズ8問。無料で遊んで、点数をシェアしよう。",
+   "h1a": "オミジャ",
+   "h1b": "クイズ",
+   "lead": "五つの味がする実、五味子（オミジャ）のミニクイズ8問。登録なし、約1分で終わります。",
+   "start": "クイズを始める",
+   "of": "{b}問中 {a}問目",
+   "yes": "正解！",
+   "no": "残念！",
+   "next": "次の問題",
+   "end": "点数を見る",
+   "score": "{b}問中 {a}問正解",
+   "ranks": [
+    "オミジャはじめの一口！動画を見てもう一度どうぞ。",
+    "なかなか詳しいですね！あと少し。",
+    "惜しい！ほぼ満点です。",
+    "満点！あなたはオミジャ博士です。"
+   ],
+   "share": "点数をシェア",
+   "shared": "コピーしました。好きな場所に貼り付けてください！",
+   "share_text": "オミジャクイズで{b}問中{a}問正解！あなたは何問できる？",
+   "again": "もう一度",
+   "watch": "オミジャの動画を見る",
+   "read": "オミジャについて読む",
+   "band": "新登場：オミジャクイズ！8問ぜんぶ正解できる？",
+   "play": "挑戦する",
+   "nojs": "クイズで遊ぶには JavaScript をオンにしてください。",
+   "photos": "クイズの写真"
+  },
+  "zh": {
+   "title": "五味子小测验：8题能全对吗？ | Sippy Hamster",
+   "meta": "关于韩国五味子（오미자）的8道小题。免费玩，看看得分，分享给朋友。",
+   "h1a": "五味子",
+   "h1b": "小测验",
+   "lead": "关于有五种味道的小果子的8道小题。无需注册，大约一分钟。",
+   "start": "开始答题",
+   "of": "第 {a} 题，共 {b} 题",
+   "yes": "答对了！",
+   "no": "差一点！",
+   "next": "下一题",
+   "end": "查看得分",
+   "score": "{b} 题答对 {a} 题",
+   "ranks": [
+    "第一口五味子！看看视频再来一次吧。",
+    "很不错！再加把劲。",
+    "好可惜，差一点就满分！",
+    "满分！你是五味子达人。"
+   ],
+   "share": "分享我的得分",
+   "shared": "已复制，粘贴到任何地方吧！",
+   "share_text": "韩国五味子小测验 {b} 题我答对了 {a} 题！你能超过我吗？",
+   "again": "再玩一次",
+   "watch": "观看五味子视频",
+   "read": "了解五味子",
+   "band": "新上线：五味子小测验！8题能全对吗？",
+   "play": "马上玩",
+   "nojs": "请开启 JavaScript 后再玩。",
+   "photos": "测验照片"
+  },
+  "zht": {
+   "title": "五味子小測驗：8題能全對嗎？ | Sippy Hamster",
+   "meta": "關於韓國五味子（오미자）的8道小題。免費玩，看看分數，分享給朋友。",
+   "h1a": "五味子",
+   "h1b": "小測驗",
+   "lead": "關於有五種味道的小果子的8道小題。不用註冊，大約一分鐘。",
+   "start": "開始作答",
+   "of": "第 {a} 題，共 {b} 題",
+   "yes": "答對了！",
+   "no": "差一點！",
+   "next": "下一題",
+   "end": "看我的分數",
+   "score": "{b} 題答對 {a} 題",
+   "ranks": [
+    "第一口五味子！看看影片再來一次吧。",
+    "很不錯！再加把勁。",
+    "好可惜，差一點就滿分！",
+    "滿分！你是五味子達人。"
+   ],
+   "share": "分享我的分數",
+   "shared": "已複製，貼到任何地方吧！",
+   "share_text": "韓國五味子小測驗 {b} 題我答對了 {a} 題！你能贏過我嗎？",
+   "again": "再玩一次",
+   "watch": "觀看五味子影片",
+   "read": "認識五味子",
+   "band": "新上線：五味子小測驗！8題能全對嗎？",
+   "play": "馬上玩",
+   "nojs": "請開啟 JavaScript 後再玩。",
+   "photos": "測驗照片"
+  }
+ },
+ "questions": [
+  {
+   "photo": "quiz/omija-berries",
+   "ok": 1,
+   "q": {
+    "en": "What does the name “omija” mean?",
+    "ko": "‘오미자’는 무슨 뜻일까요?",
+    "ja": "「オミジャ（五味子）」はどんな意味？",
+    "zh": "“五味子”（오미자）这个名字是什么意思？",
+    "zht": "「五味子」（오미자）這個名字是什麼意思？"
+   },
+   "a": [
+    {
+     "en": "Red mountain berry",
+     "ko": "산에서 나는 빨간 열매",
+     "ja": "山の赤い実",
+     "zh": "山里的红果子",
+     "zht": "山裡的紅果子"
+    },
+    {
+     "en": "Five-flavour berry",
+     "ko": "다섯 가지 맛이 나는 열매",
+     "ja": "五つの味がする実",
+     "zh": "有五种味道的果子",
+     "zht": "有五種味道的果子"
+    },
+    {
+     "en": "Fifth berry of autumn",
+     "ko": "가을에 다섯 번째로 익는 열매",
+     "ja": "秋に五番目に実る実",
+     "zh": "秋天第五个成熟的果子",
+     "zht": "秋天第五個成熟的果子"
+    }
+   ]
+  },
+  {
+   "photo": "quiz/omija-vine",
+   "ok": 2,
+   "q": {
+    "en": "Which of these is NOT one of its five flavours?",
+    "ko": "오미자의 다섯 가지 맛이 아닌 것은 무엇일까요?",
+    "ja": "五つの味に入っていないのは？",
+    "zh": "哪一种不属于它的五种味道？",
+    "zht": "哪一種不屬於它的五種味道？"
+   },
+   "a": [
+    {
+     "en": "Salty",
+     "ko": "짠맛",
+     "ja": "塩味",
+     "zh": "咸味",
+     "zht": "鹹味"
+    },
+    {
+     "en": "Spicy",
+     "ko": "매운맛",
+     "ja": "辛み",
+     "zh": "辣味",
+     "zht": "辣味"
+    },
+    {
+     "en": "Minty",
+     "ko": "민트 맛",
+     "ja": "ミント味",
+     "zh": "薄荷味",
+     "zht": "薄荷味"
+    }
+   ]
+  },
+  {
+   "photo": "quiz/omija-cup",
+   "ok": 0,
+   "q": {
+    "en": "Which flavour do most people notice first?",
+    "ko": "마시면 보통 어떤 맛이 가장 먼저 느껴질까요?",
+    "ja": "飲んで最初に感じることが多い味は？",
+    "zh": "大多数人最先尝到哪种味道？",
+    "zht": "大多數人最先嚐到哪種味道？"
+   },
+   "a": [
+    {
+     "en": "Sour",
+     "ko": "신맛",
+     "ja": "酸味",
+     "zh": "酸味",
+     "zht": "酸味"
+    },
+    {
+     "en": "Salty",
+     "ko": "짠맛",
+     "ja": "塩味",
+     "zh": "咸味",
+     "zht": "鹹味"
+    },
+    {
+     "en": "Bitter",
+     "ko": "쓴맛",
+     "ja": "苦み",
+     "zh": "苦味",
+     "zht": "苦味"
+    }
+   ]
+  },
+  {
+   "photo": "quiz/omija-dried",
+   "ok": 1,
+   "q": {
+    "en": "How do dried omija berries become a ruby-red drink?",
+    "ko": "말린 오미자는 어떻게 루비색 음료가 될까요?",
+    "ja": "乾燥した実は、どうやってルビー色の飲みものになる？",
+    "zh": "晒干的五味子怎么变成红宝石色的饮料？",
+    "zht": "曬乾的五味子怎麼變成紅寶石色的飲料？"
+   },
+   "a": [
+    {
+     "en": "They are grilled over a fire",
+     "ko": "불에 구워요",
+     "ja": "火であぶる",
+     "zh": "用火烤",
+     "zht": "用火烤"
+    },
+    {
+     "en": "They soak slowly in cold water",
+     "ko": "찬물에 천천히 우려요",
+     "ja": "冷たい水にゆっくりひたす",
+     "zh": "在冷水里慢慢泡",
+     "zht": "在冷水裡慢慢泡"
+    },
+    {
+     "en": "They are mixed with red paint",
+     "ko": "빨간 물감을 섞어요",
+     "ja": "赤い絵の具をまぜる",
+     "zh": "加入红颜料",
+     "zht": "加入紅顏料"
+    }
+   ]
+  },
+  {
+   "photo": "quiz/omija-hwachae",
+   "ok": 0,
+   "q": {
+    "en": "Red omija water in a bowl, with fruit or petals floating on top. What is it called?",
+    "ko": "붉은 오미자물에 과일이나 꽃잎을 띄운 음료는 무엇일까요?",
+    "ja": "赤い五味子の汁に、果物や花びらを浮かべた飲みものは？",
+    "zh": "在红色的五味子汤里放上水果或花瓣，这种饮料叫什么？",
+    "zht": "在紅色的五味子湯裡放上水果或花瓣，這種飲料叫什麼？"
+   },
+   "a": [
+    {
+     "en": "Hwachae",
+     "ko": "화채",
+     "ja": "ファチェ（花菜）",
+     "zh": "花菜（화채）",
+     "zht": "花菜（화채）"
+    },
+    {
+     "en": "Sungnyung",
+     "ko": "숭늉",
+     "ja": "スンニュン",
+     "zh": "锅巴汤（숭늉）",
+     "zht": "鍋巴湯（숭늉）"
+    },
+    {
+     "en": "Misutgaru",
+     "ko": "미숫가루",
+     "ja": "ミスッカル",
+     "zh": "多谷茶（미숫가루）",
+     "zht": "多穀茶（미숫가루）"
+    }
+   ]
+  },
+  {
+   "photo": "quiz/omija-pour",
+   "ok": 1,
+   "q": {
+    "en": "How do you order TWO cups of omija tea?",
+    "ko": "오미자차 두 잔을 주문할 때는 뭐라고 할까요?",
+    "ja": "オミジャ茶を2杯注文するには？",
+    "zh": "怎么点两杯五味子茶？",
+    "zht": "怎麼點兩杯五味子茶？"
+   },
+   "a": [
+    {
+     "en": "Omija-cha han jan juseyo! (오미자차 한 잔 주세요!)",
+     "ko": "오미자차 한 잔 주세요!",
+     "ja": "オミジャチャ ハン ジャン ジュセヨ！（오미자차 한 잔 주세요!）",
+     "zh": "오미자차 한 잔 주세요! (han jan)",
+     "zht": "오미자차 한 잔 주세요! (han jan)"
+    },
+    {
+     "en": "Omija-cha du jan juseyo! (오미자차 두 잔 주세요!)",
+     "ko": "오미자차 두 잔 주세요!",
+     "ja": "オミジャチャ トゥ ジャン ジュセヨ！（오미자차 두 잔 주세요!）",
+     "zh": "오미자차 두 잔 주세요! (du jan)",
+     "zht": "오미자차 두 잔 주세요! (du jan)"
+    },
+    {
+     "en": "Omija-cha se jan juseyo! (오미자차 세 잔 주세요!)",
+     "ko": "오미자차 세 잔 주세요!",
+     "ja": "オミジャチャ セ ジャン ジュセヨ！（오미자차 세 잔 주세요!）",
+     "zh": "오미자차 세 잔 주세요! (se jan)",
+     "zht": "오미자차 세 잔 주세요! (se jan)"
+    }
+   ]
+  },
+  {
+   "photo": "quiz/omija-pavilion",
+   "ok": 2,
+   "q": {
+    "en": "An old coal-train tunnel is now a walk-through omija world. Which town is it in?",
+    "ko": "석탄 열차가 다니던 터널이 오미자 테마터널로 바뀌었어요. 어디에 있을까요?",
+    "ja": "石炭列車のトンネルが、五味子のテーマトンネルに。どの町にある？",
+    "zh": "昔日的运煤火车隧道变成了五味子主题隧道，它在哪里？",
+    "zht": "昔日的運煤火車隧道變成了五味子主題隧道，它在哪裡？"
+   },
+   "a": [
+    {
+     "en": "Busan",
+     "ko": "부산",
+     "ja": "釜山（プサン）",
+     "zh": "釜山",
+     "zht": "釜山"
+    },
+    {
+     "en": "Jeju",
+     "ko": "제주",
+     "ja": "済州（チェジュ）",
+     "zh": "济州",
+     "zht": "濟州"
+    },
+    {
+     "en": "Mungyeong",
+     "ko": "문경",
+     "ja": "聞慶（ムンギョン）",
+     "zh": "闻庆",
+     "zht": "聞慶"
+    }
+   ]
+  },
+  {
+   "photo": "quiz/omija-mungyeong",
+   "ok": 0,
+   "q": {
+    "en": "In Mungyeong, omija is not only for drinking. What else do cooks season with it?",
+    "ko": "문경에서는 오미자를 요리 양념에도 써요. 어떤 음식일까요?",
+    "ja": "聞慶では、五味子を料理の味つけにも使います。どんな料理？",
+    "zh": "在闻庆，五味子还用来给菜调味。是哪种菜？",
+    "zht": "在聞慶，五味子還用來幫菜調味。是哪種菜？"
+   },
+   "a": [
+    {
+     "en": "Grilled pork",
+     "ko": "돼지고기구이",
+     "ja": "豚の焼き肉",
+     "zh": "烤猪肉",
+     "zht": "烤豬肉"
+    },
+    {
+     "en": "Fried eggs",
+     "ko": "달걀프라이",
+     "ja": "目玉焼き",
+     "zh": "煎蛋",
+     "zht": "煎蛋"
+    },
+    {
+     "en": "French fries",
+     "ko": "감자튀김",
+     "ja": "フライドポテト",
+     "zh": "薯条",
+     "zht": "薯條"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  [
+   "Dried omija",
+   "Korea.net / KOCIS",
+   "https://commons.wikimedia.org/wiki/File:Omija_punch_02_(27775754856).jpg",
+   "CC BY-SA 2.0",
+   "https://creativecommons.org/licenses/by-sa/2.0/"
+  ],
+  [
+   "Omija on the vine",
+   "Vladimir Kosolapov",
+   "https://commons.wikimedia.org/wiki/File:Schisandra_chinensis_2.jpg",
+   "CC BY 3.0",
+   "https://creativecommons.org/licenses/by/3.0/"
+  ],
+  [
+   "Omija tea",
+   "abex",
+   "https://commons.wikimedia.org/wiki/File:Korean.tea-Omijacha-02.jpg",
+   "CC BY-SA 2.0",
+   "https://creativecommons.org/licenses/by-sa/2.0/"
+  ],
+  [
+   "Dried berries",
+   "Fumikas Sagisavas",
+   "https://commons.wikimedia.org/wiki/File:Jilin_Mt._Changbai_omija_berries.jpg",
+   "CC0",
+   "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  [
+   "Hwachae",
+   "Korea.net / KOCIS",
+   "https://commons.wikimedia.org/wiki/File:Hwachae_Cooking_09_(25875613300).jpg",
+   "CC BY-SA 2.0",
+   "https://creativecommons.org/licenses/by-sa/2.0/"
+  ],
+  [
+   "Pouring omija",
+   "Korea.net / KOCIS",
+   "https://commons.wikimedia.org/wiki/File:Omija_punch_04_(27198904593).jpg",
+   "CC BY-SA 2.0",
+   "https://creativecommons.org/licenses/by-sa/2.0/"
+  ],
+  [
+   "Gyogwijeong Pavilion",
+   "Visviva",
+   "https://commons.wikimedia.org/wiki/File:Saejae_Gyogwijeong.jpg",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Saejae_Gyogwijeong.jpg"
+  ],
+  [
+   "Mungyeong market",
+   "Toobigtokale",
+   "https://commons.wikimedia.org/wiki/File:Mungyeong_Traditional_Market_01.jpg",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0/"
+  ]
+ ]
+}
