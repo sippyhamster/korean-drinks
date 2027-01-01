@@ -1,0 +1,141 @@
+{
+  "id": "jindo-hongju",
+  "group": "distil",
+  "region": "jeolla",
+  "name": {
+    "en": "Jindo Hongju",
+    "ko": "진도홍주",
+    "ja": "珍島紅酒（チンドホンジュ）",
+    "zh": "珍岛紫草烧酒",
+    "zht": "珍島紫草燒酒"
+  },
+  "hangul": "진도홍주",
+  "say": "Jindo hongju",
+  "say_ja": "チンドホンジュ",
+  "keywords": [
+    "hongju",
+    "홍주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Ruby-red spirit",
+    "ko": "새빨간 증류주",
+    "ja": "ルビー色の蒸留酒",
+    "zh": "红宝石色的蒸馏酒",
+    "zht": "紅寶石色的蒸餾酒"
+  },
+  "meta": {
+    "en": "Jindo Hongju (진도홍주): Bright red, and it is not wine. The colour comes from a root. Taste, strength, story and how to order it in Korean.",
+    "ko": "진도홍주. 새빨갛지만 와인이 아니에요. 색은 지초라는 뿌리에서 나와요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "珍島紅酒（진도홍주）。真っ赤ですが、ワインではありません。色は「ジチョ」という根から出ます。味と度数、ものがたりを紹介します。",
+    "zh": "珍岛紫草烧酒（진도홍주）。颜色鲜红，却不是葡萄酒。红色来自一种叫紫草的根。味道、度数和故事，这里都有。",
+    "zht": "珍島紫草燒酒（진도홍주）。顏色鮮紅，卻不是葡萄酒。紅色來自一種叫紫草的根。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "Bright red, and it is not wine. The colour comes from a root.",
+    "ko": "새빨갛지만 와인이 아니에요. 색은 지초라는 뿌리에서 나와요.",
+    "ja": "真っ赤ですが、ワインではありません。色は「ジチョ」という根から出ます。",
+    "zh": "颜色鲜红，却不是葡萄酒。红色来自一种叫紫草的根。",
+    "zht": "顏色鮮紅，卻不是葡萄酒。紅色來自一種叫紫草的根。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Strong, smooth, faintly sweet",
+      "ko": "독하지만 부드럽고 끝이 달아요",
+      "ja": "強いのになめらか、後味は甘い",
+      "zh": "浓烈顺滑，回味微甜",
+      "zht": "濃烈順滑，回味微甜"
+    },
+    "served": {
+      "en": "In a small cup, sipped slowly",
+      "ko": "작은 잔에 조금씩",
+      "ja": "小さな杯で少しずつ",
+      "zh": "用小杯慢慢喝",
+      "zht": "用小杯慢慢喝"
+    },
+    "alcohol": {
+      "en": "About 38 to 45%",
+      "ko": "38~45%",
+      "ja": "38〜45%",
+      "zh": "约 38~45%",
+      "zht": "約 38~45%"
+    },
+    "allergens": {
+      "en": "Starter often contains wheat",
+      "ko": "누룩에 밀이 든 경우가 많아요",
+      "ja": "麹に小麦を使うものが多い",
+      "zh": "酒曲多含小麦",
+      "zht": "酒麴多含小麥"
+    },
+    "where": {
+      "en": "Jindo island",
+      "ko": "전남 진도",
+      "ja": "珍島（チンド）",
+      "zh": "珍岛",
+      "zht": "珍島"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "How does it turn red?",
+        "ko": "어떻게 빨개질까요?",
+        "ja": "どうして赤くなる？",
+        "zh": "怎么变红的？",
+        "zht": "怎麼變紅的？"
+      },
+      "p": [
+        {
+          "en": "The spirit comes out clear. As it drips from the still it passes through chopped gromwell root laid on cloth, and picks up the colour on the way.",
+          "ko": "술은 처음에 투명하게 나와요. 떨어지는 길목에 삼베를 깔고 잘게 썬 지초 뿌리를 올려 두면, 그 사이를 지나며 붉게 물들어요.",
+          "ja": "お酒は初め透明です。しずくが落ちる途中に布を敷き、刻んだムラサキの根をのせておくと、そこを通るうちに赤く染まります。",
+          "zh": "酒刚蒸出来是透明的。途中垫一块布，放上切碎的紫草根，酒滴穿过时就染成红色。",
+          "zht": "酒剛蒸出來是透明的。途中墊一塊布，放上切碎的紫草根，酒滴穿過時就染成紅色。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Try it with a mixer",
+        "ko": "섞어 마셔도 좋아요",
+        "ja": "割ってもおいしい",
+        "zh": "调着喝也好",
+        "zht": "調著喝也好"
+      },
+      "p": [
+        {
+          "en": "It is strong, so small cups are best. It also makes a beautiful layered drink: pour it slowly over something pale and cold.",
+          "ko": "독하니까 작은 잔이 좋아요. 밝은색의 차가운 음료 위에 천천히 부으면 층이 져서 아주 예뻐요.",
+          "ja": "強いので小さな杯で。明るい色の冷たい飲みものにゆっくり注ぐと、きれいな層になります。",
+          "zh": "酒劲大，用小杯喝。把它慢慢倒在浅色冷饮上，会形成漂亮的分层。",
+          "zht": "酒勁大，用小杯喝。把它慢慢倒在淺色冷飲上，會形成漂亮的分層。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Encyclopedia of Korean Culture: 진도홍주",
+      "https://encykorea.aks.ac.kr/Article/E0054652"
+    ],
+    [
+      "Seoul Shinmun: 진도 홍주",
+      "https://m.seoul.co.kr/news/2004/06/10/20040610065001"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Lithospermum_erythrorhizon_(Boraginaceae)_(35666554771).jpg",
+    "author": "yakovlev.alexey, Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "photo_note": {
+    "en": "Photo: gromwell. Its root turns the liquor red",
+    "ko": "사진은 재료인 지초예요. 뿌리가 붉은색을 내요",
+    "ja": "写真は材料のムラサキ。根が赤い色を出します",
+    "zh": "照片是原料紫草，它的根把酒染红",
+    "zht": "照片是原料紫草，它的根把酒染紅"
+  },
+  "photo_kind": "ing"
+}

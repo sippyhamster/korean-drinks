@@ -1,0 +1,142 @@
+{
+  "id": "omegisul",
+  "group": "brew",
+  "region": "jeju",
+  "name": {
+    "en": "Omegisul",
+    "ko": "오메기술",
+    "ja": "オメギ酒（オメギスル）",
+    "zh": "济州小米酒",
+    "zht": "濟州小米酒"
+  },
+  "hangul": "오메기술",
+  "say": "Omegisul",
+  "say_ja": "オメギスル",
+  "keywords": [
+    "omegisul",
+    "omegi-sul",
+    "오메기술"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Jeju millet wine",
+    "ko": "제주 좁쌀술",
+    "ja": "済州のあわのお酒",
+    "zh": "济州岛的小米酒",
+    "zht": "濟州島的小米酒"
+  },
+  "meta": {
+    "en": "Omegisul (오메기술): Jeju has little land for rice. So islanders made their wine from millet. Taste, strength, story and how to order it in Korean.",
+    "ko": "오메기술. 논이 귀한 제주에서는 쌀 대신 좁쌀로 술을 빚었어요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "オメギ酒（오메기술）。田んぼの少ない済州島では、お米のかわりにあわでお酒をつくりました。味と度数、ものがたりを紹介します。",
+    "zh": "济州小米酒（오메기술）。济州岛水田稀少，岛民就用小米代替大米酿酒。味道、度数和故事，这里都有。",
+    "zht": "濟州小米酒（오메기술）。濟州島水田稀少，島民就用小米代替稻米釀酒。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "Jeju has little land for rice. So islanders made their wine from millet.",
+    "ko": "논이 귀한 제주에서는 쌀 대신 좁쌀로 술을 빚었어요.",
+    "ja": "田んぼの少ない済州島では、お米のかわりにあわでお酒をつくりました。",
+    "zh": "济州岛水田稀少，岛民就用小米代替大米酿酒。",
+    "zht": "濟州島水田稀少，島民就用小米代替稻米釀酒。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Tangy, earthy, full",
+      "ko": "새콤하고 구수하고 묵직해요",
+      "ja": "酸味とこく、土の香り",
+      "zh": "微酸醇厚，带谷香",
+      "zht": "微酸醇厚，帶谷香"
+    },
+    "served": {
+      "en": "Chilled, in a small cup",
+      "ko": "차갑게, 작은 잔에",
+      "ja": "冷やして、小さな杯で",
+      "zh": "冰镇，用小杯喝",
+      "zht": "冰鎮，用小杯喝"
+    },
+    "alcohol": {
+      "en": "About 12 to 16%",
+      "ko": "12~16% 정도",
+      "ja": "12〜16%ほど",
+      "zh": "约 12~16%",
+      "zht": "約 12~16%"
+    },
+    "allergens": {
+      "en": "Millet; starter of wheat or barley",
+      "ko": "조, 누룩에 밀이나 보리",
+      "ja": "あわ、麹に小麦や大麦",
+      "zh": "小米，酒曲含小麦或大麦",
+      "zht": "小米，酒麴含小麥或大麥"
+    },
+    "where": {
+      "en": "Seongeup village, Jeju",
+      "ko": "제주 성읍민속마을",
+      "ja": "済州の城邑民俗村",
+      "zh": "济州城邑民俗村",
+      "zht": "濟州城邑民俗村"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "Why does it start with a doughnut?",
+        "ko": "왜 도넛처럼 생겼을까요?",
+        "ja": "なぜドーナツの形？",
+        "zh": "为什么像甜甜圈？",
+        "zht": "為什麼像甜甜圈？"
+      },
+      "p": [
+        {
+          "en": "Millet dough is shaped into rings called omegi and boiled. The hole helps the middle cook through. The rings are then mashed and mixed with the starter.",
+          "ko": "좁쌀 반죽을 가운데가 뚫린 떡, 오메기로 빚어 삶아요. 구멍이 있으면 속까지 잘 익어요. 이 떡을 으깨 누룩과 섞으면 술이 돼요.",
+          "ja": "あわの生地を、真ん中に穴のあいた「オメギ」という餅にしてゆでます。穴があると中まで火が通ります。これをつぶして麹と混ぜます。",
+          "zh": "把小米面团做成中间有孔的“오메기”糕来煮，有孔才能熟透。再捣碎，与酒曲拌匀。",
+          "zht": "把小米麵團做成中間有孔的「오메기」糕來煮，有孔才能熟透。再搗碎，與酒麴拌勻。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "One brew, two drinks",
+        "ko": "술 하나로 두 가지",
+        "ja": "ひとつのお酒から二つ",
+        "zh": "一种酒，两种喝法",
+        "zht": "一種酒，兩種喝法"
+      },
+      "p": [
+        {
+          "en": "Distil omegisul and you get gosorisul, Jeju’s own soju. Omegisul became a Jeju heritage in 1990.",
+          "ko": "오메기술을 증류하면 제주 소주인 고소리술이 돼요. 오메기술은 1990년에 제주도 무형유산이 됐어요.",
+          "ja": "オメギ酒を蒸留すると、済州の焼酎「コソリ酒」になります。オメギ酒は1990年に済州の無形遺産になりました。",
+          "zh": "把它蒸馏，就成了济州烧酒“고소리술”。1990年，它被列为济州无形遗产。",
+          "zht": "把它蒸餾，就成了濟州燒酒「고소리술」。1990年，它被列為濟州無形遺產。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Encyclopedia of Korean Culture: 성읍 민속마을 오메기술",
+      "https://encykorea.aks.ac.kr/Article/E0029487"
+    ],
+    [
+      "Maeil Shinmun: 제주 오메기술",
+      "https://www.imaeil.com/page/view/2022061512292071364"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Jeju_Island_20141129_18_(15741303180).jpg",
+    "author": "Republic of Korea (KOCIS), Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "photo_note": {
+    "en": "Photo: omegi, the millet cakes it is made from",
+    "ko": "사진은 술의 재료가 되는 오메기떡이에요",
+    "ja": "写真はお酒のもとになるオメギ餅",
+    "zh": "照片是酿酒用的小米糕“오메기”",
+    "zht": "照片是釀酒用的小米糕「오메기」"
+  },
+  "photo_kind": "ing"
+}

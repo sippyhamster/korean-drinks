@@ -150,5 +150,7 @@
     "author": "Cultural Heritage Administration of Korea",
     "license": "KOGL Type 1",
     "license_url": "https://www.kogl.or.kr/info/licenseType1.do"
-  }
+  },
+  "region": "chungcheong",
+  "photo_kind": "make"
 }

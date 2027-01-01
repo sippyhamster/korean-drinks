@@ -1,0 +1,133 @@
+{
+  "id": "cheongmyeongju",
+  "group": "brew",
+  "region": "chungcheong",
+  "name": {
+    "en": "Cheongmyeongju",
+    "ko": "청명주",
+    "ja": "清明酒（チョンミョンジュ）",
+    "zh": "清明酒",
+    "zht": "清明酒"
+  },
+  "hangul": "청명주",
+  "say": "Cheongmyeongju",
+  "say_ja": "チョンミョンジュ",
+  "keywords": [
+    "cheongmyeongju",
+    "청명주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Spring wine from Chungju",
+    "ko": "충주의 봄 술",
+    "ja": "忠州の春のお酒",
+    "zh": "忠州的春酒",
+    "zht": "忠州的春酒"
+  },
+  "meta": {
+    "en": "Cheongmyeongju (청명주): An amber rice wine named after a day in early April when the sky turns clear. Taste, strength, story and how to order it in Korean.",
+    "ko": "청명주. 하늘이 맑아진다는 4월 초의 절기, 청명에서 이름을 따온 술이에요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "清明酒（청명주）。空が澄みわたる4月初めの節気「清明」から名づけられた、琥珀色のお酒です。味と度数、ものがたりを紹介します。",
+    "zh": "清明酒（청명주）。以四月初的节气“清明”命名的琥珀色米酒。味道、度数和故事，这里都有。",
+    "zht": "清明酒（청명주）。以四月初的節氣「清明」命名的琥珀色米酒。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "An amber rice wine named after a day in early April when the sky turns clear.",
+    "ko": "하늘이 맑아진다는 4월 초의 절기, 청명에서 이름을 따온 술이에요.",
+    "ja": "空が澄みわたる4月初めの節気「清明」から名づけられた、琥珀色のお酒です。",
+    "zh": "以四月初的节气“清明”命名的琥珀色米酒。",
+    "zht": "以四月初的節氣「清明」命名的琥珀色米酒。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Sweet, tangy, rich",
+      "ko": "달콤새콤하고 진해요",
+      "ja": "甘ずっぱく濃厚",
+      "zh": "酸甜浓郁",
+      "zht": "酸甜濃郁"
+    },
+    "served": {
+      "en": "Chilled, in a small cup",
+      "ko": "차갑게, 작은 잔에",
+      "ja": "冷やして、小さな杯で",
+      "zh": "冰镇，用小杯喝",
+      "zht": "冰鎮，用小杯喝"
+    },
+    "alcohol": {
+      "en": "About 17%",
+      "ko": "17% 정도",
+      "ja": "17%ほど",
+      "zh": "约 17%",
+      "zht": "約 17%"
+    },
+    "allergens": {
+      "en": "Wheat, from the starter",
+      "ko": "누룩에 밀이 들어가요",
+      "ja": "麹に小麦を使います",
+      "zh": "酒曲含小麦",
+      "zht": "酒麴含小麥"
+    },
+    "where": {
+      "en": "Chungju",
+      "ko": "충주",
+      "ja": "忠州（チュンジュ）",
+      "zh": "忠州",
+      "zht": "忠州"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "A drink for exam season",
+        "ko": "과거 시험과 청명주",
+        "ja": "科挙とお酒",
+        "zh": "赶考路上的酒",
+        "zht": "趕考路上的酒"
+      },
+      "p": [
+        {
+          "en": "Chungju lay on the road and river route to the capital. Students going up for the state exam are said to have stopped here, on a rumour that this wine helped you pass.",
+          "ko": "충주는 한양으로 가는 길목이자 뱃길이었어요. 이 술을 마시면 과거에 붙는다는 소문에 선비들이 들렀다는 이야기가 있어요.",
+          "ja": "忠州は都へ向かう街道と船の要所でした。このお酒を飲むと科挙に受かるといううわさを聞いて、受験生が立ち寄ったという話があります。",
+          "zh": "忠州是进京的水陆要道。传说喝了这酒就能考中科举，赶考的书生纷纷慕名而来。",
+          "zht": "忠州是進京的水陸要道。傳說喝了這酒就能考中科舉，趕考的書生紛紛慕名而來。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Written down at home",
+        "ko": "집안 책에 적힌 비법",
+        "ja": "家に残った書き物",
+        "zh": "家传的手抄本",
+        "zht": "家傳的手抄本"
+      },
+      "p": [
+        {
+          "en": "The Kim family kept the recipe in a handwritten book. They brought the wine back in the 1980s and still make it with glutinous rice and a wheat starter, over about 100 days.",
+          "ko": "김씨 집안이 손으로 쓴 책에 빚는 법을 남겨 두었어요. 1980년대에 되살려 지금도 찹쌀과 밀누룩으로 백 일쯤 걸려 빚어요.",
+          "ja": "キム家が、手書きの本につくり方を残していました。1980年代に復活させ、今ももち米と小麦の麹で、約100日かけてつくっています。",
+          "zh": "金氏家族把酿法写在手抄本里，20世纪80年代重新酿造，至今仍用糯米和小麦曲，历时约一百天。",
+          "zht": "金氏家族把釀法寫在手抄本裡，20世紀80年代重新釀造，至今仍用糯米和小麥麴，歷時約一百天。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Encyclopedia of Korean Culture: 충주 청명주",
+      "https://encykorea.aks.ac.kr/Article/E0053905"
+    ],
+    [
+      "Seoul Shinmun: 청명주",
+      "https://m.seoul.co.kr/news/2004/04/16/20040416070001"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Chungju_Cheongmyeongju_06_(22783253402).jpg",
+    "author": "Republic of Korea (KOCIS), Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+}

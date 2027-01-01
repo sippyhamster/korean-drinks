@@ -39,9 +39,9 @@ def parse(xml):
 
 def classify(title, desc, drinks):
     for text in (title.lower(), desc.lower()):
-        hits = [(text.find(k.lower()), d["id"]) for d in drinks for k in d["keywords"] if k.lower() in text]
+        hits = [(text.find(k.lower()), -len(k), d["id"]) for d in drinks for k in d["keywords"] if k.lower() in text]
         if hits:
-            return min(hits)[1]
+            return min(hits)[2]  # 같은 자리면 긴 이름이 먼저 (복분자주 > 복분자)
     return ""
 
 

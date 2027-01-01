@@ -1,0 +1,141 @@
+{
+  "id": "ihwaju",
+  "group": "brew",
+  "region": "all",
+  "name": {
+    "en": "Ihwaju",
+    "ko": "이화주",
+    "ja": "梨花酒（イファジュ）",
+    "zh": "梨花酒",
+    "zht": "梨花酒"
+  },
+  "hangul": "이화주",
+  "say": "Ihwaju",
+  "say_ja": "イファジュ",
+  "keywords": [
+    "ihwaju",
+    "이화주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Makgeolli you eat with a spoon",
+    "ko": "떠먹는 막걸리",
+    "ja": "スプーンで食べるマッコリ",
+    "zh": "用勺子吃的米酒",
+    "zht": "用勺子吃的米酒"
+  },
+  "meta": {
+    "en": "Ihwaju (이화주): Thick as yogurt. You eat this one with a spoon. Taste, strength, story and how to order it in Korean.",
+    "ko": "이화주. 요구르트처럼 걸쭉해서 숟가락으로 떠먹어요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "梨花酒（이화주）。ヨーグルトのようにとろり。スプーンで食べるお酒です。味と度数、ものがたりを紹介します。",
+    "zh": "梨花酒（이화주）。稠得像酸奶，要用勺子舀着吃。味道、度数和故事，这里都有。",
+    "zht": "梨花酒（이화주）。稠得像優格，要用勺子舀著吃。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "Thick as yogurt. You eat this one with a spoon.",
+    "ko": "요구르트처럼 걸쭉해서 숟가락으로 떠먹어요.",
+    "ja": "ヨーグルトのようにとろり。スプーンで食べるお酒です。",
+    "zh": "稠得像酸奶，要用勺子舀着吃。",
+    "zht": "稠得像優格，要用勺子舀著吃。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Sweet, tart, creamy",
+      "ko": "달고 새콤하고 부드러워요",
+      "ja": "甘ずっぱく、クリーミー",
+      "zh": "酸甜绵密",
+      "zht": "酸甜綿密"
+    },
+    "served": {
+      "en": "Chilled, with a spoon",
+      "ko": "차갑게, 숟가락으로",
+      "ja": "冷やして、スプーンで",
+      "zh": "冰镇，用勺子吃",
+      "zht": "冰鎮，用勺子吃"
+    },
+    "alcohol": {
+      "en": "About 6 to 17%",
+      "ko": "6~17%, 제품마다 달라요",
+      "ja": "6〜17%ほど",
+      "zh": "约 6~17%",
+      "zht": "約 6~17%"
+    },
+    "allergens": {
+      "en": "Check the label",
+      "ko": "제품 표시를 확인해요",
+      "ja": "商品の表示を確認",
+      "zh": "请看产品标签",
+      "zht": "請看產品標籤"
+    },
+    "where": {
+      "en": "A traditional liquor shop",
+      "ko": "전통주 전문점",
+      "ja": "伝統酒の専門店",
+      "zh": "传统酒专卖店",
+      "zht": "傳統酒專賣店"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "Is there pear in it?",
+        "ko": "배가 들어갈까요?",
+        "ja": "梨が入っているの？",
+        "zh": "里面有梨吗？",
+        "zht": "裡面有梨嗎？"
+      },
+      "p": [
+        {
+          "en": "No pear and no blossom. Ihwa means pear blossom, because it was made around the time the pear trees flowered.",
+          "ko": "배도 배꽃도 들어가지 않아요. 배꽃(이화)이 필 무렵에 빚는다고 이화주예요.",
+          "ja": "梨も梨の花も入っていません。梨の花（梨花）が咲くころにつくることから、この名前になりました。",
+          "zh": "没有梨，也没有梨花。因为在梨花开放的时节酿造，所以叫梨花酒。",
+          "zht": "沒有梨，也沒有梨花。因為在梨花開放的時節釀造，所以叫梨花酒。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "A dessert from the Goryeo period",
+        "ko": "고려 때부터 있던 디저트",
+        "ja": "高麗時代からのデザート",
+        "zh": "高丽时代的甜品",
+        "zht": "高麗時代的甜品"
+      },
+      "p": [
+        {
+          "en": "It appears in writing from the Goryeo period. Rice cakes are boiled, mashed and mixed with a special rice starter, with almost no water. You can also stir it into cold water and drink it.",
+          "ko": "고려 때 기록에도 나와요. 삶은 쌀떡을 으깨 쌀누룩과 섞고, 물은 거의 넣지 않아요. 찬물에 타서 마시기도 해요.",
+          "ja": "高麗時代の記録にも登場します。ゆでたお米のもちをつぶし、米麹と混ぜ、水はほとんど加えません。冷たい水でとかして飲むこともあります。",
+          "zh": "高丽时代的文献里就有记载。把煮熟的米糕捣碎，与米曲拌匀，几乎不加水。也可以兑冷水喝。",
+          "zht": "高麗時代的文獻裡就有記載。把煮熟的米糕搗碎，與米曲拌勻，幾乎不加水。也可以兌冷水喝。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Encyclopedia of Korean Culture: 이화주",
+      "https://encykorea.aks.ac.kr/Article/E0046614"
+    ],
+    [
+      "Rural Development Administration: 이화주",
+      "https://www.rda.go.kr/webzine/2022/09/sub3-3.html"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Pear_blossoms_in_Mostar,_Bosnia_and_Herzegovina_(2026)-bs.jpg",
+    "author": "Minja Klarić, Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "photo_note": {
+    "en": "Photo: pear blossom, which gave it its name",
+    "ko": "사진은 이름의 유래가 된 배꽃이에요",
+    "ja": "写真は名前の由来になった梨の花",
+    "zh": "照片是名字由来的梨花",
+    "zht": "照片是名字由來的梨花"
+  },
+  "photo_kind": "ing"
+}

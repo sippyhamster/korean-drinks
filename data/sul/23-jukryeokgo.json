@@ -1,0 +1,137 @@
+{
+  "id": "jukryeokgo",
+  "group": "distil",
+  "region": "jeolla",
+  "name": {
+    "en": "Jukryeokgo",
+    "ko": "죽력고",
+    "ja": "竹瀝膏（チュンニョッコ）",
+    "zh": "竹沥膏",
+    "zht": "竹瀝膏"
+  },
+  "hangul": "죽력고",
+  "say": "Jungnyeokgo",
+  "say_ja": "チュンニョッコ",
+  "keywords": [
+    "jukryeokgo",
+    "죽력고"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Bamboo sap spirit",
+    "ko": "대나무 즙 소주",
+    "ja": "竹の汁の蒸留酒",
+    "zh": "竹汁烧酒",
+    "zht": "竹汁燒酒"
+  },
+  "meta": {
+    "en": "Jukryeokgo (죽력고): Bamboo is heated in a jar for days until it gives up its sap. Then that becomes a drink. Taste, strength, story and how to order it in Korean.",
+    "ko": "죽력고. 대나무를 항아리에 넣고 며칠 불을 지펴 얻은 즙으로 만든 술이에요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "竹瀝膏（죽력고）。竹をかめに入れて何日も熱し、にじみ出た汁でつくるお酒です。味と度数、ものがたりを紹介します。",
+    "zh": "竹沥膏（죽력고）。把竹子装进缸里烧上几天，用渗出的竹汁来制酒。味道、度数和故事，这里都有。",
+    "zht": "竹瀝膏（죽력고）。把竹子裝進缸裡燒上幾天，用滲出的竹汁來製酒。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "Bamboo is heated in a jar for days until it gives up its sap. Then that becomes a drink.",
+    "ko": "대나무를 항아리에 넣고 며칠 불을 지펴 얻은 즙으로 만든 술이에요.",
+    "ja": "竹をかめに入れて何日も熱し、にじみ出た汁でつくるお酒です。",
+    "zh": "把竹子装进缸里烧上几天，用渗出的竹汁来制酒。",
+    "zht": "把竹子裝進缸裡燒上幾天，用滲出的竹汁來製酒。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Green, spicy, strong",
+      "ko": "대나무 향에 알싸하고 독해요",
+      "ja": "青い竹の香り、ぴりっと強い",
+      "zh": "竹香清冽，辛辣浓烈",
+      "zht": "竹香清冽，辛辣濃烈"
+    },
+    "served": {
+      "en": "In a small cup, sipped slowly",
+      "ko": "작은 잔에 조금씩",
+      "ja": "小さな杯で少しずつ",
+      "zh": "用小杯慢慢喝",
+      "zht": "用小杯慢慢喝"
+    },
+    "alcohol": {
+      "en": "About 22 to 40%, by bottle",
+      "ko": "22~40%, 제품마다 달라요",
+      "ja": "22〜40%ほど、商品による",
+      "zh": "约 22~40%，因产品而异",
+      "zht": "約 22~40%，因產品而異"
+    },
+    "allergens": {
+      "en": "Starter often contains wheat",
+      "ko": "누룩에 밀이 든 경우가 많아요",
+      "ja": "麹に小麦を使うものが多い",
+      "zh": "酒曲多含小麦",
+      "zht": "酒麴多含小麥"
+    },
+    "where": {
+      "en": "Jeongeup",
+      "ko": "전북 정읍",
+      "ja": "井邑（チョンウプ）",
+      "zh": "井邑",
+      "zht": "井邑"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "How do you get sap from bamboo?",
+        "ko": "대나무에서 즙이 나올까요?",
+        "ja": "竹から汁が出る？",
+        "zh": "竹子怎么出汁？",
+        "zht": "竹子怎麼出汁？"
+      },
+      "p": [
+        {
+          "en": "Cut bamboo is sealed in a jar and heated from outside for about three days. The drops that collect are called jungnyeok. They are distilled into soju with pine needles, ginger and sweet flag.",
+          "ko": "토막 낸 대나무를 항아리에 넣고 사흘쯤 불을 지피면 즙이 흘러내려요. 이것이 죽력이에요. 솔잎, 생강, 창포와 함께 소주로 내려요.",
+          "ja": "切った竹をかめに入れ、外から3日ほど火をたくと、汁がしたたり落ちます。これが「竹瀝」。松の葉、しょうが、しょうぶと一緒に蒸留します。",
+          "zh": "把竹段封进缸里，在外面烧三天左右，滴下来的汁就叫竹沥。再与松针、生姜、菖蒲一起蒸馏成烧酒。",
+          "zht": "把竹段封進缸裡，在外面燒三天左右，滴下來的汁就叫竹瀝。再與松針、生薑、菖蒲一起蒸餾成燒酒。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "One of the great three",
+        "ko": "조선 3대 명주",
+        "ja": "三大名酒のひとつ",
+        "zh": "三大名酒之一",
+        "zht": "三大名酒之一"
+      },
+      "p": [
+        {
+          "en": "The writer Choe Nam-seon named it with igangju and gamhongno among the famous liquors of Joseon. A story says it was drunk by Jeon Bong-jun, leader of the 1894 peasant uprising.",
+          "ko": "최남선이 이강주, 감홍로와 함께 조선의 명주로 꼽았어요. 녹두장군 전봉준이 마셨다는 이야기도 있어요.",
+          "ja": "作家の崔南善が、梨薑酒、甘紅露とともに朝鮮の名酒に挙げました。1894年の農民蜂起の指導者、全琫準が飲んだという話もあります。",
+          "zh": "作家崔南善把它与梨姜酒、甘红露并列为朝鲜名酒。相传1894年农民起义领袖全琫准也喝过它。",
+          "zht": "作家崔南善把它與梨姜酒、甘紅露並列為朝鮮名酒。相傳1894年農民起義領袖全琫準也喝過它。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Kyunghyang Shinmun: 태인 죽력고",
+      "https://www.khan.co.kr/article/200508311605521"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Korea-Damyang-Bamboo_Forest_near_Soswaewon-02.jpg",
+    "author": "UNC - CFC - USFK, Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "photo_note": {
+    "en": "Photo: bamboo. Its sap goes into the liquor",
+    "ko": "사진은 대나무예요. 대나무 즙이 술에 들어가요",
+    "ja": "写真は竹。その汁をお酒に使います",
+    "zh": "照片是竹子，竹汁会用来酿酒",
+    "zht": "照片是竹子，竹汁會用來釀酒"
+  },
+  "photo_kind": "ing"
+}

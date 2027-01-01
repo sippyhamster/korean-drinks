@@ -1,0 +1,143 @@
+{
+  "id": "gamja-sul",
+  "group": "brew",
+  "region": "gangwon",
+  "name": {
+    "en": "Potato Liquor",
+    "ko": "감자술",
+    "ja": "じゃがいも酒（カムジャスル）",
+    "zh": "土豆酒",
+    "zht": "馬鈴薯酒"
+  },
+  "hangul": "감자술",
+  "say": "Gamja-sul",
+  "say_ja": "カムジャスル",
+  "keywords": [
+    "gamja-sul",
+    "gamjasul",
+    "감자술",
+    "서주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Potato and rice wine",
+    "ko": "감자와 쌀로 빚은 술",
+    "ja": "じゃがいもとお米のお酒",
+    "zh": "土豆和大米酿的酒",
+    "zht": "馬鈴薯和米釀的酒"
+  },
+  "meta": {
+    "en": "Potato Liquor (감자술): Gangwon is potato country, so of course they made it into a drink. Taste, strength, story and how to order it in Korean.",
+    "ko": "감자술. 감자의 고장 강원도에서는 술도 감자로 빚어요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "じゃがいも酒（감자술）。じゃがいもの里、江原道（カンウォンド）では、お酒もじゃがいもでつくります。味と度数、ものがたりを紹介します。",
+    "zh": "土豆酒（감자술）。江原道盛产土豆，连酒也用土豆来酿。味道、度数和故事，这里都有。",
+    "zht": "馬鈴薯酒（감자술）。江原道盛產馬鈴薯，連酒也用馬鈴薯來釀。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "Gangwon is potato country, so of course they made it into a drink.",
+    "ko": "감자의 고장 강원도에서는 술도 감자로 빚어요.",
+    "ja": "じゃがいもの里、江原道（カンウォンド）では、お酒もじゃがいもでつくります。",
+    "zh": "江原道盛产土豆，连酒也用土豆来酿。",
+    "zht": "江原道盛產馬鈴薯，連酒也用馬鈴薯來釀。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Light and clean, faintly bitter",
+      "ko": "순하고 깔끔하고, 살짝 쌉쌀해요",
+      "ja": "軽くすっきり、ほのかな苦み",
+      "zh": "清淡爽口，略带微苦",
+      "zht": "清淡爽口，略帶微苦"
+    },
+    "served": {
+      "en": "Chilled, in a small cup",
+      "ko": "차갑게, 작은 잔에",
+      "ja": "冷やして、小さな杯で",
+      "zh": "冰镇，用小杯喝",
+      "zht": "冰鎮，用小杯喝"
+    },
+    "alcohol": {
+      "en": "11 to 13%",
+      "ko": "11~13%",
+      "ja": "11〜13%",
+      "zh": "11~13%",
+      "zht": "11~13%"
+    },
+    "allergens": {
+      "en": "Wheat, from the starter",
+      "ko": "누룩에 밀이 들어가요",
+      "ja": "麹に小麦を使います",
+      "zh": "酒曲含小麦",
+      "zht": "酒麴含小麥"
+    },
+    "where": {
+      "en": "Pyeongchang, near Gangneung",
+      "ko": "평창 (강릉 옆)",
+      "ja": "平昌（江陵のとなり）",
+      "zh": "平昌（紧邻江陵）",
+      "zht": "平昌（緊鄰江陵）"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "How do potatoes become a drink?",
+        "ko": "감자가 어떻게 술이 될까요?",
+        "ja": "じゃがいもがどうしてお酒に？",
+        "zh": "土豆怎么变成酒？",
+        "zht": "馬鈴薯怎麼變成酒？"
+      },
+      "p": [
+        {
+          "en": "About seven parts potato to three parts rice. The potatoes are steamed, mashed and fermented with nuruk, a wheat starter. Then a rice mash goes in and it all rests for around two weeks.",
+          "ko": "감자와 쌀을 7 대 3쯤으로 써요. 찐 감자를 으깨 누룩과 발효시킨 다음, 쌀로 만든 밑술을 넣고 보름쯤 더 익혀요.",
+          "ja": "じゃがいも7に対してお米が3ほど。蒸してつぶしたじゃがいもをヌルク（麹）で発酵させ、お米のもろみを加えて、さらに2週間ほど寝かせます。",
+          "zh": "土豆和大米的比例约为7比3。土豆蒸熟压碎，加酒曲发酵，再加入米酒醪，静置约两周。",
+          "zht": "馬鈴薯和米的比例約為7比3。馬鈴薯蒸熟壓碎，加酒麴發酵，再加入米酒醪，靜置約兩週。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "It almost disappeared",
+        "ko": "사라질 뻔한 술",
+        "ja": "消えかけたお酒",
+        "zh": "差点失传的酒",
+        "zht": "差點失傳的酒"
+      },
+      "p": [
+        {
+          "en": "Mountain farmers made it cloudy, like makgeolli. Home brewing was banned under Japanese rule and it faded away. A brewer in Pyeongchang spent years asking older villagers how it was made, and brought it back as a clear wine in 1990.",
+          "ko": "원래는 산골 농부들이 막걸리처럼 탁하게 빚던 술이에요. 일제강점기에 집에서 술을 못 빚게 되면서 거의 사라졌어요. 평창의 한 양조인이 여러 해 동안 마을 어르신들께 물어 1990년에 맑은 술로 되살렸어요.",
+          "ja": "もとは山の農家が、マッコリのようににごった形でつくっていました。日本の統治時代に家での酒づくりが禁じられ、ほとんど姿を消します。平昌のつくり手が何年もお年寄りを訪ね歩き、1990年に澄んだお酒としてよみがえらせました。",
+          "zh": "它原本是山区农民酿的浊酒，样子像马格利米酒。日本殖民时期禁止家庭酿酒，几乎失传。平昌一位酿酒人花了多年向村里老人请教，1990年让它以清酒的样子重新问世。",
+          "zht": "它原本是山區農民釀的濁酒，樣子像馬格利米酒。日本殖民時期禁止家庭釀酒，幾乎失傳。平昌一位釀酒人花了多年向村裡老人請教，1990年讓它以清酒的樣子重新問世。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Kyunghyang Shinmun: 평창 서주",
+      "https://www.khan.co.kr/article/200509141602481"
+    ],
+    [
+      "Seoul Shinmun: 서주",
+      "https://www.seoul.co.kr/news/2001/06/25/20010625025003"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Dieng_Potatoes.jpg",
+    "author": "Midori, Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "photo_note": {
+    "en": "Photo: potatoes, the main ingredient",
+    "ko": "사진은 주재료인 감자예요",
+    "ja": "写真は主な材料のじゃがいも",
+    "zh": "照片是主要原料土豆",
+    "zht": "照片是主要原料馬鈴薯"
+  },
+  "photo_kind": "ing"
+}

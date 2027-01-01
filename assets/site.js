@@ -120,3 +120,20 @@ if (age) {
     age.showModal();
   }
 }
+
+// 7) 술 코너: 지역별로 골라 보기
+const regions = document.getElementById("regions");
+if (regions) {
+  regions.hidden = false;
+  const items = document.querySelectorAll("li[data-region], tr[data-region]");
+  const choose = (key) => {
+    regions.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.region === key)));
+    items.forEach((x) => x.classList.toggle("off", Boolean(key) && x.dataset.region !== key));
+    document.querySelectorAll(".sul-group").forEach((g) => g.classList.toggle("off", !g.querySelector("li:not(.off)")));
+    if (key) { // 고른 지역의 술은 비교표에도 모두 보이게
+      document.querySelectorAll("#compare tr[hidden]").forEach((tr) => { tr.hidden = false; });
+      if (more) more.hidden = true;
+    }
+  };
+  regions.addEventListener("click", (ev) => { const b = ev.target.closest("button"); if (b) choose(b.dataset.region); });
+}

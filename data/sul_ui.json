@@ -29,11 +29,11 @@
     "zht": "韓國傳統酒：從馬格利米酒到蒸餾燒酒 | Sippy Hamster"
   },
   "meta": {
-    "en": "Meet {n} traditional Korean liquors, from makgeolli to distilled soju: taste, strength and story. For adults only.",
-    "ko": "막걸리부터 증류식 소주까지 한국 전통술 {n}가지의 맛과 도수, 이야기를 알려 드려요. 성인만 볼 수 있어요.",
-    "ja": "マッコリから蒸留焼酎まで、韓国の伝統酒{n}種類の味、度数、ものがたり。大人のためのページです。",
-    "zh": "从马格利米酒到蒸馏烧酒，介绍{n}种韩国传统酒的味道、度数和故事。仅限成年人。",
-    "zht": "從馬格利米酒到蒸餾燒酒，介紹{n}種韓國傳統酒的味道、酒精濃度和故事。僅限成年人。"
+    "en": "Meet {n} traditional Korean liquors from every region: makgeolli, potato liquor, Jeju millet soju and more. Taste, strength and story. For adults only.",
+    "ko": "감자술부터 제주 고소리술까지, 전국의 우리 술 {n}가지의 맛과 도수, 이야기를 알려 드려요. 성인만 볼 수 있어요.",
+    "ja": "マッコリ、じゃがいも酒、済州のあわ焼酎まで、韓国各地のお酒{n}種類。味、度数、ものがたりを紹介します。大人のためのページです。",
+    "zh": "马格利酒、土豆酒、济州小米烧酒……介绍韩国各地{n}种酒的味道、度数和故事。仅限成年人。",
+    "zht": "馬格利酒、馬鈴薯酒、濟州小米燒酒……介紹韓國各地{n}種酒的味道、酒精濃度和故事。僅限成年人。"
   },
   "h1a": {
     "en": "Korea’s",
@@ -71,18 +71,18 @@
     "zht": "用米、水和酒麴發酵而成。"
   },
   "distil_h": {
-    "en": "Distilled",
-    "ko": "내린 술 (증류식 소주)",
-    "ja": "蒸留したお酒",
-    "zh": "蒸馏酒",
-    "zht": "蒸餾酒"
+    "en": "Soju and distilled",
+    "ko": "소주와 내린 술",
+    "ja": "焼酎と蒸留酒",
+    "zh": "烧酒与蒸馏酒",
+    "zht": "燒酒與蒸餾酒"
   },
   "distil_p": {
-    "en": "A brewed liquor, heated and collected drop by drop. Much stronger.",
-    "ko": "빚은 술을 끓여 이슬처럼 받아 낸 술이에요. 도수가 훨씬 높아요.",
-    "ja": "仕込んだお酒を熱し、露のように集めたもの。度数はずっと高めです。",
-    "zh": "把酿好的酒加热，像收集露水一样一滴滴接下来。度数高得多。",
-    "zht": "把釀好的酒加熱，像收集露水一樣一滴滴接下來。酒精濃度高得多。"
+    "en": "A brewed liquor, heated and collected drop by drop. Much stronger. Only the green bottle is made another way.",
+    "ko": "빚은 술을 끓여 이슬처럼 받아 낸 술이에요. 도수가 훨씬 높아요. 초록 병 소주만 만드는 법이 달라요.",
+    "ja": "仕込んだお酒を熱し、露のように集めたもの。度数はずっと高めです。緑のびんのソジュだけは、つくり方が違います。",
+    "zh": "把酿好的酒加热，像收集露水一样一滴滴接下来，度数高得多。只有绿瓶烧酒做法不同。",
+    "zht": "把釀好的酒加熱，像收集露水一樣一滴滴接下來，酒精濃度高得多。只有綠瓶燒酒做法不同。"
   },
   "side": {
     "en": "Side by side",
@@ -232,5 +232,107 @@
     "ja": "次のお酒",
     "zh": "下一款酒",
     "zht": "下一款酒"
+  },
+  "fruit_h": {
+    "en": "Fruit and ginseng",
+    "ko": "과일과 인삼 술",
+    "ja": "果実と人参のお酒",
+    "zh": "水果与人参酒",
+    "zht": "水果與人參酒"
+  },
+  "fruit_p": {
+    "en": "Fruit or roots, fermented or steeped in soju.",
+    "ko": "과일이나 뿌리를 발효시키거나 소주에 담근 술이에요.",
+    "ja": "果実や根を発酵させたり、ソジュに漬けたりしたお酒です。",
+    "zh": "把水果或根茎发酵，或浸泡在烧酒里。",
+    "zht": "把水果或根莖發酵，或浸泡在燒酒裡。"
+  },
+  "pick": {
+    "en": "Where is it from?",
+    "ko": "어느 지역 술일까요?",
+    "ja": "どの地方のお酒？",
+    "zh": "来自哪个地区？",
+    "zht": "來自哪個地區？"
+  },
+  "regions": {
+    "": {
+      "en": "Everywhere",
+      "ko": "전체",
+      "ja": "すべて",
+      "zh": "全部",
+      "zht": "全部"
+    },
+    "seoul": {
+      "en": "Seoul and Gyeonggi",
+      "ko": "서울·경기",
+      "ja": "ソウル・京畿",
+      "zh": "首尔·京畿",
+      "zht": "首爾·京畿"
+    },
+    "gangwon": {
+      "en": "Gangwon",
+      "ko": "강원",
+      "ja": "江原",
+      "zh": "江原",
+      "zht": "江原"
+    },
+    "chungcheong": {
+      "en": "Chungcheong",
+      "ko": "충청",
+      "ja": "忠清",
+      "zh": "忠清",
+      "zht": "忠清"
+    },
+    "jeolla": {
+      "en": "Jeolla",
+      "ko": "전라",
+      "ja": "全羅",
+      "zh": "全罗",
+      "zht": "全羅"
+    },
+    "gyeongsang": {
+      "en": "Gyeongsang",
+      "ko": "경상",
+      "ja": "慶尚",
+      "zh": "庆尚",
+      "zht": "慶尚"
+    },
+    "jeju": {
+      "en": "Jeju",
+      "ko": "제주",
+      "ja": "済州",
+      "zh": "济州",
+      "zht": "濟州"
+    },
+    "all": {
+      "en": "All over Korea",
+      "ko": "전국",
+      "ja": "全国",
+      "zh": "全国各地",
+      "zht": "全國各地"
+    }
+  },
+  "kinds": {
+    "ing": {
+      "en": "Ingredient photo",
+      "ko": "재료 사진",
+      "ja": "材料の写真",
+      "zh": "原料照片",
+      "zht": "原料照片"
+    },
+    "make": {
+      "en": "How it is made",
+      "ko": "만드는 모습",
+      "ja": "つくるようす",
+      "zh": "制作情景",
+      "zht": "製作情景"
+    }
+  },
+  "more": {
+    "en": "Show all {n}",
+    "ko": "{n}가지 모두 보기",
+    "ja": "{n}種類すべて見る",
+    "zh": "查看全部{n}种",
+    "zht": "檢視全部{n}種"
   }
 }

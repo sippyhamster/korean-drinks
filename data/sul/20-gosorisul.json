@@ -1,0 +1,141 @@
+{
+  "id": "gosorisul",
+  "group": "distil",
+  "region": "jeju",
+  "name": {
+    "en": "Gosorisul",
+    "ko": "고소리술",
+    "ja": "コソリ酒（コソリスル）",
+    "zh": "济州小米烧酒",
+    "zht": "濟州小米燒酒"
+  },
+  "hangul": "고소리술",
+  "say": "Gosorisul",
+  "say_ja": "コソリスル",
+  "keywords": [
+    "gosorisul",
+    "고소리술"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Jeju’s millet soju",
+    "ko": "제주 좁쌀 소주",
+    "ja": "済州のあわ焼酎",
+    "zh": "济州岛的小米烧酒",
+    "zht": "濟州島的小米燒酒"
+  },
+  "meta": {
+    "en": "Gosorisul (고소리술): Jeju’s soju, caught drop by drop from a clay still called a gosori. Taste, strength, story and how to order it in Korean.",
+    "ko": "고소리술. 고소리라고 부르는 소줏고리에서 한 방울씩 받은 제주 소주예요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "コソリ酒（고소리술）。「コソリ」と呼ばれる陶器の蒸留器から、一滴ずつ集めた済州の焼酎です。味と度数、ものがたりを紹介します。",
+    "zh": "济州小米烧酒（고소리술）。用名为“고소리”的陶制蒸馏器，一滴滴接下来的济州烧酒。味道、度数和故事，这里都有。",
+    "zht": "濟州小米燒酒（고소리술）。用名為「고소리」的陶製蒸餾器，一滴滴接下來的濟州燒酒。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "Jeju’s soju, caught drop by drop from a clay still called a gosori.",
+    "ko": "고소리라고 부르는 소줏고리에서 한 방울씩 받은 제주 소주예요.",
+    "ja": "「コソリ」と呼ばれる陶器の蒸留器から、一滴ずつ集めた済州の焼酎です。",
+    "zh": "用名为“고소리”的陶制蒸馏器，一滴滴接下来的济州烧酒。",
+    "zht": "用名為「고소리」的陶製蒸餾器，一滴滴接下來的濟州燒酒。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Clean, grainy, warming",
+      "ko": "깔끔하고 구수하고 화끈해요",
+      "ja": "すっきり香ばしく、熱い",
+      "zh": "干净醇香，入口温热",
+      "zht": "乾淨醇香，入口溫熱"
+    },
+    "served": {
+      "en": "In a small cup, sipped slowly",
+      "ko": "작은 잔에 조금씩",
+      "ja": "小さな杯で少しずつ",
+      "zh": "用小杯慢慢喝",
+      "zht": "用小杯慢慢喝"
+    },
+    "alcohol": {
+      "en": "About 40%",
+      "ko": "40% 정도",
+      "ja": "40%ほど",
+      "zh": "约 40%",
+      "zht": "約 40%"
+    },
+    "allergens": {
+      "en": "Millet; starter of wheat and barley",
+      "ko": "조, 누룩에 밀과 보리",
+      "ja": "あわ、麹に小麦と大麦",
+      "zh": "小米，酒曲含小麦和大麦",
+      "zht": "小米，酒麴含小麥和大麥"
+    },
+    "where": {
+      "en": "Seongeup village, Jeju",
+      "ko": "제주 성읍민속마을",
+      "ja": "済州の城邑民俗村",
+      "zh": "济州城邑民俗村",
+      "zht": "濟州城邑民俗村"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "Made by the mothers of Jeju",
+        "ko": "제주 어머니들의 술",
+        "ja": "済州の母たちのお酒",
+        "zh": "济州母亲们的酒",
+        "zht": "濟州母親們的酒"
+      },
+      "p": [
+        {
+          "en": "Women sat up all night by the fire, dozing and waking to the sound of the drips, because distilling could not be left alone.",
+          "ko": "술을 내릴 때는 불 곁을 떠날 수 없어요. 그래서 어머니들은 술방울 떨어지는 소리에 졸다 깨다 하며 밤을 새웠대요.",
+          "ja": "蒸留中は火のそばを離れられません。母たちは、しずくの落ちる音にうとうとしては目を覚まし、夜を明かしたそうです。",
+          "zh": "蒸馏时离不开火边。母亲们听着酒滴声打盹、醒来，就这样熬过一整夜。",
+          "zht": "蒸餾時離不開火邊。母親們聽著酒滴聲打盹、醒來，就這樣熬過一整夜。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Why distil it?",
+        "ko": "왜 증류했을까요?",
+        "ja": "なぜ蒸留したの？",
+        "zh": "为什么要蒸馏？",
+        "zht": "為什麼要蒸餾？"
+      },
+      "p": [
+        {
+          "en": "Omegisul, the millet wine it starts from, spoils easily. At about 40% it keeps for a long time. It became a Jeju heritage in 1995.",
+          "ko": "바탕이 되는 오메기술은 쉽게 상하지만, 40도쯤으로 증류하면 오래 둘 수 있어요. 1995년에 제주도 무형유산이 됐어요.",
+          "ja": "もとになるオメギ酒はいたみやすいのですが、40度ほどに蒸留すれば長くもちます。1995年に済州の無形遺産になりました。",
+          "zh": "作为原酒的小米酒容易坏，蒸馏到约40度就能久放。1995年被列为济州无形遗产。",
+          "zht": "作為原酒的小米酒容易壞，蒸餾到約40度就能久放。1995年被列為濟州無形遺產。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Encyclopedia of Korean Culture: 고소리술",
+      "https://encykorea.aks.ac.kr/Article/E0003753"
+    ],
+    [
+      "Jeju Nuri: 고소리술",
+      "https://www.jnuri.net/news/article.html?no=61384"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Setaria_italica_MHNT.BOT.2015.34.19.jpg",
+    "author": "Roger Culos, Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "photo_note": {
+    "en": "Photo: foxtail millet, the main ingredient",
+    "ko": "사진은 주재료인 조예요",
+    "ja": "写真は主な材料のあわ",
+    "zh": "照片是主要原料小米（粟）",
+    "zht": "照片是主要原料小米（粟）"
+  },
+  "photo_kind": "ing"
+}

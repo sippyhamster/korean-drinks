@@ -1,0 +1,133 @@
+{
+  "id": "soju",
+  "group": "distil",
+  "region": "all",
+  "name": {
+    "en": "Green-Bottle Soju",
+    "ko": "소주 (초록 병)",
+    "ja": "緑のびんのソジュ",
+    "zh": "绿瓶烧酒",
+    "zht": "綠瓶燒酒"
+  },
+  "hangul": "소주",
+  "say": "Soju",
+  "say_ja": "ソジュ",
+  "keywords": [
+    "green-bottle soju",
+    "희석식 소주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "The everyday soju",
+    "ko": "식당에서 만나는 소주",
+    "ja": "いつものソジュ",
+    "zh": "最日常的烧酒",
+    "zht": "最日常的燒酒"
+  },
+  "meta": {
+    "en": "Green-Bottle Soju (소주): The one from the dramas. It is made differently from traditional distilled soju. Taste, strength, story and how to order it in Korean.",
+    "ko": "소주. 드라마에 나오는 그 초록 병이에요. 옛 방식의 증류식 소주와는 달라요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "緑のびんのソジュ（소주）。ドラマでおなじみの緑のびん。昔ながらの蒸留焼酎とは、つくり方が違います。味と度数、ものがたりを紹介します。",
+    "zh": "绿瓶烧酒（소주）。韩剧里常见的绿瓶子。它和传统蒸馏烧酒的做法不同。味道、度数和故事，这里都有。",
+    "zht": "綠瓶燒酒（소주）。韓劇裡常見的綠瓶子。它和傳統蒸餾燒酒的做法不同。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "The one from the dramas. It is made differently from traditional distilled soju.",
+    "ko": "드라마에 나오는 그 초록 병이에요. 옛 방식의 증류식 소주와는 달라요.",
+    "ja": "ドラマでおなじみの緑のびん。昔ながらの蒸留焼酎とは、つくり方が違います。",
+    "zh": "韩剧里常见的绿瓶子。它和传统蒸馏烧酒的做法不同。",
+    "zht": "韓劇裡常見的綠瓶子。它和傳統蒸餾燒酒的做法不同。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Neutral, lightly sweet",
+      "ko": "깔끔하고 살짝 달아요",
+      "ja": "くせがなく、ほんのり甘い",
+      "zh": "清淡，微甜",
+      "zht": "清淡，微甜"
+    },
+    "served": {
+      "en": "Very cold, in a shot glass",
+      "ko": "아주 차갑게, 소주잔에",
+      "ja": "よく冷やして、ショットグラスで",
+      "zh": "冰透，用小烧酒杯",
+      "zht": "冰透，用小燒酒杯"
+    },
+    "alcohol": {
+      "en": "About 16%",
+      "ko": "16% 안팎",
+      "ja": "16%前後",
+      "zh": "约 16%",
+      "zht": "約 16%"
+    },
+    "allergens": {
+      "en": "Check the label",
+      "ko": "제품 표시를 확인해요",
+      "ja": "商品の表示を確認",
+      "zh": "请看产品标签",
+      "zht": "請看產品標籤"
+    },
+    "where": {
+      "en": "Almost any Korean restaurant",
+      "ko": "거의 모든 한국 식당",
+      "ja": "ほとんどの韓国料理店",
+      "zh": "几乎所有韩国餐馆",
+      "zht": "幾乎所有韓國餐館"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "What is in the bottle?",
+        "ko": "병 안에 무엇이 들었을까요?",
+        "ja": "中身は何？",
+        "zh": "瓶子里是什么？",
+        "zht": "瓶子裡是什麼？"
+      },
+      "p": [
+        {
+          "en": "Highly purified alcohol, thinned with water and lightly sweetened. That makes it cheap and mild. Traditional soju, such as Andong soju, is distilled from a grain brew and keeps its aroma.",
+          "ko": "순도 높은 주정에 물을 타고 단맛을 조금 더한 희석식 소주예요. 그래서 값이 싸고 순해요. 안동소주 같은 증류식 소주는 곡식으로 빚은 술을 내려서 향이 남아 있어요.",
+          "ja": "純度の高いアルコールを水で薄め、少し甘みをつけたものです。だから安くて飲みやすい。安東焼酎のような伝統の焼酎は、穀物のお酒を蒸留するので香りが残ります。",
+          "zh": "高纯度酒精加水稀释，再略加甜味，所以便宜又温和。安东烧酒这类传统烧酒由粮食酒蒸馏而成，保留了香气。",
+          "zht": "高純度酒精加水稀釋，再略加甜味，所以便宜又溫和。安東燒酒這類傳統燒酒由糧食酒蒸餾而成，保留了香氣。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "It keeps getting lighter",
+        "ko": "점점 순해지고 있어요",
+        "ja": "どんどん軽くなる",
+        "zh": "越来越淡",
+        "zht": "越來越淡"
+      },
+      "p": [
+        {
+          "en": "Soju used to be about 25%. In 2026 the leading brands moved to 15.7%. It still adds up quickly in small glasses, so eat something and drink water too.",
+          "ko": "예전에는 25% 안팎이었는데, 2026년에는 대표 소주들이 15.7%까지 내려갔어요. 그래도 작은 잔으로 마시다 보면 금방 늘어나니 안주와 물을 꼭 함께 드세요.",
+          "ja": "昔は25%ほどでしたが、2026年には主な銘柄が15.7%になりました。それでも小さなグラスで重ねるとすぐ増えるので、食べものと水も忘れずに。",
+          "zh": "过去约25%，2026年主要品牌已降到15.7%。不过小杯小杯喝也很容易过量，记得配着吃的和水。",
+          "zht": "過去約25%，2026年主要品牌已降到15.7%。不過小杯小杯喝也很容易過量，記得配著吃的和水。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Kyunghyang Shinmun (2026): 참이슬 15.7도",
+      "https://www.khan.co.kr/article/202606021109001"
+    ],
+    [
+      "Korea.net: soju",
+      "https://www.korea.net/NewsFocus/Business/view?articleId=128865"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Soju_in_korean_restaurant.JPG",
+    "author": "Clément Bucco-Lechat, Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "id": "geumjeong-makgeolli",
+  "group": "brew",
+  "region": "gyeongsang",
+  "name": {
+    "en": "Geumjeong Makgeolli",
+    "ko": "금정산성막걸리",
+    "ja": "金井山城マッコリ（クムジョンサンソン）",
+    "zh": "金井山城马格利酒",
+    "zht": "金井山城馬格利酒"
+  },
+  "hangul": "금정산성막걸리",
+  "say": "Geumjeongsanseong makgeolli",
+  "say_ja": "クムジョンサンソン マッコルリ",
+  "keywords": [
+    "geumjeong",
+    "금정산성"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Busan’s mountain makgeolli",
+    "ko": "부산 산마을 막걸리",
+    "ja": "釜山の山のマッコリ",
+    "zh": "釜山山村的马格利酒",
+    "zht": "釜山山村的馬格利酒"
+  },
+  "meta": {
+    "en": "Geumjeong Makgeolli (금정산성막걸리): From a village inside a mountain fortress in Busan, with a starter pressed by foot. Taste, strength, story and how to order it in Korean.",
+    "ko": "금정산성막걸리. 부산 산성 안 마을에서, 발로 꾹꾹 디딘 누룩으로 빚어요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "金井山城マッコリ（금정산성막걸리）。釜山の山城の中の村で、足で踏み固めた麹からつくります。味と度数、ものがたりを紹介します。",
+    "zh": "金井山城马格利酒（금정산성막걸리）。产自釜山山城里的村子，酒曲是用脚踩出来的。味道、度数和故事，这里都有。",
+    "zht": "金井山城馬格利酒（금정산성막걸리）。產自釜山山城裡的村子，酒麴是用腳踩出來的。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "From a village inside a mountain fortress in Busan, with a starter pressed by foot.",
+    "ko": "부산 산성 안 마을에서, 발로 꾹꾹 디딘 누룩으로 빚어요.",
+    "ja": "釜山の山城の中の村で、足で踏み固めた麹からつくります。",
+    "zh": "产自釜山山城里的村子，酒曲是用脚踩出来的。",
+    "zht": "產自釜山山城裡的村子，酒麴是用腳踩出來的。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Tangy and nutty",
+      "ko": "새콤하고 구수해요",
+      "ja": "酸味があり、香ばしい",
+      "zh": "酸香醇厚",
+      "zht": "酸香醇厚"
+    },
+    "served": {
+      "en": "Chilled, in a bowl",
+      "ko": "차갑게, 사발에",
+      "ja": "冷やして、器で",
+      "zh": "冰镇，用碗喝",
+      "zht": "冰鎮，用碗喝"
+    },
+    "alcohol": {
+      "en": "8%; milder ones 5 to 6%",
+      "ko": "8%, 순한 것은 5~6%",
+      "ja": "8%。軽めは5〜6%",
+      "zh": "8%，较淡的 5~6%",
+      "zht": "8%，較淡的 5~6%"
+    },
+    "allergens": {
+      "en": "Wheat, from the starter",
+      "ko": "누룩에 밀이 들어가요",
+      "ja": "麹に小麦を使います",
+      "zh": "酒曲含小麦",
+      "zht": "酒麴含小麥"
+    },
+    "where": {
+      "en": "Sanseong village, Busan",
+      "ko": "부산 금정산성마을",
+      "ja": "釜山の山城村",
+      "zh": "釜山金井山城村",
+      "zht": "釜山金井山城村"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "Why step on it?",
+        "ko": "왜 발로 밟을까요?",
+        "ja": "なぜ足で踏むの？",
+        "zh": "为什么用脚踩？",
+        "zht": "為什麼用腳踩？"
+      },
+      "p": [
+        {
+          "en": "The wheat starter is pressed underfoot into a disc shaped like pizza dough, thick at the edge and thin in the middle, so that it ferments evenly.",
+          "ko": "밀누룩을 발로 디뎌 피자 반죽처럼 둥글게 만들어요. 가장자리는 두껍고 가운데는 얇아야 고르게 뜬대요.",
+          "ja": "小麦の麹を足で踏み、ピザ生地のような円盤にします。ふちは厚く、真ん中は薄く。こうするとむらなく発酵するそうです。",
+          "zh": "把小麦曲踩成披萨饼底一样的圆盘，边缘厚、中间薄，这样发酵才均匀。",
+          "zht": "把小麥麴踩成披薩餅底一樣的圓盤，邊緣厚、中間薄，這樣發酵才均勻。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "The first of its kind",
+        "ko": "민속주 1호",
+        "ja": "民俗酒の第1号",
+        "zh": "民俗酒第一号",
+        "zht": "民俗酒第一號"
+      },
+      "p": [
+        {
+          "en": "The land up here was poor for farming, so people lived by making starter and makgeolli. Workers who came to build the fortress spread its name. Around 1980 it became the first drink registered as a Korean folk liquor.",
+          "ko": "농사가 잘 안되는 산마을이라 누룩과 막걸리를 빚어 살았어요. 성을 쌓으러 온 사람들이 맛을 알렸고, 1980년 무렵 우리나라 민속주 1호가 됐어요.",
+          "ja": "畑に向かない土地だったため、村の人は麹とマッコリで暮らしを立てました。城を築きに来た人たちが味を広め、1980年ごろに韓国の民俗酒第1号となりました。",
+          "zh": "这里土地贫瘠，村民靠制曲酿酒为生。来修城的工匠把美名传开，1980年前后，它成为韩国第一号民俗酒。",
+          "zht": "這裡土地貧瘠，村民靠制曲釀酒為生。來修城的工匠把美名傳開，1980年前後，它成為韓國第一號民俗酒。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Rural Development Administration: 금정산성마을",
+      "https://rda.go.kr/webzine/2023/06/sub4-1.html"
+    ],
+    [
+      "Maeil Shinmun: 금정산성막걸리",
+      "https://www.imaeil.com/page/view/2023082110030159516"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Geumjeongsanseong_Makgeolli_10.jpg",
+    "author": "Republic of Korea (KOCIS), Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+}

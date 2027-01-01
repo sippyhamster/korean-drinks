@@ -1,0 +1,141 @@
+{
+  "id": "samhae-soju",
+  "group": "distil",
+  "region": "seoul",
+  "name": {
+    "en": "Samhae Soju",
+    "ko": "삼해소주",
+    "ja": "三亥焼酎（サメソジュ）",
+    "zh": "三亥烧酒",
+    "zht": "三亥燒酒"
+  },
+  "hangul": "삼해소주",
+  "say": "Samhae soju",
+  "say_ja": "サメソジュ",
+  "keywords": [
+    "samhae",
+    "삼해"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Seoul’s own soju",
+    "ko": "서울의 소주",
+    "ja": "ソウルの焼酎",
+    "zh": "首尔的烧酒",
+    "zht": "首爾的燒酒"
+  },
+  "meta": {
+    "en": "Samhae Soju (삼해소주): Seoul’s own soju, brewed on three pig days in the cold of winter. Taste, strength, story and how to order it in Korean.",
+    "ko": "삼해소주. 한겨울 돼지날에 세 번 나누어 빚는 서울의 소주예요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "三亥焼酎（삼해소주）。真冬の「亥の日」に三度に分けて仕込む、ソウルの焼酎です。味と度数、ものがたりを紹介します。",
+    "zh": "三亥烧酒（삼해소주）。在寒冬的三个“亥日”分三次酿造的首尔烧酒。味道、度数和故事，这里都有。",
+    "zht": "三亥燒酒（삼해소주）。在寒冬的三個「亥日」分三次釀造的首爾燒酒。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "Seoul’s own soju, brewed on three pig days in the cold of winter.",
+    "ko": "한겨울 돼지날에 세 번 나누어 빚는 서울의 소주예요.",
+    "ja": "真冬の「亥の日」に三度に分けて仕込む、ソウルの焼酎です。",
+    "zh": "在寒冬的三个“亥日”分三次酿造的首尔烧酒。",
+    "zht": "在寒冬的三個「亥日」分三次釀造的首爾燒酒。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Deep, clean, warming",
+      "ko": "깊고 깨끗하고 화끈해요",
+      "ja": "深くすっきり、熱い",
+      "zh": "醇厚干净，入喉温热",
+      "zht": "醇厚乾淨，入喉溫熱"
+    },
+    "served": {
+      "en": "In a small cup, sipped slowly",
+      "ko": "작은 잔에 조금씩",
+      "ja": "小さな杯で少しずつ",
+      "zh": "用小杯慢慢喝",
+      "zht": "用小杯慢慢喝"
+    },
+    "alcohol": {
+      "en": "45%",
+      "ko": "45%",
+      "ja": "45%",
+      "zh": "45%",
+      "zht": "45%"
+    },
+    "allergens": {
+      "en": "Starter often contains wheat",
+      "ko": "누룩에 밀이 든 경우가 많아요",
+      "ja": "麹に小麦を使うものが多い",
+      "zh": "酒曲多含小麦",
+      "zht": "酒麴多含小麥"
+    },
+    "where": {
+      "en": "Seoul",
+      "ko": "서울",
+      "ja": "ソウル",
+      "zh": "首尔",
+      "zht": "首爾"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "Why pig days?",
+        "ko": "왜 돼지날일까요?",
+        "ja": "なぜ亥の日？",
+        "zh": "为什么是猪日？",
+        "zht": "為什麼是豬日？"
+      },
+      "p": [
+        {
+          "en": "Days in the old calendar follow twelve animals. Sam is three and hae is the pig. Brewing begins on the first pig day of the lunar year and is topped up on two more.",
+          "ko": "옛 달력에서는 날마다 열두 띠 동물이 돌아가며 붙어요. 삼은 셋, 해는 돼지예요. 정월 첫 돼지날에 시작해 두 번 더 돼지날에 술을 더해요.",
+          "ja": "昔の暦では、日にも十二支が割り当てられます。サムは三、ヘは亥（いのしし）。旧暦正月の最初の亥の日に仕込み、さらに二度、亥の日に足します。",
+          "zh": "旧历里每天对应一个生肖。三是三次，亥是猪。从正月第一个亥日开始，再在另外两个亥日添料。",
+          "zht": "舊曆裡每天對應一個生肖。三是三次，亥是豬。從正月第一個亥日開始，再在另外兩個亥日添料。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "So popular it worried the king’s men",
+        "ko": "나라가 걱정할 만큼 인기",
+        "ja": "国が心配するほどの人気",
+        "zh": "红到让朝廷发愁",
+        "zht": "紅到讓朝廷發愁"
+      },
+      "p": [
+        {
+          "en": "In the Joseon period a minister complained that too much of the rice coming into Seoul was going into samhaeju. It takes about 100 days, then it is distilled.",
+          "ko": "조선 때 한 판서는 서울로 오는 쌀이 삼해주로 다 들어간다며 막아 달라고 했어요. 백 일쯤 익힌 삼해주를 증류하면 삼해소주가 돼요.",
+          "ja": "朝鮮時代、ある大臣は、都に入るお米が三亥酒に使われすぎると訴えました。約100日寝かせた三亥酒を蒸留すると、三亥焼酎になります。",
+          "zh": "朝鲜时代有位大臣抱怨，运进汉阳的米都被拿去酿三亥酒了。酿约一百天后再蒸馏，就是三亥烧酒。",
+          "zht": "朝鮮時代有位大臣抱怨，運進漢陽的米都被拿去釀三亥酒了。釀約一百天後再蒸餾，就是三亥燒酒。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Encyclopedia of Korean Culture: 삼해주",
+      "https://encykorea.aks.ac.kr/Article/E0026938"
+    ],
+    [
+      "Seoul Metropolitan Government: 삼해소주",
+      "https://news.seoul.go.kr/economy/archives/77921"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Munbaeju_Korean_Traditional_Liquor_02.jpg",
+    "author": "Republic of Korea (KOCIS), Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "photo_note": {
+    "en": "Photo: a clay still, used for this kind of soju",
+    "ko": "사진은 이런 소주를 내리는 소줏고리예요",
+    "ja": "写真はこうした焼酎をつくる陶器の蒸留器",
+    "zh": "照片是蒸这类烧酒用的陶制蒸馏器",
+    "zht": "照片是蒸這類燒酒用的陶製蒸餾器"
+  },
+  "photo_kind": "make"
+}

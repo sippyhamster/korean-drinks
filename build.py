@@ -100,7 +100,7 @@ RO_BOWL = {"en": ["han geureut", "du geureut", "se geureut"], "ja": ["ハン グ
 JUSEYO = {"en": "juseyo", "ja": "ジュセヨ"}
 ro_num = lambda lang: RO_NUM.get(lang, RO_NUM["en"])
 juseyo = lambda lang: JUSEYO.get(lang, JUSEYO["en"])
-short = lambda d, lang: re.sub(r"（.*?）", "", d["name"][lang])  # 괄호 속 읽는 법을 뺀 이름
+short = lambda d, lang: re.sub(r"（.*?）| \(.*?\)", "", d["name"][lang])  # 괄호 속 읽는 법을 뺀 이름
 say = lambda d, lang: d.get("say_" + lang, d["say"])
 
 
@@ -291,7 +291,7 @@ def compare(drinks, lang):
     rows = ""
     for d in drinks:
         cells = "".join(f'<td data-label="{e(cols[k])}">{e(d["facts"][k][lang])}</td>' for k in cols)
-        rows += f'<tr><th scope="row"><a href="{d["id"]}.html">{photo(d, up)}<span>{e(short(d, lang))}</span></a></th>{cells}</tr>'
+        rows += f'<tr data-region="{d.get("region", "")}"><th scope="row"><a href="{d["id"]}.html">{photo(d, up)}<span>{e(short(d, lang))}</span></a></th>{cells}</tr>'
     heads = "".join(f'<th scope="col">{e(c)}</th>' for c in cols.values())
     return (f'<table class="compare" id="compare"><thead><tr><td></td>{heads}</tr></thead>'
             f'<tbody>{rows}</tbody></table>')
@@ -299,13 +299,16 @@ def compare(drinks, lang):
 
 def sul_home(lang):
     """술 코너. 술은 data/sul/, 문구는 data/sul_ui.json"""
-    s = {k: v[lang] for k, v in SUL_UI.items()}
+    s = {k: v[lang] for k, v in SUL_UI.items() if lang in v}
     up = "" if lang == "en" else "../"
     groups = ""
-    for g in ("brew", "distil"):
-        cards = "".join(f'<li><a href="{d["id"]}.html">{photo(d, up, eager=True, small=False)}<b>{e(short(d, lang))}</b><span>{e(d["kind"][lang])}</span>'
-                        f'<em>{e(d["facts"]["alcohol"][lang])}</em></a></li>' for d in SUL if d["group"] == g)
-        groups += f'<section class="wrap sul-group"><h2>{e(s[g + "_h"])}</h2><p>{e(s[g + "_p"])}</p><ul class="circles">{cards}</ul></section>'
+    for g in ("brew", "distil", "fruit"):
+        cards = "".join(f'<li data-region="{d["region"]}"><a href="{d["id"]}.html">{photo(d, up)}<b>{e(short(d, lang))}</b><span>{e(d["kind"][lang])}</span>'
+                        f'{"<small>" + e(SUL_UI["kinds"][d["photo_kind"]][lang]) + "</small>" if d.get("photo_kind") else ""}</a></li>' for d in SUL if d["group"] == g)
+        groups += f'<section class="wrap sul-group"><h2>{e(s[g + "_h"])}</h2><p>{e(s[g + "_p"])}</p><ul class="later">{cards}</ul></section>'
+    count = lambda k: sum(1 for d in SUL if not k or d["region"] == k)
+    chips = "".join(f'<button type="button" data-region="{k}" aria-pressed="{"false" if k else "true"}">{e(v[lang])} <small>{count(k)}</small></button>' for k, v in SUL_UI["regions"].items() if count(k))
+    pick = f'<div class="wrap regions" id="regions" hidden><p id="reg-h">{e(s["pick"])}</p><div role="group" aria-labelledby="reg-h">{chips}</div></div>'
     ids = {d["id"] for d in SUL}
     vids = "".join(video_card(v, lang, up) for v in VIDEOS if v.get("drink") in ids)
     clips = f'<section class="block wrap"><div class="head"><h2>{UI[lang]["latest"]}</h2></div><ul class="shorts">{vids}</ul></section>' if vids else ""
@@ -313,9 +316,9 @@ def sul_home(lang):
     body = f'''<section class="hero sul">
   <div class="wrap sul-top"><h1><span class="stick">{e(s["h1a"])}</span> <span class="stick sun">{e(s["h1b"])}</span></h1>
   <p class="lead">{e(s["lead"])}</p><p class="adult">{UI[lang]["adult"]}</p></div>
-  {groups}
+  {pick}{groups}
 </section>
-{clips}<section class="block wrap"><div class="head"><h2>{e(s["side"])}</h2></div>{compare(SUL, lang)}</section>
+{clips}<section class="block wrap"><div class="head"><h2>{e(s["side"])}</h2></div>{compare(SUL, lang)}<p class="more"><button class="btn dark" type="button" id="more" hidden>{e(s["more"].replace("{n}", str(len(SUL))))}</button></p></section>
 <section class="block wrap"><div class="head"><h2>{e(s["man_h"])}</h2></div><div class="tips">{tips}</div></section>'''
     return layout(lang, "sul.html", s["title"], s["meta"].replace("{n}", str(len(SUL))), body, sul=True)
 
@@ -458,6 +461,7 @@ def drink_page(d, i, lang):
     second = f'<span class="stick sun" lang="ko">{d["name"]["ko"]}</span>' if lang != "ko" else ""
     first = f'<span class="stick{" sun" if lang == "ko" else ""}">{e(name)}</span>'
     ro = f'<span class="ro">{e(say(d, lang))} {juseyo(lang)}</span>'
+    note = f'<p class="photo-note">{e(d["photo_note"][lang])}</p>' if d.get("photo_note") else ""
     body = f'''{band}<section class="hero drink">
   <div class="wrap">
     <div class="hero-copy">
@@ -465,7 +469,7 @@ def drink_page(d, i, lang):
       <p class="lead">{e(d["lead"][lang])}</p>{adult}
       <div class="bubble mini"><p><span class="tag">{u["say"]}</span><span class="ko" lang="ko">{d["hangul"]} 주세요!</span>{ro}</p></div>
     </div>
-    <div class="portrait">{photo(d, up, eager=True, small=False)}</div>
+    <div class="portrait">{photo(d, up, eager=True, small=False)}{note}</div>
   </div>
 </section>
 <dl class="facts wrap">{facts}</dl>

@@ -1,0 +1,141 @@
+{
+  "id": "moju",
+  "group": "brew",
+  "region": "jeolla",
+  "name": {
+    "en": "Moju",
+    "ko": "모주",
+    "ja": "母酒（モジュ）",
+    "zh": "母酒",
+    "zht": "母酒"
+  },
+  "hangul": "모주",
+  "say": "Moju",
+  "say_ja": "モジュ",
+  "keywords": [
+    "moju",
+    "모주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Makgeolli simmered with spices",
+    "ko": "한약재를 넣고 끓인 막걸리",
+    "ja": "スパイスと煮たマッコリ",
+    "zh": "加香料熬煮的马格利酒",
+    "zht": "加香料熬煮的馬格利酒"
+  },
+  "meta": {
+    "en": "Moju (모주): Jeonju’s morning cup: makgeolli boiled with cinnamon, ginger and jujube until little alcohol is left. Taste, strength, story and how to order it in Korean.",
+    "ko": "모주. 막걸리에 계피와 생강, 대추를 넣고 끓여 도수를 낮춘 전주의 술이에요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "母酒（모주）。マッコリにシナモン、しょうが、なつめを入れて煮つめ、アルコールを飛ばした全州のお酒です。味と度数、ものがたりを紹介します。",
+    "zh": "母酒（모주）。全州的早晨一杯：马格利酒加肉桂、生姜、红枣熬煮，酒精所剩不多。味道、度数和故事，这里都有。",
+    "zht": "母酒（모주）。全州的早晨一杯：馬格利酒加肉桂、生薑、紅棗熬煮，酒精所剩不多。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "Jeonju’s morning cup: makgeolli boiled with cinnamon, ginger and jujube until little alcohol is left.",
+    "ko": "막걸리에 계피와 생강, 대추를 넣고 끓여 도수를 낮춘 전주의 술이에요.",
+    "ja": "マッコリにシナモン、しょうが、なつめを入れて煮つめ、アルコールを飛ばした全州のお酒です。",
+    "zh": "全州的早晨一杯：马格利酒加肉桂、生姜、红枣熬煮，酒精所剩不多。",
+    "zht": "全州的早晨一杯：馬格利酒加肉桂、生薑、紅棗熬煮，酒精所剩不多。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Sweet, cinnamony, thick",
+      "ko": "달고 계피 향이 나고 걸쭉해요",
+      "ja": "甘くとろり、シナモンの香り",
+      "zh": "甜而浓稠，肉桂香",
+      "zht": "甜而濃稠，肉桂香"
+    },
+    "served": {
+      "en": "Warm or chilled",
+      "ko": "따뜻하게 또는 차갑게",
+      "ja": "温かくても、冷たくても",
+      "zh": "热饮或冷饮",
+      "zht": "熱飲或冷飲"
+    },
+    "alcohol": {
+      "en": "About 1.5%",
+      "ko": "1.5% 정도",
+      "ja": "1.5%ほど",
+      "zh": "约 1.5%",
+      "zht": "約 1.5%"
+    },
+    "allergens": {
+      "en": "Starter often contains wheat",
+      "ko": "누룩에 밀이 든 경우가 많아요",
+      "ja": "麹に小麦を使うものが多い",
+      "zh": "酒曲多含小麦",
+      "zht": "酒麴多含小麥"
+    },
+    "where": {
+      "en": "A bean sprout soup restaurant in Jeonju",
+      "ko": "전주 콩나물국밥집",
+      "ja": "全州のもやしスープ飯の店",
+      "zh": "全州的豆芽汤饭店",
+      "zht": "全州的豆芽湯飯店"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "Is it still alcohol?",
+        "ko": "이것도 술일까요?",
+        "ja": "これもお酒？",
+        "zh": "这还算酒吗？",
+        "zht": "這還算酒嗎？"
+      },
+      "p": [
+        {
+          "en": "Yes, a little. Boiling drives off most of the alcohol but not all of it. Children, drivers and anyone avoiding alcohol should skip it.",
+          "ko": "네, 조금은 남아 있어요. 끓이면 알코올이 많이 날아가지만 전부 없어지지는 않아요. 어린이와 운전할 사람, 술을 피하는 사람은 마시지 마세요.",
+          "ja": "はい、少しだけ。煮るとアルコールは大きく減りますが、ゼロにはなりません。子ども、運転する人、お酒を控えている人は飲まないでください。",
+          "zh": "算，还有一点。熬煮会让大部分酒精挥发，但不会完全消失。儿童、要开车的人和不喝酒的人请不要喝。",
+          "zht": "算，還有一點。熬煮會讓大部分酒精揮發，但不會完全消失。兒童、要開車的人和不喝酒的人請不要喝。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Mother’s liquor",
+        "ko": "어머니의 술",
+        "ja": "母のお酒",
+        "zh": "母亲的酒",
+        "zht": "母親的酒"
+      },
+      "p": [
+        {
+          "en": "Mo means mother. One story says a mother made it for a son who drank too much. Another ties it to a queen’s mother exiled to Jeju. In Jeonju it comes with bean sprout soup.",
+          "ko": "모(母)는 어머니라는 뜻이에요. 술 좋아하는 아들을 걱정한 어머니가 만들었다는 이야기도 있고, 제주로 귀양 간 대비의 어머니가 빚었다는 이야기도 있어요. 전주에서는 콩나물국밥과 함께 마셔요.",
+          "ja": "モは「母」。お酒好きの息子を心配した母がつくった、という話もあれば、済州に流された王妃の母がつくった、という話もあります。全州では、もやしスープ飯と一緒に飲みます。",
+          "zh": "“母”就是母亲。一说是母亲担心贪杯的儿子而做，一说与被流放济州的王后之母有关。在全州，人们配着豆芽汤饭喝。",
+          "zht": "「母」就是母親。一說是母親擔心貪杯的兒子而做，一說與被流放濟州的王后之母有關。在全州，人們配著豆芽湯飯喝。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Korea.net: Moju",
+      "https://www.korea.net/NewsFocus/Business/view?articleId=126801"
+    ],
+    [
+      "Korean J. Food Sci. Technol.: Jeonju Moju",
+      "https://koreascience.kr/article/JAKO200935736659010.pdf"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Cinnamon_sticks_(1).jpg",
+    "author": "Fumikas Sagisavas, Wikimedia Commons",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "photo_note": {
+    "en": "Photo: cinnamon, one of the ingredients",
+    "ko": "사진은 재료 가운데 하나인 계피예요",
+    "ja": "写真は材料のひとつ、シナモン",
+    "zh": "照片是原料之一的肉桂",
+    "zht": "照片是原料之一的肉桂"
+  },
+  "photo_kind": "ing"
+}

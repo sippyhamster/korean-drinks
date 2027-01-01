@@ -1,0 +1,141 @@
+{
+  "id": "gyeryong-baegilju",
+  "group": "brew",
+  "region": "chungcheong",
+  "name": {
+    "en": "Gyeryong Baegilju",
+    "ko": "계룡백일주",
+    "ja": "鶏龍百日酒（ケリョンペギルチュ）",
+    "zh": "鸡龙百日酒",
+    "zht": "雞龍百日酒"
+  },
+  "hangul": "계룡백일주",
+  "say": "Gyeryong baegilju",
+  "say_ja": "ケリョンペギルチュ",
+  "keywords": [
+    "baegilju",
+    "백일주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Hundred-day flower wine",
+    "ko": "백 일 익힌 꽃술",
+    "ja": "100日寝かせた花のお酒",
+    "zh": "酿一百天的花酒",
+    "zht": "釀一百天的花酒"
+  },
+  "meta": {
+    "en": "Gyeryong Baegilju (계룡백일주): Chrysanthemum, azalea, pine and omija, and one hundred days of patience. Taste, strength, story and how to order it in Korean.",
+    "ko": "계룡백일주. 국화, 진달래, 솔잎, 오미자를 넣고 백 일을 기다려요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "鶏龍百日酒（계룡백일주）。菊、つつじ、松の葉、五味子。そして100日の辛抱です。味と度数、ものがたりを紹介します。",
+    "zh": "鸡龙百日酒（계룡백일주）。菊花、杜鹃、松针、五味子，再加一百天的耐心。味道、度数和故事，这里都有。",
+    "zht": "雞龍百日酒（계룡백일주）。菊花、杜鵑、松針、五味子，再加一百天的耐心。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "Chrysanthemum, azalea, pine and omija, and one hundred days of patience.",
+    "ko": "국화, 진달래, 솔잎, 오미자를 넣고 백 일을 기다려요.",
+    "ja": "菊、つつじ、松の葉、五味子。そして100日の辛抱です。",
+    "zh": "菊花、杜鹃、松针、五味子，再加一百天的耐心。",
+    "zht": "菊花、杜鵑、松針、五味子，再加一百天的耐心。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Floral, smooth, slightly sticky",
+      "ko": "꽃향기가 나고 부드러워요",
+      "ja": "花の香りで、とろりとなめらか",
+      "zh": "花香馥郁，口感柔滑",
+      "zht": "花香馥郁，口感柔滑"
+    },
+    "served": {
+      "en": "Chilled, in a small cup",
+      "ko": "차갑게, 작은 잔에",
+      "ja": "冷やして、小さな杯で",
+      "zh": "冰镇，用小杯喝",
+      "zht": "冰鎮，用小杯喝"
+    },
+    "alcohol": {
+      "en": "17 to 18%",
+      "ko": "17~18%",
+      "ja": "17〜18%",
+      "zh": "17~18%",
+      "zht": "17~18%"
+    },
+    "allergens": {
+      "en": "Wheat, from the starter",
+      "ko": "누룩에 밀이 들어가요",
+      "ja": "麹に小麦を使います",
+      "zh": "酒曲含小麦",
+      "zht": "酒麴含小麥"
+    },
+    "where": {
+      "en": "Gongju",
+      "ko": "공주",
+      "ja": "公州（コンジュ）",
+      "zh": "公州",
+      "zht": "公州"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "A gift from the king",
+        "ko": "임금이 내린 비법",
+        "ja": "王からの贈りもの",
+        "zh": "国王赐下的秘方",
+        "zht": "國王賜下的秘方"
+      },
+      "p": [
+        {
+          "en": "The story goes that King Injo, who took the throne in 1623, rewarded an official named Yi Gwi with the palace recipe. The wives of the family have handed it down ever since.",
+          "ko": "1623년에 왕이 된 인조가 공신 이귀에게 궁중 술 빚는 법을 내렸다고 해요. 그 뒤로 집안의 며느리들이 이어 왔어요.",
+          "ja": "1623年に即位した仁祖が、功臣の李貴に宮廷のお酒のつくり方を授けた、と伝えられています。以来、家の嫁たちが受け継いできました。",
+          "zh": "相传1623年即位的仁祖，把宫廷酿酒法赐给功臣李贵，此后由家族的儿媳代代相传。",
+          "zht": "相傳1623年即位的仁祖，把宮廷釀酒法賜給功臣李貴，此後由家族的兒媳代代相傳。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Filtered through paper",
+        "ko": "창호지로 걸러요",
+        "ja": "紙でこす",
+        "zh": "用纸过滤",
+        "zht": "用紙過濾"
+      },
+      "p": [
+        {
+          "en": "It is strained through the same mulberry paper used on Korean doors, which makes it very clear.",
+          "ko": "한옥 문에 바르는 창호지로 걸러서 빛깔이 아주 맑아요.",
+          "ja": "韓国の家の戸に張る「韓紙」でこすので、とても澄んだ色になります。",
+          "zh": "用糊韩屋门窗的韩纸过滤，所以酒色格外清亮。",
+          "zht": "用糊韓屋門窗的韓紙過濾，所以酒色格外清亮。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Encyclopedia of Korean Culture: 계룡백일주",
+      "https://encykorea.aks.ac.kr/Article/E0003086"
+    ],
+    [
+      "Kyunghyang Shinmun: 계룡백일주",
+      "https://www.khan.co.kr/article/200507271559231"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Chrysanthemum_indicum_11012013.jpg",
+    "author": "Joydeep, Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "photo_note": {
+    "en": "Photo: yellow chrysanthemum, one of the ingredients",
+    "ko": "사진은 재료 가운데 하나인 국화예요",
+    "ja": "写真は材料のひとつ、菊の花",
+    "zh": "照片是原料之一的菊花",
+    "zht": "照片是原料之一的菊花"
+  },
+  "photo_kind": "ing"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "insamju",
+  "group": "fruit",
+  "region": "chungcheong",
+  "name": {
+    "en": "Insamju",
+    "ko": "인삼주",
+    "ja": "高麗人参酒（インサムジュ）",
+    "zh": "人参酒",
+    "zht": "人參酒"
+  },
+  "hangul": "인삼주",
+  "say": "Insamju",
+  "say_ja": "インサムジュ",
+  "keywords": [
+    "insamju",
+    "인삼주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Ginseng liquor",
+    "ko": "인삼으로 만든 술",
+    "ja": "高麗人参のお酒",
+    "zh": "高丽参酒",
+    "zht": "高麗參酒"
+  },
+  "meta": {
+    "en": "Insamju (인삼주): The bottle with a whole root inside. The older way is to ferment the ginseng instead. Taste, strength, story and how to order it in Korean.",
+    "ko": "인삼주. 병 속에 인삼이 통째로 든 그 술이에요. 옛 방식은 인삼을 함께 발효시키는 거예요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "高麗人参酒（인삼주）。びんの中に根がまるごと入った、あのお酒。昔ながらのつくり方では、人参も一緒に発酵させます。味と度数、ものがたりを紹介します。",
+    "zh": "人参酒（인삼주）。就是瓶里泡着整根人参的那种酒。更传统的做法是把人参一起发酵。味道、度数和故事，这里都有。",
+    "zht": "人參酒（인삼주）。就是瓶裡泡著整根人參的那種酒。更傳統的做法是把人參一起發酵。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "The bottle with a whole root inside. The older way is to ferment the ginseng instead.",
+    "ko": "병 속에 인삼이 통째로 든 그 술이에요. 옛 방식은 인삼을 함께 발효시키는 거예요.",
+    "ja": "びんの中に根がまるごと入った、あのお酒。昔ながらのつくり方では、人参も一緒に発酵させます。",
+    "zh": "就是瓶里泡着整根人参的那种酒。更传统的做法是把人参一起发酵。",
+    "zht": "就是瓶裡泡著整根人參的那種酒。更傳統的做法是把人參一起發酵。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Earthy, bitter-sweet",
+      "ko": "쌉쌀하고 흙 향이 나요",
+      "ja": "ほろ苦く、土の香り",
+      "zh": "微苦回甘，带土香",
+      "zht": "微苦回甘，帶土香"
+    },
+    "served": {
+      "en": "In a small cup, sipped slowly",
+      "ko": "작은 잔에 조금씩",
+      "ja": "小さな杯で少しずつ",
+      "zh": "用小杯慢慢喝",
+      "zht": "用小杯慢慢喝"
+    },
+    "alcohol": {
+      "en": "12.5 to 43%, by type",
+      "ko": "12.5~43%, 종류마다 달라요",
+      "ja": "12.5〜43%、種類による",
+      "zh": "12.5~43%，因种类而异",
+      "zht": "12.5~43%，因種類而異"
+    },
+    "allergens": {
+      "en": "Starter often contains wheat",
+      "ko": "누룩에 밀이 든 경우가 많아요",
+      "ja": "麹に小麦を使うものが多い",
+      "zh": "酒曲多含小麦",
+      "zht": "酒麴多含小麥"
+    },
+    "where": {
+      "en": "Geumsan",
+      "ko": "충남 금산",
+      "ja": "錦山（クムサン）",
+      "zh": "锦山",
+      "zht": "錦山"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "Soaked or fermented?",
+        "ko": "담근 술과 빚은 술",
+        "ja": "漬ける？発酵させる？",
+        "zh": "浸泡还是发酵？",
+        "zht": "浸泡還是發酵？"
+      },
+      "p": [
+        {
+          "en": "At home people drop a root into strong soju and wait. In Geumsan, a family grinds ginseng into the starter and the rice and ferments it, then sells it as a wine or distils it to 43%.",
+          "ko": "집에서는 독한 소주에 인삼을 넣고 기다려요. 금산의 한 집안은 인삼을 갈아 누룩과 쌀에 섞어 발효시켜요. 그대로 거르면 약주, 증류하면 43도 소주가 돼요.",
+          "ja": "家庭では、強いソジュに人参を入れて待つだけ。錦山のある家では、人参をすって麹やお米に混ぜて発酵させます。そのままこせば薬酒、蒸留すれば43度の焼酎です。",
+          "zh": "家里做，就是把人参放进烈性烧酒里等。锦山一户人家则把人参磨碎，拌进酒曲和米里发酵，过滤成药酒，蒸馏则成43度烧酒。",
+          "zht": "家裡做，就是把人參放進烈性燒酒裡等。錦山一戶人家則把人參磨碎，拌進酒麴和米裡發酵，過濾成藥酒，蒸餾則成43度燒酒。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "It is a drink, not a medicine",
+        "ko": "약이 아니라 술이에요",
+        "ja": "薬ではなくお酒",
+        "zh": "它是酒，不是药",
+        "zht": "它是酒，不是藥"
+      },
+      "p": [
+        {
+          "en": "Ginseng has a healthy image, but this is still alcohol. If you take regular medicine, ask a doctor or pharmacist before having ginseng.",
+          "ko": "인삼이 들어가도 술은 술이에요. 꾸준히 먹는 약이 있다면 인삼을 먹기 전에 의사나 약사에게 물어보세요.",
+          "ja": "人参が入っていても、お酒はお酒。ふだん薬を飲んでいる人は、人参をとる前に医師や薬剤師に相談しましょう。",
+          "zh": "加了人参也还是酒。如果你在长期服药，食用人参前请先咨询医生或药师。",
+          "zht": "加了人參也還是酒。如果你在長期服藥，食用人參前請先諮詢醫生或藥師。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Encyclopedia of Korean Culture: 금산 인삼백주",
+      "https://encykorea.aks.ac.kr/Article/E0007818"
+    ],
+    [
+      "Seoul Shinmun: 금산 인삼주",
+      "https://m.seoul.co.kr/news/2004/04/09/20040409069001"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Insamju_(ginseng_liquor).jpg",
+    "author": "National Institute of Korean Language, Wikimedia Commons",
+    "license": "CC BY-SA 2.0 KR",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en"
+  }
+}

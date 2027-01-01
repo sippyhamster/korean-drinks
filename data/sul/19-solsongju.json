@@ -1,0 +1,141 @@
+{
+  "id": "solsongju",
+  "group": "brew",
+  "region": "gyeongsang",
+  "name": {
+    "en": "Solsongju",
+    "ko": "솔송주",
+    "ja": "ソルソン酒（ソルソンジュ）",
+    "zh": "松针酒",
+    "zht": "松針酒"
+  },
+  "hangul": "솔송주",
+  "say": "Solsongju",
+  "say_ja": "ソルソンジュ",
+  "keywords": [
+    "solsongju",
+    "솔송주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Pine needle wine",
+    "ko": "솔잎 향 나는 술",
+    "ja": "松の葉のお酒",
+    "zh": "松香米酒",
+    "zht": "松香米酒"
+  },
+  "meta": {
+    "en": "Solsongju (솔송주): It smells like a walk in a pine forest. Made in Hamyang, below Jirisan. Taste, strength, story and how to order it in Korean.",
+    "ko": "솔송주. 솔숲을 걷는 것 같은 향이 나요. 지리산 아래 함양의 술이에요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "ソルソン酒（솔송주）。松林を歩いているような香り。智異山のふもと、咸陽（ハミャン）のお酒です。味と度数、ものがたりを紹介します。",
+    "zh": "松针酒（솔송주）。闻起来像走在松林里。产自智异山下的咸阳。味道、度数和故事，这里都有。",
+    "zht": "松針酒（솔송주）。聞起來像走在松林裡。產自智異山下的咸陽。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "It smells like a walk in a pine forest. Made in Hamyang, below Jirisan.",
+    "ko": "솔숲을 걷는 것 같은 향이 나요. 지리산 아래 함양의 술이에요.",
+    "ja": "松林を歩いているような香り。智異山のふもと、咸陽（ハミャン）のお酒です。",
+    "zh": "闻起来像走在松林里。产自智异山下的咸阳。",
+    "zht": "聞起來像走在松林裡。產自智異山下的咸陽。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Gently sweet, piney",
+      "ko": "은은하게 달고 솔향이 나요",
+      "ja": "ほんのり甘く、松の香り",
+      "zh": "微甜，松香清新",
+      "zht": "微甜，松香清新"
+    },
+    "served": {
+      "en": "Chilled, in a small cup",
+      "ko": "차갑게, 작은 잔에",
+      "ja": "冷やして、小さな杯で",
+      "zh": "冰镇，用小杯喝",
+      "zht": "冰鎮，用小杯喝"
+    },
+    "alcohol": {
+      "en": "About 13 to 15%",
+      "ko": "13~15% 정도",
+      "ja": "13〜15%ほど",
+      "zh": "约 13~15%",
+      "zht": "約 13~15%"
+    },
+    "allergens": {
+      "en": "Wheat, from the starter",
+      "ko": "누룩에 밀이 들어가요",
+      "ja": "麹に小麦を使います",
+      "zh": "酒曲含小麦",
+      "zht": "酒麴含小麥"
+    },
+    "where": {
+      "en": "Gaepyeong village, Hamyang",
+      "ko": "함양 개평마을",
+      "ja": "咸陽の介坪村",
+      "zh": "咸阳介坪村",
+      "zht": "咸陽介坪村"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "Five hundred years in one house",
+        "ko": "한 집안의 500년",
+        "ja": "ひとつの家で500年",
+        "zh": "一个家族的五百年",
+        "zht": "一個家族的五百年"
+      },
+      "p": [
+        {
+          "en": "It comes from the family of Jeong Yeo-chang, a famous Joseon scholar. His descendants still live and brew in a village of old hanok houses.",
+          "ko": "조선의 이름난 학자 정여창 집안의 술이에요. 오래된 한옥이 모인 개평마을에서 후손들이 지금도 빚어요.",
+          "ja": "朝鮮時代の名高い学者、鄭汝昌（チョン・ヨチャン）の家のお酒です。古い韓屋が並ぶ村で、子孫が今もつくっています。",
+          "zh": "这是朝鲜名儒郑汝昌家族的酒。后人至今仍在老韩屋村里酿造。",
+          "zht": "這是朝鮮名儒鄭汝昌家族的酒。後人至今仍在老韓屋村裡釀造。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "What goes in?",
+        "ko": "무엇이 들어갈까요?",
+        "ja": "何が入っている？",
+        "zh": "放了什么？",
+        "zht": "放了什麼？"
+      },
+      "p": [
+        {
+          "en": "Pine needles and young pine shoots are steamed, then added to the rice as it ferments. The same family also distils it into a stronger spirit.",
+          "ko": "찐 솔잎과 봄에 나는 소나무 순을 술밥에 넣어 익혀요. 이 집안은 솔송주를 증류한 독한 술도 만들어요.",
+          "ja": "松の葉と若い芽を蒸し、発酵中のお米に加えます。同じ家で、これを蒸留した強いお酒もつくっています。",
+          "zh": "把松针和嫩松芽蒸过，加进正在发酵的米里。这家人也会把它蒸馏成更烈的酒。",
+          "zht": "把松針和嫩松芽蒸過，加進正在發酵的米裡。這家人也會把它蒸餾成更烈的酒。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Gyeongnam Shinmun: 지리산솔송주",
+      "https://knnews.co.kr/news/articleView.php?idxno=894474"
+    ],
+    [
+      "Gyeongnam Shinmun: 명가원",
+      "https://knnews.co.kr/news/articleView.php?idxno=578548"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Sollip_(pine_needles)_2.jpg",
+    "author": "National Institute of Korean Language, Wikimedia Commons",
+    "license": "CC BY-SA 2.0 KR",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en"
+  },
+  "photo_note": {
+    "en": "Photo: pine needles, the main flavour",
+    "ko": "사진은 재료인 솔잎이에요",
+    "ja": "写真は材料の松の葉",
+    "zh": "照片是原料松针",
+    "zht": "照片是原料松針"
+  },
+  "photo_kind": "ing"
+}

@@ -1,0 +1,142 @@
+{
+  "id": "gamhongno",
+  "group": "distil",
+  "region": "seoul",
+  "name": {
+    "en": "Gamhongno",
+    "ko": "감홍로",
+    "ja": "甘紅露（カムホンノ）",
+    "zh": "甘红露",
+    "zht": "甘紅露"
+  },
+  "hangul": "감홍로",
+  "say": "Gamhongno",
+  "say_ja": "カムホンノ",
+  "keywords": [
+    "gamhongno",
+    "gamhongro",
+    "감홍로"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Sweet spiced spirit",
+    "ko": "달콤한 향신료 소주",
+    "ja": "甘いスパイスの蒸留酒",
+    "zh": "甜香料烧酒",
+    "zht": "甜香料燒酒"
+  },
+  "meta": {
+    "en": "Gamhongno (감홍로): In an old tale, a turtle uses this drink to talk a rabbit into visiting the sea palace. Taste, strength, story and how to order it in Korean.",
+    "ko": "감홍로. 별주부전에서 자라가 토끼를 용궁으로 꾈 때 들먹인 술이에요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "甘紅露（감홍로）。昔話では、カメがウサギを竜宮へ誘うときに、このお酒の名を出します。味と度数、ものがたりを紹介します。",
+    "zh": "甘红露（감홍로）。在古老的故事里，乌龟就是用这种酒哄兔子去龙宫的。味道、度数和故事，这里都有。",
+    "zht": "甘紅露（감홍로）。在古老的故事裡，烏龜就是用這種酒哄兔子去龍宮的。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "In an old tale, a turtle uses this drink to talk a rabbit into visiting the sea palace.",
+    "ko": "별주부전에서 자라가 토끼를 용궁으로 꾈 때 들먹인 술이에요.",
+    "ja": "昔話では、カメがウサギを竜宮へ誘うときに、このお酒の名を出します。",
+    "zh": "在古老的故事里，乌龟就是用这种酒哄兔子去龙宫的。",
+    "zht": "在古老的故事裡，烏龜就是用這種酒哄兔子去龍宮的。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Sweet, with cinnamon",
+      "ko": "달고 계피 향이 나요",
+      "ja": "甘く、シナモンの香り",
+      "zh": "甘甜，带肉桂香",
+      "zht": "甘甜，帶肉桂香"
+    },
+    "served": {
+      "en": "Small cup, or 1 part to 2 parts warm water",
+      "ko": "작은 잔에, 또는 따뜻한 물 2에 술 1",
+      "ja": "小さな杯で。お湯2に1で割っても",
+      "zh": "用小杯，或一份酒兑两份温水",
+      "zht": "用小杯，或一份酒兌兩份溫水"
+    },
+    "alcohol": {
+      "en": "40%",
+      "ko": "40%",
+      "ja": "40%",
+      "zh": "40%",
+      "zht": "40%"
+    },
+    "allergens": {
+      "en": "Starter often contains wheat",
+      "ko": "누룩에 밀이 든 경우가 많아요",
+      "ja": "麹に小麦を使うものが多い",
+      "zh": "酒曲多含小麦",
+      "zht": "酒麴多含小麥"
+    },
+    "where": {
+      "en": "Paju",
+      "ko": "경기 파주",
+      "ja": "坡州（パジュ）",
+      "zh": "坡州",
+      "zht": "坡州"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "What does the name mean?",
+        "ko": "이름은 무슨 뜻일까요?",
+        "ja": "名前の意味は？",
+        "zh": "名字是什么意思？",
+        "zht": "名字是什麼意思？"
+      },
+      "p": [
+        {
+          "en": "Gam is sweet, hong is red and no is dew. It began in Pyongyang and is now made in Paju by one family.",
+          "ko": "달 감(甘), 붉을 홍(紅), 이슬 로(露)예요. 원래 평양의 술이었고, 지금은 파주에서 한 집안이 이어 가고 있어요.",
+          "ja": "カムは「甘い」、ホンは「紅」、ノは「露」。もとは平壌のお酒で、今は坡州で一つの家が受け継いでいます。",
+          "zh": "甘是甜，红是红色，露是露水。它原产平壤，如今由一个家族在坡州传承。",
+          "zht": "甘是甜，紅是紅色，露是露水。它原產平壤，如今由一個家族在坡州傳承。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Seven things steeped for two months",
+        "ko": "두 달 우리는 일곱 재료",
+        "ja": "2か月漬ける七つの材料",
+        "zh": "浸泡两个月的七味",
+        "zht": "浸泡兩個月的七味"
+      },
+      "p": [
+        {
+          "en": "Rice and millet are brewed and distilled twice. Then longan, tangerine peel, clove, ginger, cinnamon, liquorice and gromwell root steep in it, and it ages for a year or more. It goes well with dark chocolate.",
+          "ko": "쌀과 조로 빚어 두 번 증류해요. 용안육, 진피, 정향, 생강, 계피, 감초, 지초를 두 달쯤 우리고 1년 넘게 익혀요. 다크초콜릿과 잘 어울려요.",
+          "ja": "お米とあわで仕込み、二度蒸留。竜眼、陳皮、丁子、しょうが、シナモン、甘草、ムラサキの根を約2か月漬け、1年以上寝かせます。ダークチョコレートとよく合います。",
+          "zh": "用大米和小米酿造并蒸馏两次，再浸泡龙眼肉、陈皮、丁香、生姜、肉桂、甘草和紫草约两个月，陈放一年以上。配黑巧克力很好。",
+          "zht": "用米和小米釀造並蒸餾兩次，再浸泡龍眼肉、陳皮、丁香、生薑、肉桂、甘草和紫草約兩個月，陳放一年以上。配黑巧克力很好。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Korea.net: Gamhongno",
+      "https://www.korea.net/NewsFocus/FoodTravel/view?articleId=219354"
+    ],
+    [
+      "Encyclopedia of Korean Culture: 감홍로",
+      "https://encykorea.aks.ac.kr/Article/E0000880"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Gamhongno_Korean_Traditional_Liquor_03.jpg",
+    "author": "Republic of Korea (KOCIS), Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "photo_note": {
+    "en": "Photo: grinding grain at the gamhongno distillery",
+    "ko": "사진은 감홍로 양조장에서 맷돌을 돌리는 모습이에요",
+    "ja": "写真は甘紅露の蒸留所で石うすをひくようす",
+    "zh": "照片是甘红露酒坊推石磨的情景",
+    "zht": "照片是甘紅露酒坊推石磨的情景"
+  },
+  "photo_kind": "make"
+}

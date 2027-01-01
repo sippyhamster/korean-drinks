@@ -1,0 +1,133 @@
+{
+  "id": "maesilju",
+  "group": "fruit",
+  "region": "all",
+  "name": {
+    "en": "Maesilju",
+    "ko": "매실주",
+    "ja": "梅酒（メシルジュ）",
+    "zh": "梅子酒",
+    "zht": "梅子酒"
+  },
+  "hangul": "매실주",
+  "say": "Maesilju",
+  "say_ja": "メシルジュ",
+  "keywords": [
+    "maesilju",
+    "매실주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Green plum liquor",
+    "ko": "매실로 담근 술",
+    "ja": "韓国の梅酒",
+    "zh": "韩式梅酒",
+    "zht": "韓式梅酒"
+  },
+  "meta": {
+    "en": "Maesilju (매실주): Green plums, soju, sugar and a few months in a jar. Taste, strength, story and how to order it in Korean.",
+    "ko": "매실주. 매실과 소주, 설탕을 병에 넣고 몇 달 기다려요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "梅酒（매실주）。青梅とソジュ、砂糖をびんに入れて、数か月待ちます。味と度数、ものがたりを紹介します。",
+    "zh": "梅子酒（매실주）。青梅、烧酒和糖装进瓶里，等上几个月。味道、度数和故事，这里都有。",
+    "zht": "梅子酒（매실주）。青梅、燒酒和糖裝進瓶裡，等上幾個月。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "Green plums, soju, sugar and a few months in a jar.",
+    "ko": "매실과 소주, 설탕을 병에 넣고 몇 달 기다려요.",
+    "ja": "青梅とソジュ、砂糖をびんに入れて、数か月待ちます。",
+    "zh": "青梅、烧酒和糖装进瓶里，等上几个月。",
+    "zht": "青梅、燒酒和糖裝進瓶裡，等上幾個月。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Sweet and sour",
+      "ko": "새콤달콤해요",
+      "ja": "甘ずっぱい",
+      "zh": "酸甜",
+      "zht": "酸甜"
+    },
+    "served": {
+      "en": "Over ice, or with soda",
+      "ko": "얼음이나 탄산수와",
+      "ja": "氷やソーダで",
+      "zh": "加冰或兑苏打水",
+      "zht": "加冰或兌蘇打水"
+    },
+    "alcohol": {
+      "en": "About 10 to 20% in shops",
+      "ko": "파는 것은 10~20% 정도",
+      "ja": "市販品は10〜20%ほど",
+      "zh": "市售约 10~20%",
+      "zht": "市售約 10~20%"
+    },
+    "allergens": {
+      "en": "Check the label",
+      "ko": "제품 표시를 확인해요",
+      "ja": "商品の表示を確認",
+      "zh": "请看产品标签",
+      "zht": "請看產品標籤"
+    },
+    "where": {
+      "en": "Supermarkets and restaurants",
+      "ko": "마트, 식당",
+      "ja": "スーパー、食堂",
+      "zh": "超市、餐馆",
+      "zht": "超市、餐館"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "A jar in every kitchen",
+        "ko": "집집마다 한 병",
+        "ja": "どの家にもひとびん",
+        "zh": "家家都有一瓶",
+        "zht": "家家都有一瓶"
+      },
+      "p": [
+        {
+          "en": "When green plums arrive in June, many families make their own. Gwangyang in the south is the best-known place for the fruit.",
+          "ko": "6월에 매실이 나오면 집에서 직접 담그는 사람이 많아요. 매실은 남쪽의 광양이 이름나 있어요.",
+          "ja": "6月に梅が出回ると、家で漬ける人がたくさんいます。梅の産地では、南の光陽（クァンヤン）が有名です。",
+          "zh": "六月青梅上市，许多家庭都会自己泡。南部的光阳以产梅闻名。",
+          "zht": "六月青梅上市，許多家庭都會自己泡。南部的光陽以產梅聞名。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Making it at home",
+        "ko": "집에서 담근다면",
+        "ja": "家で漬けるなら",
+        "zh": "在家泡制的话",
+        "zht": "在家泡製的話"
+      },
+      "p": [
+        {
+          "en": "Use whole, unbruised plums. Korea’s food safety ministry advises removing the stones first or taking the plums out within 100 days, because stones left in alcohol can form small amounts of a harmful substance.",
+          "ko": "상처 없는 매실을 쓰세요. 씨가 술과 오래 닿으면 해로운 물질이 조금 생길 수 있어요. 식품의약품안전처는 씨를 빼고 담그거나 100일 안에 매실을 건지라고 권해요.",
+          "ja": "傷のない梅を使いましょう。種が長くお酒に触れると、有害な物質が少しできることがあります。韓国の食品医薬品安全処は、種を取るか、100日以内に梅を取り出すようすすめています。",
+          "zh": "请用没有损伤的梅子。果核长时间泡在酒里，可能产生少量有害物质。韩国食品药品安全处建议去核后再泡，或在100天内捞出梅子。",
+          "zht": "請用沒有損傷的梅子。果核長時間泡在酒裡，可能產生少量有害物質。韓國食品藥品安全處建議去核後再泡，或在100天內撈出梅子。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Kormedi: 식약처 매실주 권고",
+      "https://kormedi.com/1215117/"
+    ],
+    [
+      "Wikipedia: Maesil-ju",
+      "https://en.wikipedia.org/wiki/Maesil-ju"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Maesilju_(plum_liquor)_(cropped).jpg",
+    "author": "National Institute of Korean Language, Wikimedia Commons",
+    "license": "CC BY-SA 2.0 KR",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en"
+  }
+}

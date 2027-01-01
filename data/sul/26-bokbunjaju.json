@@ -1,0 +1,129 @@
+{
+  "id": "bokbunjaju",
+  "group": "fruit",
+  "region": "jeolla",
+  "name": {
+    "en": "Bokbunjaju",
+    "ko": "복분자주",
+    "ja": "覆盆子酒（ポップンジャジュ）",
+    "zh": "覆盆子酒",
+    "zht": "覆盆子酒"
+  },
+  "hangul": "복분자주",
+  "say": "Bokbunjaju",
+  "say_ja": "ポップンジャジュ",
+  "keywords": [
+    "bokbunjaju",
+    "복분자주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Black raspberry wine",
+    "ko": "복분자 와인",
+    "ja": "韓国の黒ラズベリーワイン",
+    "zh": "覆盆子果酒",
+    "zht": "覆盆子果酒"
+  },
+  "meta": {
+    "en": "Bokbunjaju (복분자주): Korean black raspberries, fermented into a dark, sweet wine. Taste, strength, story and how to order it in Korean.",
+    "ko": "복분자주. 까맣게 익은 복분자를 발효시킨 진하고 달콤한 과실주예요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "覆盆子酒（복분자주）。黒く熟した覆盆子（ポップンジャ）を発酵させた、濃く甘い果実酒です。味と度数、ものがたりを紹介します。",
+    "zh": "覆盆子酒（복분자주）。用熟透的覆盆子发酵而成，色深味甜。味道、度数和故事，这里都有。",
+    "zht": "覆盆子酒（복분자주）。用熟透的覆盆子發酵而成，色深味甜。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "Korean black raspberries, fermented into a dark, sweet wine.",
+    "ko": "까맣게 익은 복분자를 발효시킨 진하고 달콤한 과실주예요.",
+    "ja": "黒く熟した覆盆子（ポップンジャ）を発酵させた、濃く甘い果実酒です。",
+    "zh": "用熟透的覆盆子发酵而成，色深味甜。",
+    "zht": "用熟透的覆盆子發酵而成，色深味甜。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Sweet, berry, a little tart",
+      "ko": "달콤하고 살짝 새콤해요",
+      "ja": "甘く、ほのかな酸味",
+      "zh": "甜美，微酸",
+      "zht": "甜美，微酸"
+    },
+    "served": {
+      "en": "Chilled, in a small cup",
+      "ko": "차갑게, 작은 잔에",
+      "ja": "冷やして、小さな杯で",
+      "zh": "冰镇，用小杯喝",
+      "zht": "冰鎮，用小杯喝"
+    },
+    "alcohol": {
+      "en": "About 13 to 19%",
+      "ko": "13~19%",
+      "ja": "13〜19%",
+      "zh": "约 13~19%",
+      "zht": "約 13~19%"
+    },
+    "allergens": {
+      "en": "Check the label",
+      "ko": "제품 표시를 확인해요",
+      "ja": "商品の表示を確認",
+      "zh": "请看产品标签",
+      "zht": "請看產品標籤"
+    },
+    "where": {
+      "en": "Gochang",
+      "ko": "전북 고창",
+      "ja": "高敞（コチャン）",
+      "zh": "高敞",
+      "zht": "高敞"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "A cheeky name",
+        "ko": "재미있는 이름",
+        "ja": "ちょっと愉快な名前",
+        "zh": "有趣的名字",
+        "zht": "有趣的名字"
+      },
+      "p": [
+        {
+          "en": "The characters mean “overturned chamber pot”. The tale is that an old man ate the berries and gained so much vigour that his pot tipped over. It is only a tale.",
+          "ko": "복분자는 요강(盆)이 뒤집힌다(覆)는 뜻이에요. 열매를 먹은 노인이 힘이 넘쳐 요강을 뒤집었다는 옛이야기에서 왔어요. 어디까지나 이야기예요.",
+          "ja": "漢字の意味は「おまるがひっくり返る」。実を食べた老人が元気になりすぎて、おまるを倒したという昔話からきています。あくまで昔話です。",
+          "zh": "字面意思是“打翻的盆”。传说有位老人吃了果子后精力过旺，把夜壶都冲翻了。这只是个故事。",
+          "zht": "字面意思是「打翻的盆」。傳說有位老人吃了果子後精力過旺，把夜壺都沖翻了。這只是個故事。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "What to eat with it",
+        "ko": "무엇과 먹을까요?",
+        "ja": "何と合わせる？",
+        "zh": "配什么吃？",
+        "zht": "配什麼吃？"
+      },
+      "p": [
+        {
+          "en": "In Gochang people drink it with grilled freshwater eel, the other local speciality.",
+          "ko": "고창에서는 또 다른 명물인 민물장어구이와 함께 마셔요.",
+          "ja": "高敞では、もう一つの名物、うなぎの塩焼きやたれ焼きと一緒に飲みます。",
+          "zh": "在高敞，人们配着当地另一道名菜烤鳗鱼喝。",
+          "zht": "在高敞，人們配著當地另一道名菜烤鰻魚喝。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Seoul Shinmun: 선운산 복분자주",
+      "https://www.seoul.co.kr/news/2001/07/12/20010712025005"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Bokbunjaju.jpg",
+    "author": "pepelady, Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

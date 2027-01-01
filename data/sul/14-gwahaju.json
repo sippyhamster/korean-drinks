@@ -1,0 +1,140 @@
+{
+  "id": "gwahaju",
+  "group": "brew",
+  "region": "gyeongsang",
+  "name": {
+    "en": "Gwahaju",
+    "ko": "과하주",
+    "ja": "過夏酒（クァハジュ）",
+    "zh": "过夏酒",
+    "zht": "過夏酒"
+  },
+  "hangul": "과하주",
+  "say": "Gwahaju",
+  "say_ja": "クァハジュ",
+  "keywords": [
+    "gwahaju",
+    "과하주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "The wine that outlasts summer",
+    "ko": "여름을 나는 술",
+    "ja": "夏を越すお酒",
+    "zh": "能度过夏天的酒",
+    "zht": "能度過夏天的酒"
+  },
+  "meta": {
+    "en": "Gwahaju (과하주): Before fridges, they added soju to rice wine so it would last through the heat. Taste, strength, story and how to order it in Korean.",
+    "ko": "과하주. 냉장고가 없던 시절, 더위에 쉬지 말라고 약주에 소주를 섞은 술이에요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "過夏酒（과하주）。冷蔵庫のない時代、暑さでいたまないように、お米のお酒に焼酎を加えました。味と度数、ものがたりを紹介します。",
+    "zh": "过夏酒（과하주）。没有冰箱的年代，人们在米酒里加入烧酒，让它熬过炎夏。味道、度数和故事，这里都有。",
+    "zht": "過夏酒（과하주）。沒有冰箱的年代，人們在米酒裡加入燒酒，讓它熬過炎夏。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "Before fridges, they added soju to rice wine so it would last through the heat.",
+    "ko": "냉장고가 없던 시절, 더위에 쉬지 말라고 약주에 소주를 섞은 술이에요.",
+    "ja": "冷蔵庫のない時代、暑さでいたまないように、お米のお酒に焼酎を加えました。",
+    "zh": "没有冰箱的年代，人们在米酒里加入烧酒，让它熬过炎夏。",
+    "zht": "沒有冰箱的年代，人們在米酒裡加入燒酒，讓它熬過炎夏。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Sweet, with a warm kick",
+      "ko": "달고 끝이 화끈해요",
+      "ja": "甘く、後から熱さがくる",
+      "zh": "甘甜，后劲温热",
+      "zht": "甘甜，後勁溫熱"
+    },
+    "served": {
+      "en": "Chilled, in a small cup",
+      "ko": "차갑게, 작은 잔에",
+      "ja": "冷やして、小さな杯で",
+      "zh": "冰镇，用小杯喝",
+      "zht": "冰鎮，用小杯喝"
+    },
+    "alcohol": {
+      "en": "About 16 to 23%",
+      "ko": "16~23% 정도",
+      "ja": "16〜23%ほど",
+      "zh": "约 16~23%",
+      "zht": "約 16~23%"
+    },
+    "allergens": {
+      "en": "Wheat, from the starter",
+      "ko": "누룩에 밀이 들어가요",
+      "ja": "麹に小麦を使います",
+      "zh": "酒曲含小麦",
+      "zht": "酒麴含小麥"
+    },
+    "where": {
+      "en": "Gimcheon; also Yeoju",
+      "ko": "김천, 여주",
+      "ja": "金泉（キムチョン）、驪州",
+      "zh": "金泉、骊州",
+      "zht": "金泉、驪州"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "A cousin of port wine",
+        "ko": "포트와인과 닮았어요",
+        "ja": "ポートワインの親せき",
+        "zh": "和波特酒是亲戚",
+        "zht": "和波特酒是親戚"
+      },
+      "p": [
+        {
+          "en": "Adding a strong spirit to a wine keeps it from spoiling and leaves it sweet. Port is made on the same idea. The name means “passing the summer”.",
+          "ko": "약한 술에 독한 술을 더하면 잘 쉬지 않고 단맛도 남아요. 포트와인과 같은 원리예요. 이름도 여름(夏)을 지난다(過)는 뜻이에요.",
+          "ja": "醸造酒に強いお酒を加えると、いたみにくく、甘みも残ります。ポートワインと同じ考え方です。名前は「夏を過ごす」という意味。",
+          "zh": "往酿造酒里加烈酒，既不易变质，又能留住甜味，和波特酒是同一个道理。名字的意思就是“度过夏天”。",
+          "zht": "往釀造酒裡加烈酒，既不易變質，又能留住甜味，和波特酒是同一個道理。名字的意思就是「度過夏天」。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Gimcheon’s golden spring",
+        "ko": "김천의 샘물",
+        "ja": "金泉の泉",
+        "zh": "金泉的泉水",
+        "zht": "金泉的泉水"
+      },
+      "p": [
+        {
+          "en": "The best-known version is from Gimcheon. An old local book says others learned the recipe, but it never tasted the same without Gimcheon’s water.",
+          "ko": "가장 이름난 것은 김천 과하주예요. 옛 책에는 다른 고장 사람이 똑같이 빚어도 물이 달라 그 맛이 안 난다고 적혀 있어요.",
+          "ja": "いちばん有名なのは金泉のもの。昔の本には、よその人が同じようにつくっても、水が違うので同じ味にならない、と書かれています。",
+          "zh": "最有名的是金泉过夏酒。古书说，外地人照方酿造，因为水不同，总酿不出那个味道。",
+          "zht": "最有名的是金泉過夏酒。古書說，外地人照方釀造，因為水不同，總釀不出那個味道。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Encyclopedia of Korean Culture: 김천 과하주",
+      "https://encykorea.aks.ac.kr/Article/E0010743"
+    ],
+    [
+      "Academy of Korean Studies: 김천 과하천",
+      "https://dh.aks.ac.kr/~heritage/wiki/index.php/%EA%B9%80%EC%B2%9C_%EA%B3%BC%ED%95%98%EC%B2%9C"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:술아원_과하주_2.jpg",
+    "author": "김안전, Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "photo_note": {
+    "en": "Photo: a gwahaju made in Yeoju",
+    "ko": "사진은 여주에서 만든 과하주예요",
+    "ja": "写真は驪州（ヨジュ）でつくられた過夏酒",
+    "zh": "照片是骊州酿造的过夏酒",
+    "zht": "照片是驪州釀造的過夏酒"
+  }
+}

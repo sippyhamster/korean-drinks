@@ -1,0 +1,137 @@
+{
+  "id": "gugijaju",
+  "group": "brew",
+  "region": "chungcheong",
+  "name": {
+    "en": "Gugijaju",
+    "ko": "구기자주",
+    "ja": "クコ酒（クギジャジュ）",
+    "zh": "枸杞酒",
+    "zht": "枸杞酒"
+  },
+  "hangul": "구기자주",
+  "say": "Gugijaju",
+  "say_ja": "クギジャジュ",
+  "keywords": [
+    "gugijaju",
+    "구기자주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Goji berry rice wine",
+    "ko": "구기자로 빚은 술",
+    "ja": "クコの実のお酒",
+    "zh": "枸杞米酒",
+    "zht": "枸杞米酒"
+  },
+  "meta": {
+    "en": "Gugijaju (구기자주): Goji berries, leaves and roots all go into this wine from Cheongyang. Taste, strength, story and how to order it in Korean.",
+    "ko": "구기자주. 청양의 구기자를 열매와 잎, 뿌리까지 넣어 빚어요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "クコ酒（구기자주）。青陽（チョンヤン）のクコを、実も葉も根も使って仕込みます。味と度数、ものがたりを紹介します。",
+    "zh": "枸杞酒（구기자주）。青阳的枸杞，果实、叶子和根都用来酿酒。味道、度数和故事，这里都有。",
+    "zht": "枸杞酒（구기자주）。青陽的枸杞，果實、葉子和根都用來釀酒。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "Goji berries, leaves and roots all go into this wine from Cheongyang.",
+    "ko": "청양의 구기자를 열매와 잎, 뿌리까지 넣어 빚어요.",
+    "ja": "青陽（チョンヤン）のクコを、実も葉も根も使って仕込みます。",
+    "zh": "青阳的枸杞，果实、叶子和根都用来酿酒。",
+    "zht": "青陽的枸杞，果實、葉子和根都用來釀酒。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Sweet, tangy, herbal",
+      "ko": "달콤새콤하고 구기자 향이 나요",
+      "ja": "甘ずっぱく、クコの香り",
+      "zh": "酸甜，带枸杞香",
+      "zht": "酸甜，帶枸杞香"
+    },
+    "served": {
+      "en": "Chilled, in a small cup",
+      "ko": "차갑게, 작은 잔에",
+      "ja": "冷やして、小さな杯で",
+      "zh": "冰镇，用小杯喝",
+      "zht": "冰鎮，用小杯喝"
+    },
+    "alcohol": {
+      "en": "About 16%",
+      "ko": "16% 정도",
+      "ja": "16%ほど",
+      "zh": "约 16%",
+      "zht": "約 16%"
+    },
+    "allergens": {
+      "en": "Wheat, from the starter",
+      "ko": "누룩에 밀이 들어가요",
+      "ja": "麹に小麦を使います",
+      "zh": "酒曲含小麦",
+      "zht": "酒麴含小麥"
+    },
+    "where": {
+      "en": "Cheongyang",
+      "ko": "충남 청양",
+      "ja": "青陽（チョンヤン）",
+      "zh": "青阳",
+      "zht": "青陽"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "A family of 150 years",
+        "ko": "150년 이어 온 집안",
+        "ja": "150年続く家",
+        "zh": "传承一百五十年",
+        "zht": "傳承一百五十年"
+      },
+      "p": [
+        {
+          "en": "The Jeong family of Cheongyang has made it for some 150 years, passing it from mother-in-law to daughter-in-law.",
+          "ko": "청양의 정씨 종가가 150년쯤 이어 온 술이에요. 시어머니가 며느리에게 솜씨를 물려줘요.",
+          "ja": "青陽のチョン家が約150年つくり続け、しゅうとめから嫁へと受け継いできました。",
+          "zh": "青阳郑氏宗家酿了约一百五十年，由婆婆传给儿媳。",
+          "zht": "青陽鄭氏宗家釀了約一百五十年，由婆婆傳給兒媳。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "How is it made?",
+        "ko": "어떻게 빚을까요?",
+        "ja": "どうやってつくる？",
+        "zh": "怎么酿的？",
+        "zht": "怎麼釀的？"
+      },
+      "p": [
+        {
+          "en": "Goji, chrysanthemum, liquorice and bark are simmered for about ten hours. That liquid goes into the rice and ferments for roughly 20 days. Autumn batches are said to taste best.",
+          "ko": "구기자와 국화, 감초, 두충 껍질을 열 시간쯤 달여요. 그 물을 찹쌀밥에 섞어 20일쯤 익혀요. 가을에 담근 것이 가장 맛있대요.",
+          "ja": "クコ、菊、甘草、杜仲の皮を約10時間煮出し、その汁をもち米に合わせて20日ほど寝かせます。秋に仕込んだものがいちばんおいしいそうです。",
+          "zh": "把枸杞、菊花、甘草和杜仲皮熬煮约十小时，再将汁液拌入糯米饭，静置约二十天。据说秋天酿的最好喝。",
+          "zht": "把枸杞、菊花、甘草和杜仲皮熬煮約十小時，再將汁液拌入糯米飯，靜置約二十天。據說秋天釀的最好喝。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Encyclopedia of Korean Culture: 청양 구기자주",
+      "https://encykorea.aks.ac.kr/Article/E0080008"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Lycium_barbarum_(goji_berry,_Chinese_wolfberry),_fruit_(SaatPilot).jpg",
+    "author": "Steffen Bauer SaatPilot, Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "photo_note": {
+    "en": "Photo: goji berries, the main flavour",
+    "ko": "사진은 재료인 구기자예요",
+    "ja": "写真は材料のクコの実",
+    "zh": "照片是原料枸杞",
+    "zht": "照片是原料枸杞"
+  },
+  "photo_kind": "ing"
+}

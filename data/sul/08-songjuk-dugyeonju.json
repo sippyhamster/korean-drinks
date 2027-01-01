@@ -1,0 +1,141 @@
+{
+  "id": "songjuk-dugyeonju",
+  "group": "brew",
+  "region": "gangwon",
+  "name": {
+    "en": "Songjuk Dugyeonju",
+    "ko": "송죽두견주",
+    "ja": "松竹杜鵑酒（ソンジュクトゥギョンジュ）",
+    "zh": "松竹杜鹃酒",
+    "zht": "松竹杜鵑酒"
+  },
+  "hangul": "송죽두견주",
+  "say": "Songjuk dugyeonju",
+  "say_ja": "ソンジュクトゥギョンジュ",
+  "keywords": [
+    "songjuk",
+    "송죽두견주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Pine, bamboo and azalea",
+    "ko": "솔잎, 댓잎, 진달래 술",
+    "ja": "松と竹とつつじのお酒",
+    "zh": "松针、竹叶和杜鹃花酒",
+    "zht": "松針、竹葉和杜鵑花酒"
+  },
+  "meta": {
+    "en": "Songjuk Dugyeonju (송죽두견주): A family wine from Gangneung, scented with pine needles, bamboo leaves and azaleas. Taste, strength, story and how to order it in Korean.",
+    "ko": "송죽두견주. 솔잎과 댓잎, 진달래꽃을 넣어 빚는 강릉의 집안 술이에요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "松竹杜鵑酒（송죽두견주）。松の葉、竹の葉、つつじの花で香りをつけた、江陵（カンヌン）の家のお酒です。味と度数、ものがたりを紹介します。",
+    "zh": "松竹杜鹃酒（송죽두견주）。江陵一户人家的家酿酒，用松针、竹叶和杜鹃花增香。味道、度数和故事，这里都有。",
+    "zht": "松竹杜鵑酒（송죽두견주）。江陵一戶人家的家釀酒，用松針、竹葉和杜鵑花增香。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "A family wine from Gangneung, scented with pine needles, bamboo leaves and azaleas.",
+    "ko": "솔잎과 댓잎, 진달래꽃을 넣어 빚는 강릉의 집안 술이에요.",
+    "ja": "松の葉、竹の葉、つつじの花で香りをつけた、江陵（カンヌン）の家のお酒です。",
+    "zh": "江陵一户人家的家酿酒，用松针、竹叶和杜鹃花增香。",
+    "zht": "江陵一戶人家的家釀酒，用松針、竹葉和杜鵑花增香。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Leafy and floral",
+      "ko": "풀 향과 꽃향기",
+      "ja": "葉と花の香り",
+      "zh": "草木香与花香",
+      "zht": "草木香與花香"
+    },
+    "served": {
+      "en": "Chilled, in a small cup",
+      "ko": "차갑게, 작은 잔에",
+      "ja": "冷やして、小さな杯で",
+      "zh": "冰镇，用小杯喝",
+      "zht": "冰鎮，用小杯喝"
+    },
+    "alcohol": {
+      "en": "Not published; it is a home brew",
+      "ko": "집에서 빚는 술이라 정해진 표시가 없어요",
+      "ja": "自家製のため公表なし",
+      "zh": "家酿酒，没有公开的度数",
+      "zht": "家釀酒，沒有公開的酒精濃度"
+    },
+    "allergens": {
+      "en": "Starter often contains wheat",
+      "ko": "누룩에 밀이 든 경우가 많아요",
+      "ja": "麹に小麦を使うものが多い",
+      "zh": "酒曲多含小麦",
+      "zht": "酒麴多含小麥"
+    },
+    "where": {
+      "en": "Gangneung, Seoji village",
+      "ko": "강릉 서지마을",
+      "ja": "江陵のソジ村",
+      "zh": "江陵西芝村",
+      "zht": "江陵西芝村"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "What does the name mean?",
+        "ko": "이름은 무슨 뜻일까요?",
+        "ja": "名前の意味は？",
+        "zh": "名字是什么意思？",
+        "zht": "名字是什麼意思？"
+      },
+      "p": [
+        {
+          "en": "Song is pine, juk is bamboo and dugyeon is azalea. Pine and bamboo stay green through winter, and the azalea opens in early spring.",
+          "ko": "송은 소나무, 죽은 대나무, 두견은 진달래예요. 소나무와 대나무는 겨울에도 푸르고, 진달래는 이른 봄에 피어요.",
+          "ja": "ソンは松、ジュクは竹、トゥギョンはつつじ。松と竹は冬も青く、つつじは春の初めに咲きます。",
+          "zh": "松是松树，竹是竹子，杜鹃是杜鹃花。松竹冬天依然常青，杜鹃在早春开放。",
+          "zht": "松是松樹，竹是竹子，杜鵑是杜鵑花。松竹冬天依然常青，杜鵑在早春開放。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Where does it come from?",
+        "ko": "어디에서 온 술일까요?",
+        "ja": "どこのお酒？",
+        "zh": "来自哪里？",
+        "zht": "來自哪裡？"
+      },
+      "p": [
+        {
+          "en": "It belongs to the Jo family of Changnyeong in Gangneung. Their village is also known for the meals once carried out to workers planting rice.",
+          "ko": "강릉에 사는 창녕 조씨 집안의 술이에요. 이 마을은 모내기하던 일꾼들에게 내던 밥상으로도 알려져 있어요.",
+          "ja": "江陵に暮らす昌寧チョ氏の家に伝わるお酒です。この村は、田植えの働き手にふるまった食事でも知られています。",
+          "zh": "这是江陵昌宁曹氏家族的酒。这个村子还以当年送给插秧工人吃的饭菜而闻名。",
+          "zht": "這是江陵昌寧曹氏家族的酒。這個村子還以當年送給插秧工人吃的飯菜而聞名。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Nongsaro (RDA): 창녕 조씨 명숙공 가문",
+      "https://www.nongsaro.go.kr/mfood/kfi/familyFood/list?menuId=PS03526"
+    ],
+    [
+      "Seoul Shinmun: 송죽두견주",
+      "https://www.seoul.co.kr/news/2003/11/20/20031120025002"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Korea-Damyang-Bamboo_Forest_near_Soswaewon-03.jpg",
+    "author": "UNC - CFC - USFK, Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "photo_note": {
+    "en": "Photo: bamboo, one of the ingredients",
+    "ko": "사진은 재료 가운데 하나인 대나무예요",
+    "ja": "写真は材料のひとつ、竹",
+    "zh": "照片是原料之一的竹子",
+    "zht": "照片是原料之一的竹子"
+  },
+  "photo_kind": "ing"
+}

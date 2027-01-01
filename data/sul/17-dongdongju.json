@@ -1,0 +1,129 @@
+{
+  "id": "dongdongju",
+  "group": "brew",
+  "region": "all",
+  "name": {
+    "en": "Dongdongju",
+    "ko": "동동주",
+    "ja": "トンドンジュ",
+    "zh": "冬冬酒",
+    "zht": "冬冬酒"
+  },
+  "hangul": "동동주",
+  "say": "Dongdongju",
+  "say_ja": "トンドンジュ",
+  "keywords": [
+    "dongdongju",
+    "동동주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Rice wine with floating grains",
+    "ko": "밥알이 동동 뜬 술",
+    "ja": "お米の粒が浮かぶお酒",
+    "zh": "浮着米粒的米酒",
+    "zht": "浮著米粒的米酒"
+  },
+  "meta": {
+    "en": "Dongdongju (동동주): Grains of rice bob on top. Dongdong is the Korean word for floating. Taste, strength, story and how to order it in Korean.",
+    "ko": "동동주. 밥알이 동동 떠 있어서 동동주예요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "トンドンジュ（동동주）。お米の粒がぷかぷか。「トンドン」は浮かぶようすを表す言葉です。味と度数、ものがたりを紹介します。",
+    "zh": "冬冬酒（동동주）。米粒漂在酒面上。“동동”就是形容漂浮的样子。味道、度数和故事，这里都有。",
+    "zht": "冬冬酒（동동주）。米粒漂在酒面上。「동동」就是形容漂浮的樣子。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "Grains of rice bob on top. Dongdong is the Korean word for floating.",
+    "ko": "밥알이 동동 떠 있어서 동동주예요.",
+    "ja": "お米の粒がぷかぷか。「トンドン」は浮かぶようすを表す言葉です。",
+    "zh": "米粒漂在酒面上。“동동”就是形容漂浮的样子。",
+    "zht": "米粒漂在酒面上。「동동」就是形容漂浮的樣子。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Sweet and mellow",
+      "ko": "달고 순해요",
+      "ja": "甘くまろやか",
+      "zh": "甘甜柔和",
+      "zht": "甘甜柔和"
+    },
+    "served": {
+      "en": "Chilled, ladled from a big bowl",
+      "ko": "차갑게, 큰 그릇에서 떠서",
+      "ja": "冷やして、大きな器からすくって",
+      "zh": "冰镇，从大碗里舀着喝",
+      "zht": "冰鎮，從大碗裡舀著喝"
+    },
+    "alcohol": {
+      "en": "Varies; often close to makgeolli",
+      "ko": "제품마다 달라요. 막걸리와 비슷한 것이 많아요",
+      "ja": "商品による。マッコリに近いものが多い",
+      "zh": "因产品而异，多与马格利酒相近",
+      "zht": "因產品而異，多與馬格利酒相近"
+    },
+    "allergens": {
+      "en": "Starter often contains wheat",
+      "ko": "누룩에 밀이 든 경우가 많아요",
+      "ja": "麹に小麦を使うものが多い",
+      "zh": "酒曲多含小麦",
+      "zht": "酒麴多含小麥"
+    },
+    "where": {
+      "en": "A folk-style pub",
+      "ko": "민속주점",
+      "ja": "民俗居酒屋",
+      "zh": "民俗酒馆",
+      "zht": "民俗酒館"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "How is it different from makgeolli?",
+        "ko": "막걸리와 무엇이 다를까요?",
+        "ja": "マッコリとどう違う？",
+        "zh": "和马格利酒有什么不同？",
+        "zht": "和馬格利酒有什麼不同？"
+      },
+      "p": [
+        {
+          "en": "Traditionally, dongdongju is the clearer part scooped from the top while grains still float. Makgeolli is the whole brew strained with water. In restaurants today the two names often overlap.",
+          "ko": "원래 동동주는 밥알이 떠 있을 때 위쪽의 맑은 부분을 떠낸 술이고, 막걸리는 물을 섞어 거른 술이에요. 요즘 식당에서는 둘을 섞어 부르는 경우도 많아요.",
+          "ja": "もともとは、粒が浮いているうちに上の澄んだ部分をすくったものがトンドンジュ、水を加えてこしたものがマッコリ。今のお店では、区別があいまいなことも多いです。",
+          "zh": "传统上，冬冬酒是趁米粒漂浮时舀出的上层清酒；马格利酒则是兑水过滤而成。如今餐馆里两个名字常常混用。",
+          "zht": "傳統上，冬冬酒是趁米粒漂浮時舀出的上層清酒；馬格利酒則是兌水過濾而成。如今餐館裡兩個名字常常混用。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "The ant wine",
+        "ko": "개미가 뜬 술?",
+        "ja": "アリのお酒？",
+        "zh": "“浮蚁”酒",
+        "zht": "「浮蟻」酒"
+      },
+      "p": [
+        {
+          "en": "An older name is buuiju, “floating ant wine”, because the grains looked like ants on the surface. No ants are involved.",
+          "ko": "옛 이름은 부의주예요. 떠 있는 밥알이 개미 같다고 붙은 이름이에요. 진짜 개미는 없어요.",
+          "ja": "古い名前は「浮蟻酒（プイジュ）」。浮いた粒がアリのように見えたからで、本物のアリは入っていません。",
+          "zh": "它的旧名叫“浮蚁酒”，因为漂着的米粒像蚂蚁。当然，里面没有真蚂蚁。",
+          "zht": "它的舊名叫「浮蟻酒」，因為漂著的米粒像螞蟻。當然，裡面沒有真螞蟻。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Rural Development Administration: 동동주",
+      "https://www.rda.go.kr/webzine/2022/09/sub3-3.html"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Korean_drink-Dongdongju-02.jpg",
+    "author": "Timber Tank, Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+}

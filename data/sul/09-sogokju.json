@@ -1,0 +1,141 @@
+{
+  "id": "sogokju",
+  "group": "brew",
+  "region": "chungcheong",
+  "name": {
+    "en": "Hansan Sogokju",
+    "ko": "한산소곡주",
+    "ja": "韓山素麹酒（ハンサンソゴクチュ）",
+    "zh": "韩山素曲酒",
+    "zht": "韓山素麴酒"
+  },
+  "hangul": "한산소곡주",
+  "say": "Hansan sogokju",
+  "say_ja": "ハンサンソゴクチュ",
+  "keywords": [
+    "sogokju",
+    "소곡주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "The “can’t stand up” wine",
+    "ko": "앉은뱅이술",
+    "ja": "「立てなくなるお酒」",
+    "zh": "“坐下就起不来”的酒",
+    "zht": "「坐下就起不來」的酒"
+  },
+  "meta": {
+    "en": "Hansan Sogokju (한산소곡주): So smooth that people forget to stop, then find they cannot get up. Taste, strength, story and how to order it in Korean.",
+    "ko": "한산소곡주. 술술 넘어가서 계속 마시다 보면 일어나지 못한다는 술이에요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "韓山素麹酒（한산소곡주）。するすると飲めて、気づけば立てなくなるといわれるお酒です。味と度数、ものがたりを紹介します。",
+    "zh": "韩山素曲酒（한산소곡주）。顺口得让人忘了停，等想起身时已经站不起来了。味道、度数和故事，这里都有。",
+    "zht": "韓山素麴酒（한산소곡주）。順口得讓人忘了停，等想起身時已經站不起來了。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "So smooth that people forget to stop, then find they cannot get up.",
+    "ko": "술술 넘어가서 계속 마시다 보면 일어나지 못한다는 술이에요.",
+    "ja": "するすると飲めて、気づけば立てなくなるといわれるお酒です。",
+    "zh": "顺口得让人忘了停，等想起身时已经站不起来了。",
+    "zht": "順口得讓人忘了停，等想起身時已經站不起來了。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Sweet, rich, savoury",
+      "ko": "달고 진하고 감칠맛이 나요",
+      "ja": "甘く濃厚で、うまみがある",
+      "zh": "甘甜醇厚，鲜味足",
+      "zht": "甘甜醇厚，鮮味足"
+    },
+    "served": {
+      "en": "Chilled, in a small cup",
+      "ko": "차갑게, 작은 잔에",
+      "ja": "冷やして、小さな杯で",
+      "zh": "冰镇，用小杯喝",
+      "zht": "冰鎮，用小杯喝"
+    },
+    "alcohol": {
+      "en": "18%; 43% when distilled",
+      "ko": "18%, 증류하면 43%",
+      "ja": "18%。蒸留したものは43%",
+      "zh": "18%，蒸馏后 43%",
+      "zht": "18%，蒸餾後 43%"
+    },
+    "allergens": {
+      "en": "Wheat; some recipes use soybean",
+      "ko": "밀. 콩을 넣기도 해요",
+      "ja": "小麦。大豆を使うことも",
+      "zh": "小麦，有的加大豆",
+      "zht": "小麥，有的加大豆"
+    },
+    "where": {
+      "en": "Hansan, in Seocheon",
+      "ko": "충남 서천 한산",
+      "ja": "舒川（ソチョン）の韓山",
+      "zh": "舒川郡韩山",
+      "zht": "舒川郡韓山"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "How old is it?",
+        "ko": "얼마나 오래됐을까요?",
+        "ja": "どれくらい古い？",
+        "zh": "有多古老？",
+        "zht": "有多古老？"
+      },
+      "p": [
+        {
+          "en": "Nobody knows for certain. A story says it goes back to the Baekje kingdom, and that people drank it to ease their grief after the kingdom fell.",
+          "ko": "정확한 시작은 아무도 몰라요. 백제 때의 궁중 술이고, 나라를 잃은 사람들이 슬픔을 달래며 마셨다는 이야기가 전해져요.",
+          "ja": "はっきりしたことはわかりません。百済の宮廷のお酒で、国を失った人びとが悲しみをいやすために飲んだ、という話が伝わっています。",
+          "zh": "确切起源没人知道。相传它是百济的宫廷酒，亡国后人们借它排遣悲伤。",
+          "zht": "確切起源沒人知道。相傳它是百濟的宮廷酒，亡國後人們借它排遣悲傷。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "One hundred days",
+        "ko": "백 일을 기다려요",
+        "ja": "100日待つ",
+        "zh": "等上一百天",
+        "zht": "等上一百天"
+      },
+      "p": [
+        {
+          "en": "It is usually made after the harvest with plenty of glutinous rice and little starter, then left about 100 days. Wild chrysanthemum may go in for scent.",
+          "ko": "보통 추수가 끝난 뒤에 빚어요. 찹쌀을 넉넉히, 누룩은 적게 넣고 백 일쯤 익혀요. 향을 내려고 들국화를 넣기도 해요.",
+          "ja": "収穫のあとに仕込むのがふつう。もち米をたっぷり、麹は少なめにして、100日ほど寝かせます。香りづけに野菊を入れることもあります。",
+          "zh": "通常在秋收后酿造，糯米多、酒曲少，放置约一百天。有时会加野菊增香。",
+          "zht": "通常在秋收後釀造，糯米多、酒麴少，放置約一百天。有時會加野菊增香。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Encyclopedia of Korean Culture: 한산 소곡주",
+      "https://encykorea.aks.ac.kr/Article/E0061685"
+    ],
+    [
+      "Korea.net: Hansan Sogokju",
+      "https://www.korea.net/NewsFocus/Culture/view?articleId=131837"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Chrysanthemum_indicum1.jpg",
+    "author": "KENPEI, Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "photo_note": {
+    "en": "Photo: wild chrysanthemum, one of the ingredients",
+    "ko": "사진은 재료 가운데 하나인 들국화예요",
+    "ja": "写真は材料のひとつ、野菊",
+    "zh": "照片是原料之一的野菊",
+    "zht": "照片是原料之一的野菊"
+  },
+  "photo_kind": "ing"
+}
