@@ -454,3 +454,4 @@ html:lang(zh-Hant) .cats a { font-weight: 700; }
 .sources a { overflow-wrap: anywhere; }
 .after > *, .hero .wrap > *, .facts > * { min-width: 0; }
 @media (max-width: 350px) { .bubble.mini { padding-inline: 1rem; } .bubble.mini .ko { font-size: 1.7rem; } .regions div { max-width: 100%; } }
+.next span { min-width: 0; } @media (max-width: 350px) { .next b { font-size: 1.5rem; } .next img { width: 84px; } }
