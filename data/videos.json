@@ -1,5 +1,29 @@
 [
   {
+    "id": "FTrudrImnZI",
+    "published": "2027-01-01T06:36:27Z",
+    "drink": "omija",
+    "title": {
+      "en": "5 omija secrets for one last sip!",
+      "ko": "마지막에 공개하는 오미자 비밀 5가지!",
+      "ja": "最後のひと口！五味子（オミジャ）の5つの秘密",
+      "zh": "最后一口！五味子的五个秘密",
+      "zht": "最後一口！五味子的五個秘密"
+    }
+  },
+  {
+    "id": "AUnjtNMfWE0",
+    "published": "2027-01-01T06:34:02Z",
+    "drink": "sikhye",
+    "title": {
+      "en": "How do you make sikhye, Korea's sweet rice drink?",
+      "ko": "밥이 음료로 변신! 외국인 친구들의 식혜 만들기",
+      "ja": "ごはんが飲みものに！シッケはどうやって作るの？",
+      "zh": "米饭变饮料！甜米露是怎么做的？",
+      "zht": "米飯變飲料！甜米露是怎麼做的？"
+    }
+  },
+  {
     "id": "94sVTT3Up30",
     "published": "2027-01-01T04:16:44Z",
     "drink": "omija",
