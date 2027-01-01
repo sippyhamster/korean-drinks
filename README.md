@@ -28,11 +28,14 @@
 | 방문자 통계 | `data/site.json` 의 `goatcounter` (통계는 sippyhamster.goatcounter.com 에 로그인해서 봄. 비우면 꺼짐) |
 | 음료 설명 | `data/drinks/` 의 음료별 파일 |
 | 술 코너 | 술별 설명은 `data/sul/` (`group` 은 빚은 술 `brew`, 소주와 내린 술 `distil`, 과일·인삼 술 `fruit`. `region` 은 `seoul` `gangwon` `chungcheong` `jeolla` `gyeongsang` `jeju` `all`. 술이 아닌 재료 사진이면 `photo_kind` 를 `ing`, 만드는 모습이면 `make`), 코너 문구와 나이 확인 창은 `data/sul_ui.json`. 첫 화면, 주문하기, 소개 영상에는 나오지 않음 |
+| 집에서 만드는 법 | 음료 파일 안의 `recipe` (있으면 페이지에 나타남) |
+| 가 볼 찻집과 양조장 | `data/places.json` (`drinks` 는 나올 페이지의 음료 id, `*sul` 은 모든 술). 문 닫은 곳은 지우기 |
+| 링크를 보낼 때 뜨는 그림 | `assets/share/음료id.jpg` (1200x630, `python3 tools/share.py` 로 다시 만듦. 없으면 공통 그림) |
 | 만드는 과정 영상 | `data/craft.json`. 다른 채널의 영상이라 지워지면 화면이 비니, 영상 번호(`yt`)와 채널 이름, 길이를 바꿔 주면 됨 |
 | 일본어·중국어 화면 문구 | `data/ui_more.json` |
 | 영상 제목과 음료 분류 | `data/videos.json` |
 | 주문하기 음성 | `assets/voice/음료id-잔수.mp3` (한 잔, 두 잔, 세 잔). 음료를 추가하면 음성 3개도 추가. 음료 파일에 `"bowl": true` 를 넣으면 그릇으로 셈 |
-| 퀴즈 문제와 문구 | 식혜 `data/quiz.json`, 오미자 `data/quiz-omija.json` (`ok` 는 정답 번호, 0부터 셈. 틀리면 정답을 보여 준 뒤 다음 문제로 넘어감) |
+| 퀴즈 문제와 문구 | 식혜 `data/quiz.json`, 오미자 `data/quiz-omija.json`, 수정과 `data/quiz-sujeonggwa.json` (`ok` 는 정답 번호, 0부터 셈. 틀리면 정답을 보여 준 뒤 다음 문제로 넘어감) |
 | 음료 사진 | `assets/photos/` 의 같은 이름 파일(720~900px)과 `assets/photos/s/` 의 작은 파일(240px). 바꾸면 둘 다 바꾸고 음료 파일의 photo 출처도 수정 |
 | 전통 배경과 전통 사진 칸 | 사진은 `assets/tradition/`, 글과 출처는 `data/tradition.json` |
 | 첫 화면 소개 영상 | `assets/intro.mp4`, 멈춘 화면은 `assets/intro.jpg`, 사진과 음악 출처는 `data/intro.json` |

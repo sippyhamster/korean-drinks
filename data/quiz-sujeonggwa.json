@@ -1,0 +1,501 @@
+{
+ "page": "quiz-sujeonggwa.html",
+ "share": "assets/share-quiz-sujeonggwa.jpg",
+ "drink": "sujeonggwa",
+ "ui": {
+  "en": {
+   "title": "The Sujeonggwa Quiz: can you get all 8? | Sippy Hamster",
+   "meta": "Eight quick questions about sujeonggwa, Korea's cinnamon and ginger drink. Play free, see your score and share it.",
+   "h1a": "The sujeonggwa",
+   "h1b": "quiz",
+   "lead": "Eight quick questions about the Korean drink that looks like cola. No sign-up, about one minute.",
+   "start": "Start the quiz",
+   "of": "Question {a} of {b}",
+   "yes": "Correct!",
+   "no": "Not quite!",
+   "next": "Next question",
+   "end": "See my score",
+   "score": "You got {a} out of {b}",
+   "ranks": [
+    "Your first sip! Watch the videos and try again.",
+    "Nice sipping! You are almost there.",
+    "So close to perfect!",
+    "Perfect! You are a sujeonggwa master."
+   ],
+   "share": "Share my score",
+   "shared": "Copied. Paste it anywhere!",
+   "share_text": "I got {a} out of {b} on the sujeonggwa quiz! Can you beat me?",
+   "again": "Play again",
+   "watch": "Watch the sujeonggwa videos",
+   "read": "Read about sujeonggwa",
+   "band": "New: the sujeonggwa quiz. Can you get all 8?",
+   "play": "Play now",
+   "nojs": "Please turn on JavaScript to play the quiz.",
+   "photos": "Quiz photos",
+   "ans": "The answer is: {x}"
+  },
+  "ko": {
+   "title": "수정과 퀴즈: 8문제 다 맞힐 수 있어요? | Sippy Hamster",
+   "meta": "콜라처럼 보이는 전통 음료, 수정과에 대한 짧은 퀴즈 8문제. 무료로 풀고 점수를 친구와 나눠 보세요.",
+   "h1a": "수정과",
+   "h1b": "퀴즈",
+   "lead": "콜라처럼 보이는 전통 음료, 수정과에 대한 짧은 퀴즈 8문제예요. 가입 없이 1분이면 끝나요.",
+   "start": "퀴즈 시작하기",
+   "of": "{b}문제 중 {a}번째",
+   "yes": "정답이에요!",
+   "no": "아쉬워요!",
+   "next": "다음 문제",
+   "end": "내 점수 보기",
+   "score": "{b}문제 중 {a}개를 맞혔어요",
+   "ranks": [
+    "수정과 첫 모금! 영상을 보고 다시 도전해 보세요.",
+    "꽤 잘 아시네요! 조금만 더요.",
+    "아깝다, 거의 다 맞혔어요!",
+    "만점! 수정과 박사님이에요."
+   ],
+   "share": "내 점수 공유하기",
+   "shared": "복사했어요. 원하는 곳에 붙여 넣으세요!",
+   "share_text": "수정과 퀴즈 {b}문제 중 {a}개 맞혔어요! 저를 이길 수 있어요?",
+   "again": "다시 풀기",
+   "watch": "수정과 영상 보기",
+   "read": "수정과 이야기 읽기",
+   "band": "새로 나왔어요: 수정과 퀴즈! 8문제 다 맞힐 수 있어요?",
+   "play": "풀어 보기",
+   "nojs": "퀴즈를 풀려면 자바스크립트를 켜 주세요.",
+   "photos": "퀴즈 사진",
+   "ans": "정답: {x}"
+  },
+  "ja": {
+   "title": "スジョングァクイズ：8問ぜんぶ正解できる？ | Sippy Hamster",
+   "meta": "コーラみたいな韓国の伝統飲料、スジョングァ（수정과）のミニクイズ8問。無料で遊んで、点数をシェアしよう。",
+   "h1a": "スジョングァ",
+   "h1b": "クイズ",
+   "lead": "コーラみたいな見た目の伝統飲料、スジョングァのミニクイズ8問。登録なし、約1分で終わります。",
+   "start": "クイズを始める",
+   "of": "{b}問中 {a}問目",
+   "yes": "正解！",
+   "no": "残念！",
+   "next": "次の問題",
+   "end": "点数を見る",
+   "score": "{b}問中 {a}問正解",
+   "ranks": [
+    "スジョングァはじめの一口！動画を見てもう一度どうぞ。",
+    "なかなか詳しいですね！あと少し。",
+    "惜しい！ほぼ満点です。",
+    "満点！あなたはスジョングァ博士です。"
+   ],
+   "share": "点数をシェア",
+   "shared": "コピーしました。好きな場所に貼り付けてください！",
+   "share_text": "スジョングァクイズで{b}問中{a}問正解！あなたは何問できる？",
+   "again": "もう一度",
+   "watch": "スジョングァの動画を見る",
+   "read": "スジョングァについて読む",
+   "band": "新登場：スジョングァクイズ！8問ぜんぶ正解できる？",
+   "play": "挑戦する",
+   "nojs": "クイズで遊ぶには JavaScript をオンにしてください。",
+   "photos": "クイズの写真",
+   "ans": "正解：{x}"
+  },
+  "zh": {
+   "title": "水正果小测验：8题能全对吗？ | Sippy Hamster",
+   "meta": "关于韩国水正果（수정과）的8道小题。免费玩，看看得分，分享给朋友。",
+   "h1a": "水正果",
+   "h1b": "小测验",
+   "lead": "关于看起来像可乐的韩国传统饮料的8道小题。无需注册，大约一分钟。",
+   "start": "开始答题",
+   "of": "第 {a} 题，共 {b} 题",
+   "yes": "答对了！",
+   "no": "差一点！",
+   "next": "下一题",
+   "end": "查看得分",
+   "score": "{b} 题答对 {a} 题",
+   "ranks": [
+    "第一口水正果！看看视频再来一次吧。",
+    "很不错！再加把劲。",
+    "好可惜，差一点就满分！",
+    "满分！你是水正果达人。"
+   ],
+   "share": "分享我的得分",
+   "shared": "已复制，粘贴到任何地方吧！",
+   "share_text": "韩国水正果小测验 {b} 题我答对了 {a} 题！你能超过我吗？",
+   "again": "再玩一次",
+   "watch": "观看水正果视频",
+   "read": "了解水正果",
+   "band": "新上线：水正果小测验！8题能全对吗？",
+   "play": "马上玩",
+   "nojs": "请开启 JavaScript 后再玩。",
+   "photos": "测验照片",
+   "ans": "正确答案：{x}"
+  },
+  "zht": {
+   "title": "水正果小測驗：8題能全對嗎？ | Sippy Hamster",
+   "meta": "關於韓國水正果（수정과）的8道小題。免費玩，看看分數，分享給朋友。",
+   "h1a": "水正果",
+   "h1b": "小測驗",
+   "lead": "關於看起來像可樂的韓國傳統飲料的8道小題。不用註冊，大約一分鐘。",
+   "start": "開始作答",
+   "of": "第 {a} 題，共 {b} 題",
+   "yes": "答對了！",
+   "no": "差一點！",
+   "next": "下一題",
+   "end": "看我的分數",
+   "score": "{b} 題答對 {a} 題",
+   "ranks": [
+    "第一口水正果！看看影片再來一次吧。",
+    "很不錯！再加把勁。",
+    "好可惜，差一點就滿分！",
+    "滿分！你是水正果達人。"
+   ],
+   "share": "分享我的分數",
+   "shared": "已複製，貼到任何地方吧！",
+   "share_text": "韓國水正果小測驗 {b} 題我答對了 {a} 題！你能贏過我嗎？",
+   "again": "再玩一次",
+   "watch": "觀看水正果影片",
+   "read": "認識水正果",
+   "band": "新上線：水正果小測驗！8題能全對嗎？",
+   "play": "馬上玩",
+   "nojs": "請開啟 JavaScript 後再玩。",
+   "photos": "測驗照片",
+   "ans": "正確答案：{x}"
+  }
+ },
+ "questions": [
+  {
+   "photo": "quiz/suj-cup",
+   "ok": 1,
+   "q": {
+    "en": "It looks like cola. What makes sujeonggwa brown and spicy?",
+    "ko": "콜라처럼 보이는 수정과, 무엇으로 맛을 낼까요?",
+    "ja": "コーラみたいなスジョングァ。味のもとは？",
+    "zh": "看起来像可乐的水正果，味道来自什么？",
+    "zht": "看起來像可樂的水正果，味道來自什麼？"
+   },
+   "a": [
+    {
+     "en": "Coffee and sugar",
+     "ko": "커피와 설탕",
+     "ja": "コーヒーと砂糖",
+     "zh": "咖啡和糖",
+     "zht": "咖啡和糖"
+    },
+    {
+     "en": "Cinnamon and ginger",
+     "ko": "계피와 생강",
+     "ja": "シナモンと生姜",
+     "zh": "肉桂和生姜",
+     "zht": "肉桂和生薑"
+    },
+    {
+     "en": "Soy sauce and honey",
+     "ko": "간장과 꿀",
+     "ja": "しょうゆとはちみつ",
+     "zh": "酱油和蜂蜜",
+     "zht": "醬油和蜂蜜"
+    }
+   ]
+  },
+  {
+   "photo": "sujeonggwa",
+   "ok": 0,
+   "q": {
+    "en": "Something soft is waiting at the bottom. What is it?",
+    "ko": "바닥에 말랑한 것이 숨어 있어요. 무엇일까요?",
+    "ja": "底にやわらかいものが。これは何？",
+    "zh": "碗底藏着软软的东西，是什么？",
+    "zht": "碗底藏著軟軟的東西，是什麼？"
+   },
+   "a": [
+    {
+     "en": "A dried persimmon",
+     "ko": "곶감",
+     "ja": "干し柿",
+     "zh": "柿饼",
+     "zht": "柿餅"
+    },
+    {
+     "en": "A rice cake",
+     "ko": "떡",
+     "ja": "お餅",
+     "zh": "年糕",
+     "zht": "年糕"
+    },
+    {
+     "en": "A date",
+     "ko": "대추",
+     "ja": "なつめ",
+     "zh": "红枣",
+     "zht": "紅棗"
+    }
+   ]
+  },
+  {
+   "photo": "quiz/suj-cinnamon",
+   "ok": 2,
+   "q": {
+    "en": "Cinnamon and ginger are often simmered in separate pots. Why?",
+    "ko": "계피와 생강은 따로 끓이기도 해요. 왜일까요?",
+    "ja": "シナモンと生姜は別々に煮ることも。なぜ？",
+    "zh": "肉桂和生姜常常分开煮，为什么？",
+    "zht": "肉桂和生薑常常分開煮，為什麼？"
+   },
+   "a": [
+    {
+     "en": "Together they would fizz",
+     "ko": "같이 끓이면 거품이 나서",
+     "ja": "一緒だと泡立つから",
+     "zh": "一起煮会冒泡",
+     "zht": "一起煮會冒泡"
+    },
+    {
+     "en": "Together they turn blue",
+     "ko": "같이 끓이면 파랗게 변해서",
+     "ja": "一緒だと青くなるから",
+     "zh": "一起煮会变蓝",
+     "zht": "一起煮會變藍"
+    },
+    {
+     "en": "Together their scents get weaker",
+     "ko": "같이 끓이면 서로 향이 약해져서",
+     "ja": "一緒だと香りが弱くなるから",
+     "zh": "一起煮香味会互相减弱",
+     "zht": "一起煮香味會互相減弱"
+    }
+   ]
+  },
+  {
+   "photo": "quiz/ice",
+   "ok": 0,
+   "q": {
+    "en": "Does sujeonggwa contain alcohol?",
+    "ko": "수정과에는 술이 들어 있을까요?",
+    "ja": "スジョングァにお酒は入っている？",
+    "zh": "水正果含酒精吗？",
+    "zht": "水正果含酒精嗎？"
+   },
+   "a": [
+    {
+     "en": "No, none",
+     "ko": "아니요, 없어요",
+     "ja": "いいえ、入っていません",
+     "zh": "不含",
+     "zht": "不含"
+    },
+    {
+     "en": "Yes, like beer",
+     "ko": "네, 맥주만큼요",
+     "ja": "はい、ビールくらい",
+     "zh": "含，和啤酒差不多",
+     "zht": "含，和啤酒差不多"
+    },
+    {
+     "en": "Only in winter",
+     "ko": "겨울에만 넣어요",
+     "ja": "冬だけ入れます",
+     "zh": "只有冬天才加",
+     "zht": "只有冬天才加"
+    }
+   ]
+  },
+  {
+   "photo": "quiz/suj-hanbok",
+   "ok": 1,
+   "q": {
+    "en": "Families used to have it ready for guests on a big holiday. Which one?",
+    "ko": "손님에게 내려고 집집마다 준비하던 명절은 언제일까요?",
+    "ja": "お客さまのために用意した祝日は？",
+    "zh": "从前家家户户会在哪个节日备好它招待客人？",
+    "zht": "從前家家戶戶會在哪個節日備好它招待客人？"
+   },
+   "a": [
+    {
+     "en": "Christmas",
+     "ko": "크리스마스",
+     "ja": "クリスマス",
+     "zh": "圣诞节",
+     "zht": "聖誕節"
+    },
+    {
+     "en": "Seollal, the Lunar New Year",
+     "ko": "설날",
+     "ja": "ソルラル（旧正月）",
+     "zh": "春节（설날）",
+     "zht": "春節（설날）"
+    },
+    {
+     "en": "Halloween",
+     "ko": "핼러윈",
+     "ja": "ハロウィン",
+     "zh": "万圣节",
+     "zht": "萬聖節"
+    }
+   ]
+  },
+  {
+   "photo": "quiz/suj-gotgam",
+   "ok": 2,
+   "q": {
+    "en": "Which drink was often set out right next to sujeonggwa?",
+    "ko": "수정과와 나란히 내던 음료는 무엇일까요?",
+    "ja": "スジョングァと並べて出した飲みものは？",
+    "zh": "常和水正果摆在一起的饮料是？",
+    "zht": "常和水正果擺在一起的飲料是？"
+   },
+   "a": [
+    {
+     "en": "Barley tea",
+     "ko": "보리차",
+     "ja": "麦茶",
+     "zh": "大麦茶",
+     "zht": "大麥茶"
+    },
+    {
+     "en": "Cola",
+     "ko": "콜라",
+     "ja": "コーラ",
+     "zh": "可乐",
+     "zht": "可樂"
+    },
+    {
+     "en": "Sikhye, the sweet rice drink",
+     "ko": "식혜",
+     "ja": "シッケ（甘いお米の飲みもの）",
+     "zh": "甜米露（식혜）",
+     "zht": "甜米露（식혜）"
+    }
+   ]
+  },
+  {
+   "photo": "quiz/suj-pinenut",
+   "ok": 0,
+   "q": {
+    "en": "What are the small pale seeds floating on top?",
+    "ko": "위에 동동 띄우는 작은 씨앗은 무엇일까요?",
+    "ja": "上に浮かべる小さな実は？",
+    "zh": "上面漂着的小果仁是什么？",
+    "zht": "上面漂著的小果仁是什麼？"
+   },
+   "a": [
+    {
+     "en": "Pine nuts",
+     "ko": "잣",
+     "ja": "松の実",
+     "zh": "松子",
+     "zht": "松子"
+    },
+    {
+     "en": "Peanuts",
+     "ko": "땅콩",
+     "ja": "ピーナッツ",
+     "zh": "花生",
+     "zht": "花生"
+    },
+    {
+     "en": "Sunflower seeds",
+     "ko": "해바라기씨",
+     "ja": "ひまわりの種",
+     "zh": "葵花籽",
+     "zht": "葵花籽"
+    }
+   ]
+  },
+  {
+   "photo": "quiz/suj-table",
+   "ok": 1,
+   "q": {
+    "en": "How do you order TWO cups of sujeonggwa?",
+    "ko": "수정과 두 잔을 주문할 때는 뭐라고 할까요?",
+    "ja": "スジョングァを2杯注文するには？",
+    "zh": "怎么点两杯水正果？",
+    "zht": "怎麼點兩杯水正果？"
+   },
+   "a": [
+    {
+     "en": "Sujeonggwa han jan juseyo! (수정과 한 잔 주세요!)",
+     "ko": "수정과 한 잔 주세요!",
+     "ja": "スジョングァ ハン ジャン ジュセヨ！（수정과 한 잔 주세요!）",
+     "zh": "수정과 한 잔 주세요! (han jan)",
+     "zht": "수정과 한 잔 주세요! (han jan)"
+    },
+    {
+     "en": "Sujeonggwa du jan juseyo! (수정과 두 잔 주세요!)",
+     "ko": "수정과 두 잔 주세요!",
+     "ja": "スジョングァ トゥ ジャン ジュセヨ！（수정과 두 잔 주세요!）",
+     "zh": "수정과 두 잔 주세요! (du jan)",
+     "zht": "수정과 두 잔 주세요! (du jan)"
+    },
+    {
+     "en": "Sujeonggwa se jan juseyo! (수정과 세 잔 주세요!)",
+     "ko": "수정과 세 잔 주세요!",
+     "ja": "スジョングァ セ ジャン ジュセヨ！（수정과 세 잔 주세요!）",
+     "zh": "수정과 세 잔 주세요! (se jan)",
+     "zht": "수정과 세 잔 주세요! (se jan)"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  [
+   "Sujeonggwa cup",
+   "Richy!",
+   "https://commons.wikimedia.org/wiki/File:Korean_fruit_punch-Sujeonggwa-01.jpg",
+   "CC BY-SA 2.0",
+   "https://creativecommons.org/licenses/by-sa/2.0/"
+  ],
+  [
+   "Sujeonggwa",
+   "lazy fri13th",
+   "https://commons.wikimedia.org/wiki/File:Sujeonggwa.jpg",
+   "CC BY 2.0",
+   "https://creativecommons.org/licenses/by/2.0/"
+  ],
+  [
+   "Cinnamon",
+   "Kjokkenutstyr",
+   "https://commons.wikimedia.org/wiki/File:001-Cinnamon.jpg",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0/"
+  ],
+  [
+   "Ice",
+   "Unsplash",
+   "",
+   "Unsplash License",
+   "https://unsplash.com/license"
+  ],
+  [
+   "Hanbok",
+   "Andamy",
+   "https://commons.wikimedia.org/wiki/File:Two_girls_wearing_traditional_Korean_costumes_in_Gyeongbokgung%2Cthe_Seoul_palace_01.jpg",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0/"
+  ],
+  [
+   "Drying persimmons",
+   "zzangedit",
+   "https://commons.wikimedia.org/wiki/File:Gotgam_dying_in_Hahoe_Village.jpg",
+   "CC0",
+   "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  [
+   "Pine nuts on top",
+   "abex",
+   "https://commons.wikimedia.org/wiki/File:Korean.tea-Sujeonggwa-01.jpg",
+   "CC BY-SA 2.0",
+   "https://creativecommons.org/licenses/by-sa/2.0/"
+  ],
+  [
+   "Sujeonggwa bowl",
+   "gliuoo",
+   "https://commons.wikimedia.org/wiki/File:Korean_fruit_punch-Sujeonggwa-02.jpg",
+   "CC BY-SA 2.0",
+   "https://creativecommons.org/licenses/by-sa/2.0/"
+  ],
+  [
+   "Share image: dried persimmon",
+   "Hyeon-Jeong Suk",
+   "https://commons.wikimedia.org/wiki/File:Gotgam_(dried_persimmon).jpg",
+   "CC BY 2.0",
+   "https://creativecommons.org/licenses/by/2.0/"
+  ]
+ ]
+}

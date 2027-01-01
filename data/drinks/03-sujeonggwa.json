@@ -141,5 +141,114 @@
     "author": "lazy fri13th",
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "recipe": {
+    "serves": {
+      "en": "About 10 cups",
+      "ko": "약 10잔",
+      "ja": "約10杯分",
+      "zh": "约10杯",
+      "zht": "約10杯"
+    },
+    "time": {
+      "en": "1 hour, plus cooling",
+      "ko": "1시간, 그리고 식히는 시간",
+      "ja": "1時間と冷ます時間",
+      "zh": "1小时，另加放凉时间",
+      "zht": "1小時，另加放涼時間"
+    },
+    "yield": 10,
+    "iso": "PT1H",
+    "ing": [
+      {
+        "en": "60 g cinnamon sticks",
+        "ko": "통계피 60g",
+        "ja": "シナモンスティック 60g",
+        "zh": "肉桂棒 60克",
+        "zht": "肉桂棒 60克"
+      },
+      {
+        "en": "100 g fresh ginger",
+        "ko": "생강 100g",
+        "ja": "生の生姜 100g",
+        "zh": "生姜 100克",
+        "zht": "生薑 100克"
+      },
+      {
+        "en": "3 litres water",
+        "ko": "물 3L",
+        "ja": "水 3L",
+        "zh": "水 3升",
+        "zht": "水 3升"
+      },
+      {
+        "en": "200 g brown sugar, to taste",
+        "ko": "황설탕 200g (입맛에 맞게)",
+        "ja": "ブラウンシュガー 200g（お好みで）",
+        "zh": "红糖或黄糖 200克（按口味）",
+        "zht": "紅糖或黃糖 200克（按口味）"
+      },
+      {
+        "en": "5 dried persimmons (gotgam) and a few pine nuts",
+        "ko": "곶감 5개, 잣 조금",
+        "ja": "干し柿 5個、松の実 少し",
+        "zh": "柿饼 5个，松子少许",
+        "zht": "柿餅 5個，松子少許"
+      }
+    ],
+    "steps": [
+      {
+        "en": "Peel the ginger and slice it thin. Rinse the cinnamon.",
+        "ko": "생강은 껍질을 벗겨 얇게 썰고, 계피는 씻어요.",
+        "ja": "生姜は皮をむいて薄切りに。シナモンは洗います。",
+        "zh": "生姜去皮切薄片，肉桂洗净。",
+        "zht": "生薑去皮切薄片，肉桂洗淨。"
+      },
+      {
+        "en": "Use two pots, 1.5 litres of water in each. Ginger in one, cinnamon in the other. Simmer for 30 to 40 minutes.",
+        "ko": "냄비 두 개에 물을 1.5L씩 담아요. 생강과 계피를 따로 넣고 약한 불로 30~40분 끓여요.",
+        "ja": "鍋を2つ用意し、水を1.5Lずつ。生姜とシナモンを別々に入れ、弱火で30〜40分煮ます。",
+        "zh": "准备两口锅，各加1.5升水，分别放生姜和肉桂，小火煮30~40分钟。",
+        "zht": "準備兩口鍋，各加1.5升水，分別放生薑和肉桂，小火煮30~40分鐘。"
+      },
+      {
+        "en": "Strain both into one pot. Add the sugar and boil for 5 more minutes.",
+        "ko": "두 물을 체에 걸러 합쳐요. 설탕을 넣고 5분 더 끓여요.",
+        "ja": "両方をこしてひとつに合わせ、砂糖を加えてさらに5分煮ます。",
+        "zh": "把两锅水过滤后倒在一起，加糖再煮5分钟。",
+        "zht": "把兩鍋水過濾後倒在一起，加糖再煮5分鐘。"
+      },
+      {
+        "en": "Chill it well in the fridge.",
+        "ko": "냉장고에서 차갑게 식혀요.",
+        "ja": "冷蔵庫でよく冷やします。",
+        "zh": "放进冰箱彻底冰凉。",
+        "zht": "放進冰箱徹底冰涼。"
+      },
+      {
+        "en": "Take the stems and seeds out of the persimmons and soak them in a little of the drink until soft. Add them just before serving, with pine nuts on top.",
+        "ko": "곶감은 꼭지와 씨를 빼고 수정과를 조금 부어 말랑하게 불려요. 내기 직전에 넣고 잣을 띄워요.",
+        "ja": "干し柿はへたと種を取り、少しの汁にひたしてやわらかくします。出す直前に入れ、松の実を浮かべます。",
+        "zh": "柿饼去蒂去籽，用少许水正果泡软。上桌前放进去，再撒上松子。",
+        "zht": "柿餅去蒂去籽，用少許水正果泡軟。上桌前放進去，再撒上松子。"
+      }
+    ],
+    "tip": {
+      "en": "Too strong? Add cold water. Every cinnamon is different.",
+      "ko": "너무 진하면 찬물을 타세요. 계피마다 향의 세기가 달라요.",
+      "ja": "濃すぎたら冷たい水で調整を。シナモンは種類で強さが違います。",
+      "zh": "太浓就加点冷水。每种肉桂的味道强弱都不同。",
+      "zht": "太濃就加點冷水。每種肉桂的味道強弱都不同。"
+    },
+    "src": [
+      [
+        "Beyond Kimchee: Sujeonggwa",
+        "https://www.beyondkimchee.com/korean-cinnamon-ginger-punch-sujeonggwa/"
+      ],
+      [
+        "My Korean Kitchen: Sujeonggwa",
+        "https://mykoreankitchen.com/wprm_print/9253"
+      ]
+    ]
   }
 }

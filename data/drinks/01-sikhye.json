@@ -172,5 +172,118 @@
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
   },
-  "say_ja": "シッケ"
+  "say_ja": "シッケ",
+  "recipe": {
+    "serves": {
+      "en": "About 10 cups",
+      "ko": "약 10잔",
+      "ja": "約10杯分",
+      "zh": "约10杯",
+      "zht": "約10杯"
+    },
+    "time": {
+      "en": "About 8 hours, mostly waiting",
+      "ko": "8시간쯤, 대부분 기다리는 시간",
+      "ja": "約8時間（ほとんど待つ時間）",
+      "zh": "约8小时，大多是等待",
+      "zht": "約8小時，大多是等待"
+    },
+    "yield": 10,
+    "iso": "PT8H",
+    "ing": [
+      {
+        "en": "200 g barley malt powder (yeotgireum)",
+        "ko": "엿기름가루 200g",
+        "ja": "麦芽粉（ヨッキルム）200g",
+        "zh": "麦芽粉（엿기름）200克",
+        "zht": "麥芽粉（엿기름）200克"
+      },
+      {
+        "en": "3 litres lukewarm water",
+        "ko": "미지근한 물 3L",
+        "ja": "ぬるま湯 3L",
+        "zh": "温水 3升",
+        "zht": "溫水 3升"
+      },
+      {
+        "en": "300 g cooked white rice, on the firm side",
+        "ko": "되게 지은 밥 300g",
+        "ja": "かために炊いたご飯 300g",
+        "zh": "煮得偏硬的米饭 300克",
+        "zht": "煮得偏硬的米飯 300克"
+      },
+      {
+        "en": "150 g sugar, to taste",
+        "ko": "설탕 150g (입맛에 맞게)",
+        "ja": "砂糖 150g（お好みで）",
+        "zh": "糖 150克（按口味）",
+        "zht": "糖 150克（按口味）"
+      },
+      {
+        "en": "Pine nuts, if you like",
+        "ko": "잣 조금 (없어도 돼요)",
+        "ja": "松の実 少し（なくてもOK）",
+        "zh": "松子少许（可不放）",
+        "zht": "松子少許（可不放）"
+      }
+    ],
+    "steps": [
+      {
+        "en": "Soak the malt in the water for 1 hour. Rub it with your hands, then strain.",
+        "ko": "엿기름을 물에 1시간 불려요. 손으로 주물러 준 뒤 체에 걸러요.",
+        "ja": "麦芽粉を1時間ひたし、手でもみ洗いしてからこします。",
+        "zh": "麦芽粉在水里泡1小时，用手揉一揉，再过滤。",
+        "zht": "麥芽粉在水裡泡1小時，用手揉一揉，再過濾。"
+      },
+      {
+        "en": "Let it settle for 2 hours. You want only the clear water on top.",
+        "ko": "2시간 가라앉혀요. 위의 맑은 물만 쓸 거예요.",
+        "ja": "2時間おいて沈めます。使うのは上の澄んだ水だけ。",
+        "zh": "静置2小时让它沉淀，只用上面清澈的水。",
+        "zht": "靜置2小時讓它沉澱，只用上面清澈的水。"
+      },
+      {
+        "en": "Put the rice in a rice cooker and pour in the clear water. Set it to keep warm, not cook, for 4 to 5 hours (60 to 70°C).",
+        "ko": "밥솥에 밥을 넣고 맑은 물을 부어요. 취사 말고 보온으로 4~5시간 둬요(60~70도).",
+        "ja": "炊飯器にご飯と澄んだ水を入れ、「炊飯」ではなく「保温」で4〜5時間（60〜70℃）。",
+        "zh": "把米饭和清水放进电饭锅，选“保温”而不是“煮饭”，放4~5小时（60~70℃）。",
+        "zht": "把米飯和清水放進電鍋，選「保溫」而不是「煮飯」，放4~5小時（60~70℃）。"
+      },
+      {
+        "en": "A few grains float? It is ready. Scoop out the rice, rinse it in cold water and chill it.",
+        "ko": "밥알이 몇 개 떠오르면 다 된 거예요. 밥알을 건져 찬물에 헹구고 차게 둬요.",
+        "ja": "米粒がいくつか浮いてきたら完成の合図。米をすくって冷水で洗い、冷やしておきます。",
+        "zh": "有几粒米浮起来就好了。捞出米粒，用冷水冲洗，放凉备用。",
+        "zht": "有幾粒米浮起來就好了。撈出米粒，用冷水沖洗，放涼備用。"
+      },
+      {
+        "en": "Boil the liquid with the sugar for 10 minutes and skim the foam. Chill it, then float the rice on top.",
+        "ko": "남은 물에 설탕을 넣고 10분 끓이며 거품을 걷어요. 차게 식힌 뒤 밥알을 띄워요.",
+        "ja": "残った汁に砂糖を加えて10分煮立て、あくを取ります。よく冷やし、米粒を浮かべます。",
+        "zh": "剩下的汁加糖煮10分钟，撇去浮沫。放凉后，把米粒撒在上面。",
+        "zht": "剩下的汁加糖煮10分鐘，撇去浮沫。放涼後，把米粒撒在上面。"
+      }
+    ],
+    "tip": {
+      "en": "Small rice cooker? Halve everything. Keep it in the fridge and finish it within a few days.",
+      "ko": "밥솥이 작으면 모두 반으로 줄이세요. 냉장고에 두고 며칠 안에 드세요.",
+      "ja": "炊飯器が小さいときは全部半分に。冷蔵庫で保存し、数日で飲みきってください。",
+      "zh": "电饭锅小的话，材料全部减半。放冰箱保存，几天内喝完。",
+      "zht": "電鍋小的話，材料全部減半。放冰箱儲存，幾天內喝完。"
+    },
+    "src": [
+      [
+        "My Korean Kitchen: Sikhye",
+        "https://mykoreankitchen.com/sikhye/"
+      ],
+      [
+        "Kimchimari: Sikhye",
+        "https://kimchimari.com/sweet-rice-punch/"
+      ],
+      [
+        "Maangchi: Sikhye",
+        "https://www.maangchi.com/recipe/sikhye"
+      ]
+    ]
+  }
 }

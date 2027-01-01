@@ -1,0 +1,640 @@
+{
+ "설명": "음료·술 페이지의 '직접 마셔 보러 가요' 칸. drinks 는 나올 페이지의 음료 id (*sul 은 모든 술). 문을 닫은 곳은 지우면 됨. 만드는 법은 음료 파일의 recipe",
+ "ui": {
+  "h": {
+   "en": "Go and taste it",
+   "ko": "직접 마셔 보러 가요",
+   "ja": "飲みに行こう",
+   "zh": "去尝一尝",
+   "zht": "去嘗一嘗"
+  },
+  "sul_h": {
+   "en": "Go and see it",
+   "ko": "직접 만나러 가요",
+   "ja": "会いに行こう",
+   "zh": "去现场看看",
+   "zht": "去現場看看"
+  },
+  "map": {
+   "en": "Open in Google Maps",
+   "ko": "구글 지도에서 보기",
+   "ja": "Googleマップで見る",
+   "zh": "在 Google 地图中查看",
+   "zht": "在 Google 地圖中檢視"
+  },
+  "src": {
+   "en": "Source",
+   "ko": "출처",
+   "ja": "出典",
+   "zh": "来源",
+   "zht": "來源"
+  },
+  "note": {
+   "en": "Checked in January 2027. Hours change, so check before you go.",
+   "ko": "2027년 1월에 확인했어요. 시간이 바뀔 수 있으니 가기 전에 확인하세요.",
+   "ja": "2027年1月確認。営業時間は変わることがあるので、行く前に確認を。",
+   "zh": "2027年1月确认。营业时间可能变动，出发前请再确认。",
+   "zht": "2027年1月確認。營業時間可能變動，出發前請再確認。"
+  },
+  "recipe_h": {
+   "en": "Make {n} at home",
+   "ko": "집에서 만드는 {n}",
+   "ja": "おうちで作る{n}",
+   "zh": "在家做{n}",
+   "zht": "在家做{n}"
+  },
+  "need": {
+   "en": "You need",
+   "ko": "재료",
+   "ja": "材料",
+   "zh": "材料",
+   "zht": "材料"
+  },
+  "how": {
+   "en": "How to",
+   "ko": "만드는 법",
+   "ja": "作り方",
+   "zh": "做法",
+   "zht": "做法"
+  },
+  "tip": {
+   "en": "Tip",
+   "ko": "도움말",
+   "ja": "コツ",
+   "zh": "小提示",
+   "zht": "小提示"
+  },
+  "rsrc": {
+   "en": "Recipes compared",
+   "ko": "비교한 만드는 법",
+   "ja": "参考にしたレシピ",
+   "zh": "参考的做法",
+   "zht": "參考的做法"
+  }
+ },
+ "places": [
+  {
+   "drinks": [
+    "omija",
+    "saenggang-cha",
+    "daechu-cha",
+    "ssanghwa-cha"
+   ],
+   "ko": "전통다원",
+   "name": {
+    "en": "Dawon, traditional tea garden",
+    "ko": "전통다원",
+    "ja": "伝統茶院（チョントン・ダウォン）",
+    "zh": "传统茶院（전통다원）",
+    "zht": "傳統茶院（전통다원）"
+   },
+   "city": {
+    "en": "Insadong, Seoul",
+    "ko": "서울 인사동",
+    "ja": "ソウル・仁寺洞",
+    "zh": "首尔仁寺洞",
+    "zht": "首爾仁寺洞"
+   },
+   "note": {
+    "en": "A hanok teahouse in the garden of the Kyung-in Museum of Fine Art. Sit inside or out.",
+    "ko": "경인미술관 마당에 있는 한옥 찻집이에요. 방에도 마당에도 앉을 수 있어요.",
+    "ja": "耕仁美術館の庭にある韓屋の茶屋。室内でも庭でも。",
+    "zh": "位于耕仁美术馆院子里的韩屋茶馆，室内和院子都能坐。",
+    "zht": "位於耕仁美術館院子裡的韓屋茶館，室內和院子都能坐。"
+   },
+   "src": [
+    "Korea Tourism data: Dawon",
+    "https://www.ktriptips.com/eng/food/1945709"
+   ]
+  },
+  {
+   "drinks": [
+    "daechu-cha",
+    "ssanghwa-cha"
+   ],
+   "ko": "수연산방",
+   "name": {
+    "en": "Suyeon Sanbang",
+    "ko": "수연산방",
+    "ja": "寿硯山房（スヨン・サンバン）",
+    "zh": "寿砚山房（수연산방）",
+    "zht": "壽硯山房（수연산방）"
+   },
+   "city": {
+    "en": "Seongbuk-dong, Seoul",
+    "ko": "서울 성북동",
+    "ja": "ソウル・城北洞",
+    "zh": "首尔城北洞",
+    "zht": "首爾城北洞"
+   },
+   "note": {
+    "en": "Once the home of the writer Lee Tae-jun. His granddaughter now runs it as a teahouse.",
+    "ko": "소설가 이태준이 살던 한옥이에요. 지금은 손녀가 찻집으로 운영해요.",
+    "ja": "作家・李泰俊が暮らした韓屋。今は孫娘が茶屋にしています。",
+    "zh": "作家李泰俊住过的韩屋，如今由他的孙女经营成茶馆。",
+    "zht": "作家李泰俊住過的韓屋，如今由他的孫女經營成茶館。"
+   },
+   "src": [
+    "VISITKOREA: Sooyeon Sanbang",
+    "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=81717"
+   ]
+  },
+  {
+   "drinks": [
+    "ssanghwa-cha"
+   ],
+   "ko": "정읍 쌍화차거리",
+   "name": {
+    "en": "Jeongeup Ssanghwa-cha Street",
+    "ko": "정읍 쌍화차거리",
+    "ja": "井邑・双和茶通り",
+    "zh": "井邑双和茶街",
+    "zht": "井邑雙和茶街"
+   },
+   "city": {
+    "en": "Jeongeup",
+    "ko": "전북 정읍",
+    "ja": "全北・井邑",
+    "zh": "全北井邑",
+    "zht": "全北井邑"
+   },
+   "note": {
+    "en": "A whole street of teahouses that simmer ssanghwa-cha. Some have been open for over 30 years.",
+    "ko": "쌍화차를 달이는 찻집이 모여 있는 거리예요. 30년이 넘은 집도 있어요.",
+    "ja": "双和茶を煮出す茶屋が並ぶ通り。30年以上続く店もあります。",
+    "zh": "一整条街都是熬双和茶的茶馆，有的已经开了三十多年。",
+    "zht": "一整條街都是熬雙和茶的茶館，有的已經開了三十多年。"
+   },
+   "src": [
+    "VISITKOREA: Jeongeup Ssanghwacha Street",
+    "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=190662"
+   ]
+  },
+  {
+   "drinks": [
+    "omija"
+   ],
+   "ko": "문경오미자테마터널",
+   "name": {
+    "en": "Mungyeong Omija Theme Tunnel",
+    "ko": "문경오미자테마터널",
+    "ja": "聞慶オミジャ・テーマトンネル",
+    "zh": "闻庆五味子主题隧道",
+    "zht": "聞慶五味子主題隧道"
+   },
+   "city": {
+    "en": "Mungyeong",
+    "ko": "경북 문경",
+    "ja": "慶北・聞慶",
+    "zh": "庆北闻庆",
+    "zht": "慶北聞慶"
+   },
+   "note": {
+    "en": "An old coal-train tunnel, 540 m long, with lights, art and omija products. Closed on Mondays.",
+    "ko": "석탄 열차가 다니던 540m 터널이에요. 불빛과 그림을 보고 오미자 제품도 살 수 있어요. 월요일은 쉬어요.",
+    "ja": "石炭列車が走った540mのトンネル。光やアートのほか、オミジャ製品も買えます。月曜休み。",
+    "zh": "昔日的运煤火车隧道，长540米，有灯光和艺术装置，也卖五味子产品。周一休息。",
+    "zht": "昔日的運煤火車隧道，長540米，有燈光和藝術裝置，也賣五味子產品。週一休息。"
+   },
+   "src": [
+    "VISITKOREA: Mungyeong Omija Theme Tunnel",
+    "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=193535"
+   ]
+  },
+  {
+   "drinks": [
+    "makgeolli"
+   ],
+   "ko": "신평양조장",
+   "name": {
+    "en": "Shinpyeong Brewery",
+    "ko": "신평양조장",
+    "ja": "新平醸造場",
+    "zh": "新平酿造场",
+    "zht": "新平釀造場"
+   },
+   "city": {
+    "en": "Dangjin",
+    "ko": "충남 당진",
+    "ja": "忠南・唐津",
+    "zh": "忠南唐津",
+    "zht": "忠南唐津"
+   },
+   "note": {
+    "en": "You can visit the brewery. Ask about tours and tastings first.",
+    "ko": "양조장에 찾아갈 수 있어요. 견학과 시음은 먼저 문의하세요.",
+    "ja": "酒蔵を訪ねられます。見学と試飲は事前に問い合わせを。",
+    "zh": "可以参观酒坊，参观和品酒请先询问。",
+    "zht": "可以參觀酒坊，參觀和品酒請先詢問。"
+   },
+   "src": [
+    "농림축산식품부: 찾아가는 양조장 (2026.12)",
+    "https://www.mafra.go.kr/bbs/home/792/612094/download.do"
+   ]
+  },
+  {
+   "drinks": [
+    "andong-soju"
+   ],
+   "ko": "명인안동소주",
+   "name": {
+    "en": "Myungin Andong Soju",
+    "ko": "명인안동소주",
+    "ja": "名人安東焼酎",
+    "zh": "名人安东烧酒",
+    "zht": "名人安東燒酒"
+   },
+   "city": {
+    "en": "Andong",
+    "ko": "경북 안동",
+    "ja": "慶北・安東",
+    "zh": "庆北安东",
+    "zht": "慶北安東"
+   },
+   "note": {
+    "en": "You can visit the brewery. Ask about tours and tastings first.",
+    "ko": "양조장에 찾아갈 수 있어요. 견학과 시음은 먼저 문의하세요.",
+    "ja": "酒蔵を訪ねられます。見学と試飲は事前に問い合わせを。",
+    "zh": "可以参观酒坊，参观和品酒请先询问。",
+    "zht": "可以參觀酒坊，參觀和品酒請先詢問。"
+   },
+   "src": [
+    "농림축산식품부: 찾아가는 양조장 (2026.12)",
+    "https://www.mafra.go.kr/bbs/home/792/612094/download.do"
+   ]
+  },
+  {
+   "drinks": [
+    "andong-soju"
+   ],
+   "ko": "민속주안동소주",
+   "name": {
+    "en": "Minsokju Andong Soju",
+    "ko": "민속주안동소주",
+    "ja": "民俗酒安東焼酎",
+    "zh": "民俗酒安东烧酒",
+    "zht": "民俗酒安東燒酒"
+   },
+   "city": {
+    "en": "Andong",
+    "ko": "경북 안동",
+    "ja": "慶北・安東",
+    "zh": "庆北安东",
+    "zht": "慶北安東"
+   },
+   "note": {
+    "en": "You can visit the brewery. Ask about tours and tastings first.",
+    "ko": "양조장에 찾아갈 수 있어요. 견학과 시음은 먼저 문의하세요.",
+    "ja": "酒蔵を訪ねられます。見学と試飲は事前に問い合わせを。",
+    "zh": "可以参观酒坊，参观和品酒请先询问。",
+    "zht": "可以參觀酒坊，參觀和品酒請先詢問。"
+   },
+   "src": [
+    "농림축산식품부: 찾아가는 양조장 (2026.12)",
+    "https://www.mafra.go.kr/bbs/home/792/612094/download.do"
+   ]
+  },
+  {
+   "drinks": [
+    "munbaeju"
+   ],
+   "ko": "문배주양조원",
+   "name": {
+    "en": "Moonbaesool Brewery",
+    "ko": "문배주양조원",
+    "ja": "ムンベ酒醸造院",
+    "zh": "文杯酒酿造院",
+    "zht": "文杯酒釀造院"
+   },
+   "city": {
+    "en": "Gimpo",
+    "ko": "경기 김포",
+    "ja": "京畿・金浦",
+    "zh": "京畿金浦",
+    "zht": "京畿金浦"
+   },
+   "note": {
+    "en": "You can visit the brewery. Ask about tours and tastings first.",
+    "ko": "양조장에 찾아갈 수 있어요. 견학과 시음은 먼저 문의하세요.",
+    "ja": "酒蔵を訪ねられます。見学と試飲は事前に問い合わせを。",
+    "zh": "可以参观酒坊，参观和品酒请先询问。",
+    "zht": "可以參觀酒坊，參觀和品酒請先詢問。"
+   },
+   "src": [
+    "농림축산식품부: 식품명인 여행길 (2026.9)",
+    "https://www.mafra.go.kr/bbs/home/792/600203/download.do"
+   ]
+  },
+  {
+   "drinks": [
+    "gamhongno"
+   ],
+   "ko": "감홍로",
+   "name": {
+    "en": "Gamhongro",
+    "ko": "감홍로",
+    "ja": "甘紅露",
+    "zh": "甘红露酒坊",
+    "zht": "甘紅露酒坊"
+   },
+   "city": {
+    "en": "Paju",
+    "ko": "경기 파주",
+    "ja": "京畿・坡州",
+    "zh": "京畿坡州",
+    "zht": "京畿坡州"
+   },
+   "note": {
+    "en": "You can visit the brewery. Ask about tours and tastings first.",
+    "ko": "양조장에 찾아갈 수 있어요. 견학과 시음은 먼저 문의하세요.",
+    "ja": "酒蔵を訪ねられます。見学と試飲は事前に問い合わせを。",
+    "zh": "可以参观酒坊，参观和品酒请先询问。",
+    "zht": "可以參觀酒坊，參觀和品酒請先詢問。"
+   },
+   "src": [
+    "농림축산식품부: 식품명인 여행길 (2026.9)",
+    "https://www.mafra.go.kr/bbs/home/792/600203/download.do"
+   ]
+  },
+  {
+   "drinks": [
+    "igangju"
+   ],
+   "ko": "전주이강주",
+   "name": {
+    "en": "Jeonju Leegangju",
+    "ko": "전주이강주",
+    "ja": "全州梨薑酒",
+    "zh": "全州梨姜酒",
+    "zht": "全州梨姜酒"
+   },
+   "city": {
+    "en": "Jeonju",
+    "ko": "전북 전주",
+    "ja": "全北・全州",
+    "zh": "全北全州",
+    "zht": "全北全州"
+   },
+   "note": {
+    "en": "You can visit the brewery. Ask about tours and tastings first.",
+    "ko": "양조장에 찾아갈 수 있어요. 견학과 시음은 먼저 문의하세요.",
+    "ja": "酒蔵を訪ねられます。見学と試飲は事前に問い合わせを。",
+    "zh": "可以参观酒坊，参观和品酒请先询问。",
+    "zht": "可以參觀酒坊，參觀和品酒請先詢問。"
+   },
+   "src": [
+    "농림축산식품부: 식품명인 여행길 (2026.9)",
+    "https://www.mafra.go.kr/bbs/home/792/600203/download.do"
+   ]
+  },
+  {
+   "drinks": [
+    "sogokju"
+   ],
+   "ko": "한산소곡주",
+   "name": {
+    "en": "Hansan Sogokju",
+    "ko": "한산소곡주",
+    "ja": "韓山素麹酒",
+    "zh": "韩山素曲酒",
+    "zht": "韓山素麴酒"
+   },
+   "city": {
+    "en": "Seocheon",
+    "ko": "충남 서천",
+    "ja": "忠南・舒川",
+    "zh": "忠南舒川",
+    "zht": "忠南舒川"
+   },
+   "note": {
+    "en": "You can visit the brewery. Ask about tours and tastings first.",
+    "ko": "양조장에 찾아갈 수 있어요. 견학과 시음은 먼저 문의하세요.",
+    "ja": "酒蔵を訪ねられます。見学と試飲は事前に問い合わせを。",
+    "zh": "可以参观酒坊，参观和品酒请先询问。",
+    "zht": "可以參觀酒坊，參觀和品酒請先詢問。"
+   },
+   "src": [
+    "농림축산식품부: 찾아가는 양조장 (2026.12)",
+    "https://www.mafra.go.kr/bbs/home/792/612094/download.do"
+   ]
+  },
+  {
+   "drinks": [
+    "geumjeong-makgeolli"
+   ],
+   "ko": "금정산성토산주",
+   "name": {
+    "en": "Geumjeongsanseong Tosanju",
+    "ko": "금정산성토산주",
+    "ja": "金井山城土産酒",
+    "zh": "金井山城土产酒",
+    "zht": "金井山城土產酒"
+   },
+   "city": {
+    "en": "Busan",
+    "ko": "부산 금정구",
+    "ja": "釜山・金井区",
+    "zh": "釜山金井区",
+    "zht": "釜山金井區"
+   },
+   "note": {
+    "en": "You can visit the brewery. Ask about tours and tastings first.",
+    "ko": "양조장에 찾아갈 수 있어요. 견학과 시음은 먼저 문의하세요.",
+    "ja": "酒蔵を訪ねられます。見学と試飲は事前に問い合わせを。",
+    "zh": "可以参观酒坊，参观和品酒请先询问。",
+    "zht": "可以參觀酒坊，參觀和品酒請先詢問。"
+   },
+   "src": [
+    "농림축산식품부: 찾아가는 양조장 (2026.12)",
+    "https://www.mafra.go.kr/bbs/home/792/612094/download.do"
+   ]
+  },
+  {
+   "drinks": [
+    "cheongmyeongju"
+   ],
+   "ko": "중원당",
+   "name": {
+    "en": "Jungwondang",
+    "ko": "중원당",
+    "ja": "中原堂",
+    "zh": "中原堂",
+    "zht": "中原堂"
+   },
+   "city": {
+    "en": "Chungju",
+    "ko": "충북 충주",
+    "ja": "忠北・忠州",
+    "zh": "忠北忠州",
+    "zht": "忠北忠州"
+   },
+   "note": {
+    "en": "You can visit the brewery. Ask about tours and tastings first.",
+    "ko": "양조장에 찾아갈 수 있어요. 견학과 시음은 먼저 문의하세요.",
+    "ja": "酒蔵を訪ねられます。見学と試飲は事前に問い合わせを。",
+    "zh": "可以参观酒坊，参观和品酒请先询问。",
+    "zht": "可以參觀酒坊，參觀和品酒請先詢問。"
+   },
+   "src": [
+    "농림축산식품부: 찾아가는 양조장 (2026.12)",
+    "https://www.mafra.go.kr/bbs/home/792/612094/download.do"
+   ]
+  },
+  {
+   "drinks": [
+    "gosorisul",
+    "omegisul"
+   ],
+   "ko": "제주고소리술익는집",
+   "name": {
+    "en": "Jeju Gosorisul Brewery",
+    "ko": "제주고소리술익는집",
+    "ja": "済州コソリスルの家",
+    "zh": "济州小米烧酒坊（고소리술익는집）",
+    "zht": "濟州小米燒酒坊（고소리술익는집）"
+   },
+   "city": {
+    "en": "Seogwipo, Jeju",
+    "ko": "제주 서귀포",
+    "ja": "済州・西帰浦",
+    "zh": "济州西归浦",
+    "zht": "濟州西歸浦"
+   },
+   "note": {
+    "en": "You can visit the brewery. Ask about tours and tastings first.",
+    "ko": "양조장에 찾아갈 수 있어요. 견학과 시음은 먼저 문의하세요.",
+    "ja": "酒蔵を訪ねられます。見学と試飲は事前に問い合わせを。",
+    "zh": "可以参观酒坊，参观和品酒请先询问。",
+    "zht": "可以參觀酒坊，參觀和品酒請先詢問。"
+   },
+   "src": [
+    "농림축산식품부: 찾아가는 양조장 (2026.12)",
+    "https://www.mafra.go.kr/bbs/home/792/612094/download.do"
+   ]
+  },
+  {
+   "drinks": [
+    "omegisul"
+   ],
+   "ko": "제주샘주",
+   "name": {
+    "en": "Jeju Saemju",
+    "ko": "제주샘주",
+    "ja": "済州セムジュ",
+    "zh": "济州泉酒（제주샘주）",
+    "zht": "濟州泉酒（제주샘주）"
+   },
+   "city": {
+    "en": "Aewol, Jeju",
+    "ko": "제주 애월",
+    "ja": "済州・涯月",
+    "zh": "济州涯月",
+    "zht": "濟州涯月"
+   },
+   "note": {
+    "en": "You can visit the brewery. Ask about tours and tastings first.",
+    "ko": "양조장에 찾아갈 수 있어요. 견학과 시음은 먼저 문의하세요.",
+    "ja": "酒蔵を訪ねられます。見学と試飲は事前に問い合わせを。",
+    "zh": "可以参观酒坊，参观和品酒请先询问。",
+    "zht": "可以參觀酒坊，參觀和品酒請先詢問。"
+   },
+   "src": [
+    "농림축산식품부: 찾아가는 양조장 (2026.12)",
+    "https://www.mafra.go.kr/bbs/home/792/612094/download.do"
+   ]
+  },
+  {
+   "drinks": [
+    "jindo-hongju"
+   ],
+   "ko": "대대로",
+   "name": {
+    "en": "Daedaero",
+    "ko": "대대로",
+    "ja": "テデロ",
+    "zh": "代代路（대대로）",
+    "zht": "代代路（대대로）"
+   },
+   "city": {
+    "en": "Jindo",
+    "ko": "전남 진도",
+    "ja": "全南・珍島",
+    "zh": "全南珍岛",
+    "zht": "全南珍島"
+   },
+   "note": {
+    "en": "You can visit the brewery. Ask about tours and tastings first.",
+    "ko": "양조장에 찾아갈 수 있어요. 견학과 시음은 먼저 문의하세요.",
+    "ja": "酒蔵を訪ねられます。見学と試飲は事前に問い合わせを。",
+    "zh": "可以参观酒坊，参观和品酒请先询问。",
+    "zht": "可以參觀酒坊，參觀和品酒請先詢問。"
+   },
+   "src": [
+    "농림축산식품부: 찾아가는 양조장 (2026.12)",
+    "https://www.mafra.go.kr/bbs/home/792/612094/download.do"
+   ]
+  },
+  {
+   "drinks": [
+    "insamju"
+   ],
+   "ko": "금산인삼주",
+   "name": {
+    "en": "Geumsan Insamju",
+    "ko": "금산인삼주",
+    "ja": "錦山人参酒",
+    "zh": "锦山人参酒",
+    "zht": "錦山人參酒"
+   },
+   "city": {
+    "en": "Geumsan",
+    "ko": "충남 금산",
+    "ja": "忠南・錦山",
+    "zh": "忠南锦山",
+    "zht": "忠南錦山"
+   },
+   "note": {
+    "en": "You can visit the brewery. Ask about tours and tastings first.",
+    "ko": "양조장에 찾아갈 수 있어요. 견학과 시음은 먼저 문의하세요.",
+    "ja": "酒蔵を訪ねられます。見学と試飲は事前に問い合わせを。",
+    "zh": "可以参观酒坊，参观和品酒请先询问。",
+    "zht": "可以參觀酒坊，參觀和品酒請先詢問。"
+   },
+   "src": [
+    "농림축산식품부: 식품명인 여행길 (2026.9)",
+    "https://www.mafra.go.kr/bbs/home/792/600203/download.do"
+   ]
+  },
+  {
+   "drinks": [
+    "*sul"
+   ],
+   "ko": "전통주갤러리",
+   "name": {
+    "en": "The Sool Gallery",
+    "ko": "전통주갤러리",
+    "ja": "伝統酒ギャラリー",
+    "zh": "传统酒展览馆（전통주갤러리）",
+    "zht": "傳統酒展覽館（전통주갤러리）"
+   },
+   "city": {
+    "en": "Bukchon, Seoul",
+    "ko": "서울 북촌",
+    "ja": "ソウル・北村",
+    "zh": "首尔北村",
+    "zht": "首爾北村"
+   },
+   "note": {
+    "en": "A public gallery showing traditional liquor from all over Korea. Free to look around. Book online for tastings, and ahead for the programme for foreign visitors.",
+    "ko": "전국의 전통주를 모아 둔 공공 전시 공간이에요. 구경은 무료예요. 시음은 인터넷으로 예약해야 해요.",
+    "ja": "全国の伝統酒を集めた公共ギャラリー。見学は無料。試飲はネット予約、外国人向けプログラムも事前予約が必要です。",
+    "zh": "汇集全国传统酒的公共展馆，参观免费。品酒需网上预约，外国人专属活动也要提前预约。",
+    "zht": "彙集全國傳統酒的公共展館，參觀免費。品酒需網上預約，外國人專屬活動也要提前預約。"
+   },
+   "src": [
+    "Korea Tourism data: The Sool Gallery",
+    "https://www.ktriptips.com/eng/tourspot/3080695"
+   ]
+  }
+ ]
+}

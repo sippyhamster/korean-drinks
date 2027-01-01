@@ -5,6 +5,7 @@
 음료를 추가하려면 data/drinks/ 에 json, assets/photos/ 에 같은 id 의 사진을 넣고 다시 실행하세요.
 """
 import glob, hashlib, html, json, os, re, shutil
+from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "site")
@@ -22,7 +23,7 @@ COUNTER = (f'\n<script data-goatcounter="https://{SITE["goatcounter"]}.goatcount
            if SITE.get("goatcounter") else "")
 VIDEOS = sorted(load("data/videos.json"), key=lambda v: v["published"], reverse=True)
 INTRO = load("data/intro.json")
-QUIZZES = [load("data/quiz-omija.json"), load("data/quiz.json")]  # 맨 앞이 홈 화면 띠에 나오는 최신 퀴즈
+QUIZZES = [load("data/quiz-sujeonggwa.json"), load("data/quiz-omija.json"), load("data/quiz.json")]  # 맨 앞이 홈 화면 띠에 나오는 최신 퀴즈
 SIGNUP = load("data/signup.json")
 TRAD = load("data/tradition.json")  # 전통 배경과 전통 사진 칸
 MOVED = {"subak-hwachae": "hwachae", "nokcha": "index"}  # 없어진 페이지 주소로 오면 새 페이지로 보냄
@@ -30,6 +31,7 @@ KIT = re.sub(r"\D", "", str(os.environ.get("KIT_FORM") or SITE.get("kit_form", "
 DRINKS = [load(p) for p in sorted(glob.glob(os.path.join(ROOT, "data/drinks/*.json")))]
 SUL = [load(p) for p in sorted(glob.glob(os.path.join(ROOT, "data/sul/*.json")))]  # 알코올이 들어간 음료. 첫 화면에는 안 나오고 술 코너(sul.html)에만 나옴
 SUL_UI = load("data/sul_ui.json")
+PLACES = load("data/places.json")  # 직접 가서 마시거나 볼 수 있는 곳
 CRAFT = load("data/craft.json")  # 실제로 만드는 과정이 담긴 다른 채널의 영상
 YT = f'https://www.youtube.com/@{SITE["youtube_handle"]}'
 SUBSCRIBE = YT + "?sub_confirmation=1"
@@ -433,7 +435,7 @@ def quiz_page(lang, quiz):
     </div>
   </div>
 </section>
-<p class="q-photos wrap">{e(q["photos"])}: {pics}</p>
+{f"""<p class="q-photos wrap">{e(q["photos"])}: {pics}</p>""" if pics else ""}
 <script type="application/json" id="quiz-data">{blob}</script>
 <script src="{up}assets/quiz.js" defer></script>'''
     return layout(lang, quiz["page"], q["title"], q["meta"], body, image=quiz["share"])
@@ -454,6 +456,40 @@ def craft(d, lang):
   </div>
 </section>
 '''
+
+
+def recipe(d, lang):
+    """음료 파일에 recipe 가 있으면 집에서 만드는 법을 보여 줌"""
+    r, u = d.get("recipe"), PLACES["ui"]
+    if not r:
+        return ""
+    ing = "".join(f"<li>{e(x[lang])}</li>" for x in r["ing"])
+    steps = "".join(f"<li>{e(x[lang])}</li>" for x in r["steps"])
+    src = ", ".join(f'<a href="{e(h)}" target="_blank" rel="noopener">{e(t)}</a>' for t, h in r["src"])
+    return f'''<section class="recipe" aria-labelledby="r-h">
+  <div class="wrap">
+    <h2 id="r-h">{e(u["recipe_h"][lang].format(n=short(d, lang)))}</h2><p class="under">{e(r["serves"][lang])} · {e(r["time"][lang])}</p>
+    <div class="r-cols"><div class="r-need"><h3>{e(u["need"][lang])}</h3><ul>{ing}</ul></div>
+    <div><h3>{e(u["how"][lang])}</h3><ol>{steps}</ol></div></div>
+    <p class="r-tip"><b>{e(u["tip"][lang])}</b> {e(r["tip"][lang])}</p>
+    <p class="r-src">{e(u["rsrc"][lang])}: {src}</p>
+  </div>
+</section>
+'''
+
+
+def places(d, lang):
+    """직접 가 볼 수 있는 찻집과 양조장. data/places.json"""
+    u = PLACES["ui"]
+    found = [p for p in PLACES["places"] if d["id"] in p["drinks"] or (d.get("adult") and "*sul" in p["drinks"])]
+    if not found:
+        return ""
+    where = lambda p: "https://www.google.com/maps/search/?api=1&query=" + quote(f'{p["ko"]} {p["city"]["ko"]}')
+    items = "".join(
+        f'<li><h3>{e(p["name"][lang])}{f"""<small lang="ko">{e(p["ko"])}</small>""" if lang != "ko" and p["ko"] not in p["name"][lang] else ""}</h3><p class="p-city">{e(p["city"][lang])}</p><p>{e(p["note"][lang])}</p>'
+        f'<p class="p-links"><a href="{where(p)}" target="_blank" rel="noopener">{e(u["map"][lang])}</a> <a class="p-src" href="{e(p["src"][1])}" target="_blank" rel="noopener" title="{e(p["src"][0])}">{e(u["src"][lang])}</a></p></li>' for p in found)
+    return (f'<section class="places wrap" aria-labelledby="p-h"><h2 id="p-h">{e(u["sul_h" if d.get("adult") else "h"][lang])}</h2><ul class="p{min(len(found), 3)}">{items}</ul>'
+            f'<p class="p-note">{e(u["note"][lang])}</p></section>\n')
 
 
 def drink_page(d, i, lang):
@@ -496,7 +532,7 @@ def drink_page(d, i, lang):
 {craft(d, lang)}<dl class="facts wrap">{facts}</dl>
 {clips}
 <div class="story wrap n{len(d["sections"])}">{secs}</div>
-<div class="after wrap">
+{recipe(d, lang)}{places(d, lang)}<div class="after wrap">
   <section class="sources"><h2>{u["sources"]}</h2><ul>{src}</ul></section>
   <a class="next" href="{nxt["id"]}.html">{photo(nxt, up)}<span>{SUL_UI["next"][lang] if d.get("adult") else u["next"]}<b>{e(short(nxt, lang))}</b></span></a>
 </div>{signup(lang)}'''
@@ -504,7 +540,14 @@ def drink_page(d, i, lang):
           "description": d["meta"][lang], "inLanguage": TAG[lang], "author": {"@type": "Organization", "name": "Sippy Hamster", "url": YT}}
     if SITE_URL:
         ld["image"] = f'{SITE_URL}/assets/photos/{d["id"]}.jpg'
-    return layout(lang, d["id"] + ".html", u["guide"].format(name, d["name"]["ko"], eun(d["name"]["ko"])), d["meta"][lang], body, ld=ld, sul=bool(d.get("adult")))
+    if d.get("recipe"):  # 검색 결과에 만드는 법으로 나올 수 있게
+        r = d["recipe"]
+        ld = [ld, {"@context": "https://schema.org", "@type": "Recipe", "name": PLACES["ui"]["recipe_h"][lang].format(n=name), "description": d["meta"][lang], "inLanguage": TAG[lang],
+                   "author": {"@type": "Organization", "name": "Sippy Hamster"}, "recipeCategory": "Drink", "recipeCuisine": "Korean", "recipeYield": str(r["yield"]), "totalTime": r["iso"],
+                   "recipeIngredient": [x[lang] for x in r["ing"]], "recipeInstructions": [{"@type": "HowToStep", "text": x[lang]} for x in r["steps"]],
+                   **({"image": ld["image"]} if "image" in ld else {})}]
+    share = f'assets/share/{d["id"]}.jpg'
+    return layout(lang, d["id"] + ".html", u["guide"].format(name, d["name"]["ko"], eun(d["name"]["ko"])), d["meta"][lang], body, image=share if os.path.exists(os.path.join(ROOT, share)) else "assets/share.jpg", ld=ld, sul=bool(d.get("adult")))
 
 
 def credits(lang):

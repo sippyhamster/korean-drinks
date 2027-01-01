@@ -162,5 +162,100 @@
     "author": "Chad Jimison",
     "license": "CC0",
     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "recipe": {
+    "serves": {
+      "en": "About 5 cups",
+      "ko": "약 5잔",
+      "ja": "約5杯分",
+      "zh": "约5杯",
+      "zht": "約5杯"
+    },
+    "time": {
+      "en": "5 minutes, then overnight",
+      "ko": "5분, 그리고 하룻밤",
+      "ja": "5分、あとは一晩",
+      "zh": "5分钟，再放一夜",
+      "zht": "5分鐘，再放一夜"
+    },
+    "yield": 5,
+    "iso": "PT10H",
+    "ing": [
+      {
+        "en": "20 g dried omija berries",
+        "ko": "말린 오미자 20g",
+        "ja": "乾燥オミジャ（五味子）20g",
+        "zh": "干五味子 20克",
+        "zht": "幹五味子 20克"
+      },
+      {
+        "en": "1 litre cold water",
+        "ko": "찬물 1L",
+        "ja": "冷たい水 1L",
+        "zh": "冷水 1升",
+        "zht": "冷水 1升"
+      },
+      {
+        "en": "3 to 4 tablespoons honey or sugar, to taste",
+        "ko": "꿀이나 설탕 3~4큰술 (입맛에 맞게)",
+        "ja": "はちみつか砂糖 大さじ3〜4（お好みで）",
+        "zh": "蜂蜜或糖 3~4大勺（按口味）",
+        "zht": "蜂蜜或糖 3~4大勺（按口味）"
+      },
+      {
+        "en": "Ice, or a few pine nuts",
+        "ko": "얼음이나 잣 조금",
+        "ja": "氷、または松の実 少し",
+        "zh": "冰块，或少许松子",
+        "zht": "冰塊，或少許松子"
+      }
+    ],
+    "steps": [
+      {
+        "en": "Rinse the berries quickly under cold water.",
+        "ko": "오미자를 찬물에 가볍게 헹궈요.",
+        "ja": "実を冷水でさっと洗います。",
+        "zh": "用冷水快速冲洗五味子。",
+        "zht": "用冷水快速沖洗五味子。"
+      },
+      {
+        "en": "Put them in a jar with the cold water.",
+        "ko": "병에 오미자와 찬물을 넣어요.",
+        "ja": "びんに実と冷たい水を入れます。",
+        "zh": "把五味子和冷水放进瓶子里。",
+        "zht": "把五味子和冷水放進瓶子裡。"
+      },
+      {
+        "en": "Leave it in the fridge for 8 to 12 hours. The water slowly turns ruby red.",
+        "ko": "냉장고에 8~12시간 둬요. 물이 천천히 루비색으로 변해요.",
+        "ja": "冷蔵庫で8〜12時間。水がゆっくりルビー色に変わります。",
+        "zh": "放冰箱8~12小时，水会慢慢变成红宝石色。",
+        "zht": "放冰箱8~12小時，水會慢慢變成紅寶石色。"
+      },
+      {
+        "en": "Strain out the berries, then stir in honey or sugar. Serve over ice.",
+        "ko": "오미자를 걸러 내고 꿀이나 설탕을 타요. 얼음을 넣어 마셔요.",
+        "ja": "実をこして、はちみつか砂糖を混ぜます。氷を入れてどうぞ。",
+        "zh": "滤掉果子，加蜂蜜或糖拌匀，放冰块喝。",
+        "zht": "濾掉果子，加蜂蜜或糖拌勻，放冰塊喝。"
+      }
+    ],
+    "tip": {
+      "en": "Don't rush it with boiling water. Heat brings out more of the sour and bitter side. No honey for babies under one year old.",
+      "ko": "빨리 만들려고 끓이지 마세요. 뜨거우면 신맛과 떫은맛이 강해져요. 돌 전 아기에게는 꿀을 주면 안 돼요.",
+      "ja": "急いで煮出さないこと。熱いと酸味と渋みが強く出ます。1歳未満の赤ちゃんに、はちみつは与えないでください。",
+      "zh": "不要为了快而用水煮，加热后酸味和涩味会更重。一岁以下的宝宝不能吃蜂蜜。",
+      "zht": "不要為了快而用水煮，加熱後酸味和澀味會更重。一歲以下的寶寶不能吃蜂蜜。"
+    },
+    "src": [
+      [
+        "Taste Korean Food: Omija Tea",
+        "https://www.tastekoreanfood.com/recipes/how-to-make-omija-tea-korean-schisandra-tea"
+      ],
+      [
+        "쿠키뉴스: 오미자(五味子)",
+        "https://www.kukinews.com/article/view/kuk202205020121"
+      ]
+    ]
   }
 }
