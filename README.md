@@ -26,6 +26,7 @@
 | 문의 이메일, 계정 이름 | `data/site.json` (email 이 비어 있으면 화면에 안 나옴) |
 | 새 음료 메일 알림 | `data/site.json` 의 `kit_form` 에 Kit 폼 번호를 넣으면 신청 칸과 개인정보 안내 페이지가 나타남 (비우면 사라짐). 문구는 `data/signup.json` |
 | 방문자 통계 | `data/site.json` 의 `goatcounter` (통계는 sippyhamster.goatcounter.com 에 로그인해서 봄. 비우면 꺼짐) |
+| 구글 검색 등록 | `data/site.json` 의 `google_verify` (지우면 구글 서치 콘솔 등록이 풀림) |
 | 음료 설명 | `data/drinks/` 의 음료별 파일 |
 | 술 코너 | 술별 설명은 `data/sul/` (`group` 은 빚은 술 `brew`, 소주와 내린 술 `distil`, 과일·인삼 술 `fruit`. `region` 은 `seoul` `gangwon` `chungcheong` `jeolla` `gyeongsang` `jeju` `all`. 술이 아닌 재료 사진이면 `photo_kind` 를 `ing`, 만드는 모습이면 `make`), 코너 문구와 나이 확인 창은 `data/sul_ui.json`. 첫 화면, 주문하기, 소개 영상에는 나오지 않음 |
 | 집에서 만드는 법 | 음료 파일 안의 `recipe` (있으면 페이지에 나타남) |

@@ -148,6 +148,8 @@ def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None, sul
                + "".join(f'<link rel="alternate" hreflang="{t}" href="{SITE_URL}/{path[c]}">\n' for c, _, t, _ in LANGS) +
                f'<link rel="alternate" hreflang="x-default" href="{SITE_URL}/{path["en"]}">\n'
                f'<meta property="og:url" content="{SITE_URL}/{path[lang]}">\n')
+    if slug == "index.html" and SITE.get("google_verify"):  # 구글 서치 콘솔 소유권 확인. 지우면 등록이 풀림
+        seo += f'<meta name="google-site-verification" content="{e(SITE["google_verify"])}">\n'
     img = f"{SITE_URL}/{image}" if SITE_URL else up + image
     ldtag = ""
     if ld:
