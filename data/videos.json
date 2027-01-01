@@ -1,5 +1,29 @@
 [
   {
+    "id": "ZTiY3DJIw-8",
+    "published": "2027-01-01T09:08:04Z",
+    "drink": "sujeonggwa",
+    "title": {
+      "en": "A fruit is hiding in this drink!",
+      "ko": "음료 속에 과일이 숨어 있다? 정답은 곶감!",
+      "ja": "飲みものの中にくだものが？正体は干し柿（コッカム）！",
+      "zh": "饮料里藏着水果？答案是柿饼！",
+      "zht": "飲料裡藏著水果？答案是柿餅！"
+    }
+  },
+  {
+    "id": "YHjKM8jrwdA",
+    "published": "2027-01-01T09:06:22Z",
+    "drink": "sujeonggwa",
+    "title": {
+      "en": "Not cola! What's hiding inside?",
+      "ko": "콜라가 아니에요! 안에 뭐가 숨었을까요?",
+      "ja": "コーラじゃない！中に何がかくれてる？",
+      "zh": "不是可乐！里面藏着什么？",
+      "zht": "不是可樂！裡面藏著什麼？"
+    }
+  },
+  {
     "id": "FTrudrImnZI",
     "published": "2027-01-01T06:36:27Z",
     "drink": "omija",
