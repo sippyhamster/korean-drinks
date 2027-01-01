@@ -17,6 +17,9 @@ def load(path):
 
 
 SITE = load("data/site.json")
+# 방문자 통계(goatcounter.com). site.json 의 goatcounter 를 비우면 꺼짐
+COUNTER = (f'\n<script data-goatcounter="https://{SITE["goatcounter"]}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
+           if SITE.get("goatcounter") else "")
 VIDEOS = sorted(load("data/videos.json"), key=lambda v: v["published"], reverse=True)
 INTRO = load("data/intro.json")
 QUIZZES = [load("data/quiz-omija.json"), load("data/quiz.json")]  # 맨 앞이 홈 화면 띠에 나오는 최신 퀴즈
@@ -200,7 +203,7 @@ def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None, sul
     {mail}<p class="about-art">{e(TRAD["ui"][lang]["foot"])}</p><ul class="links"><li><a href="index.html">{u["home"]}</a></li><li><a href="sul.html">{e(s["home"][lang])}</a></li><li><a href="credits.html">{u["credits"]}</a></li>{privacy_link}</ul>
   </div>
 </footer>
-{gate}<script src="{up}assets/site.js" defer></script>
+{gate}<script src="{up}assets/site.js" defer></script>{COUNTER}
 </body>
 </html>
 '''
