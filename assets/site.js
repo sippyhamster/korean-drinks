@@ -102,3 +102,21 @@ if (more) {
     });
   }
 }
+
+// 6) 술 코너 나이 확인: "네"라고 답하면 이 브라우저에서는 다시 묻지 않음
+const age = document.getElementById("age");
+if (age) {
+  let ok = false;
+  try { ok = localStorage.getItem("adult") === "yes"; } catch {}
+  if (!ok && age.showModal) {
+    age.addEventListener("cancel", (ev) => ev.preventDefault());
+    // Esc 를 거듭 눌러 창이 닫혀도 답하기 전이면 다시 엶
+    age.addEventListener("close", () => { if (!ok) age.showModal(); });
+    document.getElementById("age-yes").addEventListener("click", () => {
+      ok = true;
+      try { localStorage.setItem("adult", "yes"); } catch {}
+      age.close();
+    });
+    age.showModal();
+  }
+}

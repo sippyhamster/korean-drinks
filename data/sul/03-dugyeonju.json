@@ -1,0 +1,154 @@
+{
+  "id": "dugyeonju",
+  "group": "brew",
+  "name": {
+    "en": "Dugyeonju",
+    "ko": "두견주",
+    "ja": "杜鵑酒（トゥギョンジュ）",
+    "zh": "杜鹃酒",
+    "zht": "杜鵑酒"
+  },
+  "hangul": "두견주",
+  "say": "Dugyeonju",
+  "say_ja": "トゥギョンジュ",
+  "keywords": [
+    "dugyeonju",
+    "두견주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Rice wine with azalea petals",
+    "ko": "진달래꽃으로 빚은 술",
+    "ja": "つつじの花のお酒",
+    "zh": "杜鹃花酿的酒",
+    "zht": "杜鵑花釀的酒"
+  },
+  "meta": {
+    "en": "Dugyeonju (두견주) is a Korean rice wine brewed with azalea petals in Myeoncheon. The legend behind it, what it tastes like and how strong it is.",
+    "ko": "진달래꽃을 넣어 빚는 충남 당진 면천의 두견주. 전해 오는 이야기와 맛, 도수를 알려 드려요.",
+    "ja": "つつじの花びらを入れて仕込む、沔川（ミョンチョン）の杜鵑酒（두견주）。伝説、味、度数を紹介します。",
+    "zh": "杜鹃酒（두견주）是在沔川用杜鹃花瓣酿造的韩国米酒。它的传说、味道和度数，这里都有。",
+    "zht": "杜鵑酒（두견주）是在沔川用杜鵑花瓣釀造的韓國米酒。它的傳說、味道和酒精濃度，這裡都有。"
+  },
+  "lead": {
+    "en": "Spring azaleas, layered with rice and left to ferment for about a hundred days.",
+    "ko": "봄에 핀 진달래꽃을 찹쌀과 켜켜이 담아 백 일 남짓 익힌 술이에요.",
+    "ja": "春のつつじの花をもち米と重ねて仕込み、百日あまり寝かせたお酒です。",
+    "zh": "把春天的杜鹃花与糯米层层铺好，酿上一百多天。",
+    "zht": "把春天的杜鵑花與糯米層層鋪好，釀上一百多天。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Sweet, smooth, floral",
+      "ko": "달고 부드럽고 꽃향기가 나요",
+      "ja": "甘くなめらかで、花の香り",
+      "zh": "甘甜柔滑，带花香",
+      "zht": "甘甜柔滑，帶花香"
+    },
+    "served": {
+      "en": "Chilled, in a small cup",
+      "ko": "차갑게, 작은 잔에",
+      "ja": "冷やして、小さな杯で",
+      "zh": "冰镇，用小杯喝",
+      "zht": "冰鎮，用小杯喝"
+    },
+    "alcohol": {
+      "en": "About 18%",
+      "ko": "18% 정도",
+      "ja": "18%ほど",
+      "zh": "约 18%",
+      "zht": "約 18%"
+    },
+    "allergens": {
+      "en": "Wheat, from the starter",
+      "ko": "누룩에 밀이 들어가요",
+      "ja": "麹に小麦を使います",
+      "zh": "酒曲含小麦",
+      "zht": "酒麴含小麥"
+    },
+    "where": {
+      "en": "Myeoncheon, in Dangjin",
+      "ko": "충남 당진 면천",
+      "ja": "唐津（タンジン）の沔川",
+      "zh": "唐津市沔川",
+      "zht": "唐津市沔川"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "The daughter and the azaleas",
+        "ko": "딸과 진달래 이야기",
+        "ja": "娘とつつじの伝説",
+        "zh": "女儿与杜鹃花的传说",
+        "zht": "女兒與杜鵑花的傳說"
+      },
+      "p": [
+        {
+          "en": "An old legend tells of Bok Ji-gyeom, who helped found the Goryeo kingdom and then fell ill. His daughter prayed on Mount Amisan for a hundred days, and a spirit told her to brew a wine from azaleas and plant a ginkgo tree. Two ginkgos thought to be about 900 years old still stand in Myeoncheon.",
+          "ko": "고려를 세운 공신 복지겸이 병이 들자, 딸이 아미산에서 백 일 동안 기도했대요. 그러자 신선이 나타나 진달래꽃으로 술을 빚고 은행나무를 심으라고 했다는 전설이에요. 면천에는 900살쯤으로 짐작되는 은행나무 두 그루가 지금도 서 있어요.",
+          "ja": "高麗の建国を助けた卜智謙（ポク・チギョム）が病に倒れ、娘が峨嵋山で百日間祈りました。すると仙人が現れ、つつじの花で酒をつくり、いちょうの木を植えなさいと告げたという伝説です。沔川には、樹齢約900年とされるいちょうが今も2本立っています。",
+          "zh": "相传高丽开国功臣卜智谦病倒后，女儿在峨嵋山祈祷了一百天。神仙现身，让她用杜鹃花酿酒，并种下银杏树。如今沔川仍有两棵估计约900岁的银杏。",
+          "zht": "相傳高麗開國功臣卜智謙病倒後，女兒在峨嵋山祈禱了一百天。神仙現身，要她用杜鵑花釀酒，並種下銀杏樹。如今沔川仍有兩棵估計約900歲的銀杏。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "What is in it?",
+        "ko": "무엇으로 빚을까요?",
+        "ja": "何でつくる？",
+        "zh": "用什么酿的？",
+        "zht": "用什麼釀的？"
+      },
+      "p": [
+        {
+          "en": "Glutinous rice, nuruk (a wheat starter), water and azalea petals. The photo shows the petals going in, one layer at a time. Please do not try it with flowers you find: some look-alikes are poisonous.",
+          "ko": "찹쌀과 누룩, 물, 진달래 꽃잎이 들어가요. 사진은 꽃잎을 한 켜씩 넣는 모습이에요. 비슷하게 생긴 철쭉에는 독이 있으니, 꽃을 직접 따서 만들지는 마세요.",
+          "ja": "もち米、ヌルク（麹）、水、つつじの花びらです。写真は花びらを一段ずつ入れているところ。よく似た花には毒があるものもあるので、自分で摘んだ花でつくるのはやめましょう。",
+          "zh": "糯米、酒曲、水和杜鹃花瓣。照片里正在一层层铺花瓣。有些相似的花有毒，请不要自己采花来酿。",
+          "zht": "糯米、酒麴、水和杜鵑花瓣。照片裡正在一層層鋪花瓣。有些相似的花有毒，請不要自己採花來釀。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Smooth, but not weak",
+        "ko": "부드럽지만 약하지 않아요",
+        "ja": "飲みやすくても、弱くはない",
+        "zh": "顺口，但不淡",
+        "zht": "順口，但不淡"
+      },
+      "p": [
+        {
+          "en": "It is sweet and goes down easily, yet at about 18% it is more than twice as strong as most makgeolli. Small cups are best.",
+          "ko": "달고 부드러워서 술술 넘어가지만, 도수는 보통 막걸리의 두 배가 넘어요. 작은 잔으로 천천히 마셔요.",
+          "ja": "甘くてするすると飲めますが、度数は一般的なマッコリの2倍以上。小さな杯でゆっくりどうぞ。",
+          "zh": "它甘甜顺口，但约18%的度数是一般马格利米酒的两倍以上。用小杯慢慢喝就好。",
+          "zht": "它甘甜順口，但約18%的濃度是一般馬格利米酒的兩倍以上。用小杯慢慢喝就好。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Korea.net: Myeoncheon Dugyeonju",
+      "https://www.korea.net/NewsFocus/Business/view?articleId=132170"
+    ],
+    [
+      "Encyclopedia of Korean Culture: 면천 두견주",
+      "https://encykorea.aks.ac.kr/Article/E0018180"
+    ],
+    [
+      "Encyclopedia of Korean Culture: 면천 은행나무",
+      "https://encykorea.aks.ac.kr/Article/E0018181"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:36675_덧술과_진달래를_한켜씩_담기_국가무형_면천두견주_2009_충남_당진.jpg",
+    "author": "Cultural Heritage Administration of Korea",
+    "license": "KOGL Type 1",
+    "license_url": "https://www.kogl.or.kr/info/licenseType1.do"
+  }
+}

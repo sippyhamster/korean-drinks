@@ -1,0 +1,151 @@
+{
+  "id": "andong-soju",
+  "group": "distil",
+  "name": {
+    "en": "Andong Soju",
+    "ko": "안동소주",
+    "ja": "安東焼酎（アンドンソジュ）",
+    "zh": "安东烧酒",
+    "zht": "安東燒酒"
+  },
+  "hangul": "안동소주",
+  "say": "Andong soju",
+  "say_ja": "アンドンソジュ",
+  "keywords": [
+    "andong soju",
+    "안동소주",
+    "안동 소주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Distilled soju",
+    "ko": "증류식 소주",
+    "ja": "蒸留式の焼酎",
+    "zh": "蒸馏烧酒",
+    "zht": "蒸餾燒酒"
+  },
+  "meta": {
+    "en": "Andong soju (안동소주) is a traditional distilled soju, often around 45%. How it differs from green-bottle soju, how it is made and how to drink it.",
+    "ko": "쌀로 빚은 술을 소줏고리로 내린 증류식 소주, 안동소주. 초록 병 소주와 무엇이 다른지, 어떻게 마시는지 알려 드려요.",
+    "ja": "安東焼酎（안동소주）は、45度前後のものが多い伝統の蒸留焼酎です。緑のびんのソジュとの違い、つくり方、飲み方を紹介します。",
+    "zh": "安东烧酒（안동소주）是传统蒸馏烧酒，多在45度左右。它和绿瓶烧酒有什么不同，怎么做，怎么喝，这里都有。",
+    "zht": "安東燒酒（안동소주）是傳統蒸餾燒酒，多在45度左右。它和綠瓶燒酒有什麼不同，怎麼做，怎麼喝，這裡都有。"
+  },
+  "lead": {
+    "en": "This is soju the old way: rice wine, distilled drop by drop.",
+    "ko": "옛날 방식 그대로의 소주예요. 쌀로 빚은 술을 끓여 한 방울씩 받아 내요.",
+    "ja": "昔ながらのソジュです。お米のお酒を熱し、一滴ずつ集めます。",
+    "zh": "这才是老式烧酒：把米酒加热，一滴一滴收集而成。",
+    "zht": "這才是老式燒酒：把米酒加熱，一滴一滴收集而成。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Clean, strong, grainy aroma",
+      "ko": "깨끗하고 독하고, 곡식 향이 나요",
+      "ja": "すっきりと力強く、穀物の香り",
+      "zh": "干净浓烈，带谷物香",
+      "zht": "乾淨濃烈，帶穀物香"
+    },
+    "served": {
+      "en": "In a small cup, sipped slowly",
+      "ko": "작은 잔에 조금씩",
+      "ja": "小さな杯で少しずつ",
+      "zh": "用小杯慢慢喝",
+      "zht": "用小杯慢慢喝"
+    },
+    "alcohol": {
+      "en": "Often 45%; some are milder",
+      "ko": "흔히 45%, 순한 것도 있어요",
+      "ja": "45%が多い。軽めのものも",
+      "zh": "多为 45%，也有较淡的",
+      "zht": "多為 45%，也有較淡的"
+    },
+    "allergens": {
+      "en": "Wheat, from the starter",
+      "ko": "누룩에 밀이 들어가요",
+      "ja": "麹に小麦を使います",
+      "zh": "酒曲含小麦",
+      "zht": "酒麴含小麥"
+    },
+    "where": {
+      "en": "Andong, or a traditional liquor shop",
+      "ko": "안동, 전통주 전문점",
+      "ja": "安東、伝統酒の専門店",
+      "zh": "安东、传统酒专卖店",
+      "zht": "安東、傳統酒專賣店"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "Is it the same as green-bottle soju?",
+        "ko": "초록 병 소주와 같은 걸까요?",
+        "ja": "緑のびんのソジュと同じ？",
+        "zh": "和绿瓶烧酒一样吗？",
+        "zht": "和綠瓶燒酒一樣嗎？"
+      },
+      "p": [
+        {
+          "en": "Not quite. Most green-bottle soju is neutral alcohol thinned with water and sweetened. Andong soju is rice wine that has been distilled, so more of the grain’s own aroma stays. It is also much stronger.",
+          "ko": "조금 달라요. 초록 병 소주는 대부분 주정에 물을 타고 단맛을 더한 희석식 소주예요. 안동소주는 쌀로 빚은 술을 그대로 증류해서 곡식 향이 남고, 도수도 훨씬 높아요.",
+          "ja": "少し違います。緑のびんのソジュの多くは、アルコールを水で薄めて甘みをつけたもの。安東焼酎はお米のお酒を蒸留したものなので、穀物の香りが残り、度数もずっと高くなります。",
+          "zh": "不太一样。绿瓶烧酒大多是用食用酒精加水稀释，再调出甜味。安东烧酒是把米酒蒸馏而成，保留了谷物香气，度数也高得多。",
+          "zht": "不太一樣。綠瓶燒酒大多是用食用酒精加水稀釋，再調出甜味。安東燒酒是把米酒蒸餾而成，保留了穀物香氣，酒精濃度也高得多。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "How is it made?",
+        "ko": "어떻게 내릴까요?",
+        "ja": "どうやってつくる？",
+        "zh": "怎么做的？",
+        "zht": "怎麼做的？"
+      },
+      "p": [
+        {
+          "en": "Steamed rice ferments with nuruk. The brew goes into a pot with a clay still called a sojutgori on top. Steam rises, meets a lid cooled with water, and drips out as soju.",
+          "ko": "고두밥과 누룩으로 술을 빚어요. 그 술을 솥에 끓이고 위에 소줏고리를 얹으면, 올라온 김이 찬물로 식힌 뚜껑에 닿아 이슬처럼 맺혀 떨어져요. 그게 소주예요.",
+          "ja": "蒸したお米とヌルク（麹）でお酒を仕込みます。それを釜で熱し、ソジュッコリという陶器の蒸留器をのせると、湯気が冷たいふたに触れて露になり、ぽたぽたと落ちてきます。",
+          "zh": "先用蒸好的米饭和酒曲酿酒，再放进锅里加热，上面架一个叫“烧酒古里（소줏고리）”的陶制蒸馏器。蒸汽碰到用冷水降温的盖子，凝成露珠滴下来，就是烧酒。",
+          "zht": "先用蒸好的米飯和酒麴釀酒，再放進鍋裡加熱，上面架一個叫「燒酒古里（소줏고리）」的陶製蒸餾器。蒸氣碰到用冷水降溫的蓋子，凝成露珠滴下來，就是燒酒。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "Why Andong?",
+        "ko": "왜 안동일까요?",
+        "ja": "なぜ安東？",
+        "zh": "为什么是安东？",
+        "zht": "為什麼是安東？"
+      },
+      "p": [
+        {
+          "en": "Distilling is believed to have reached Korea with the Mongols in the Goryeo period, and Andong was one of the places where their army stayed. Families there kept their own recipes, and the craft became a provincial heritage in 1987.",
+          "ko": "증류법은 고려 때 몽골을 통해 들어왔다고 알려져 있어요. 안동은 몽골군이 머물던 곳 가운데 하나였어요. 집집마다 전해 오던 솜씨는 1987년에 경상북도 무형유산이 됐어요.",
+          "ja": "蒸留の技術は、高麗時代にモンゴルから伝わったといわれます。安東はモンゴル軍が駐屯した土地の一つでした。家ごとに受け継がれた技は、1987年に慶尚北道の無形遺産になりました。",
+          "zh": "一般认为，蒸馏技术是在高丽时期由蒙古人传入的，安东正是蒙古军驻扎过的地方之一。各家代代相传的手艺，在1987年成为庆尚北道无形遗产。",
+          "zht": "一般認為，蒸餾技術是在高麗時期由蒙古人傳入的，安東正是蒙古軍駐紮過的地方之一。各家代代相傳的手藝，在1987年成為慶尚北道無形遺產。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Encyclopedia of Korean Culture: 안동소주",
+      "https://encykorea.aks.ac.kr/Article/E0034630"
+    ],
+    [
+      "Korea.net: soju and Andong",
+      "https://www.korea.net/NewsFocus/Business/view?articleId=128865"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Korean_distilled_liquor-Andong_soju-01.jpg",
+    "author": "Matt and Nayoung Wilson, Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+}

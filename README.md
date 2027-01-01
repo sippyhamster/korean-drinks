@@ -26,6 +26,7 @@
 | 문의 이메일, 계정 이름 | `data/site.json` (email 이 비어 있으면 화면에 안 나옴) |
 | 새 음료 메일 알림 | `data/site.json` 의 `kit_form` 에 Kit 폼 번호를 넣으면 신청 칸과 개인정보 안내 페이지가 나타남 (비우면 사라짐). 문구는 `data/signup.json` |
 | 음료 설명 | `data/drinks/` 의 음료별 파일 |
+| 술 코너 | 술별 설명은 `data/sul/` (`group` 은 빚은 술 `brew`, 내린 술 `distil`), 코너 문구와 나이 확인 창은 `data/sul_ui.json`. 첫 화면, 주문하기, 소개 영상에는 나오지 않음 |
 | 일본어·중국어 화면 문구 | `data/ui_more.json` |
 | 영상 제목과 음료 분류 | `data/videos.json` |
 | 주문하기 음성 | `assets/voice/음료id-잔수.mp3` (한 잔, 두 잔, 세 잔). 음료를 추가하면 음성 3개도 추가. 음료 파일에 `"bowl": true` 를 넣으면 그릇으로 셈 |

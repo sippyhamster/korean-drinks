@@ -25,6 +25,8 @@ TRAD = load("data/tradition.json")  # 전통 배경과 전통 사진 칸
 MOVED = {"subak-hwachae": "hwachae", "nokcha": "index"}  # 없어진 페이지 주소로 오면 새 페이지로 보냄
 KIT = re.sub(r"\D", "", str(os.environ.get("KIT_FORM") or SITE.get("kit_form", "")))  # Kit 폼 번호. 비어 있으면 메일 신청 칸이 안 나옴
 DRINKS = [load(p) for p in sorted(glob.glob(os.path.join(ROOT, "data/drinks/*.json")))]
+SUL = [load(p) for p in sorted(glob.glob(os.path.join(ROOT, "data/sul/*.json")))]  # 알코올이 들어간 음료. 첫 화면에는 안 나오고 술 코너(sul.html)에만 나옴
+SUL_UI = load("data/sul_ui.json")
 YT = f'https://www.youtube.com/@{SITE["youtube_handle"]}'
 SUBSCRIBE = YT + "?sub_confirmation=1"
 IG = f'https://www.instagram.com/{SITE["instagram"]}/'
@@ -33,7 +35,7 @@ e = lambda s: html.escape(str(s), quote=True)
 UI = {
     "en": {
         "home_title": "What do people drink in Korea? | Sippy Hamster",
-        "home_meta": "Meet {n} Korean drinks, from sikhye and omija to ssanghwa-cha and makgeolli. What they taste like, the story behind them and how to order them in Korean.",
+        "home_meta": "Meet {n} Korean drinks, from sikhye and omija to ssanghwa-cha and sungnyung. What they taste like, the story behind them and how to order them in Korean.",
         "h1a": "What do people", "h1b": "drink in Korea?",
         "lead": "Meet Korean drinks one at a time, in videos of about 30 seconds. Then come and taste them here.",
         "watch": "Watch on YouTube", "follow": "Follow on Instagram", "subscribe": "Subscribe",
@@ -58,7 +60,7 @@ UI = {
     },
     "ko": {
         "home_title": "한국에는 어떤 음료가 있을까? | Sippy Hamster",
-        "home_meta": "식혜, 오미자, 쌍화차, 막걸리까지 한국 음료 {n}가지를 만나 보세요. 맛과 이야기, 주문하는 말까지 알려 드려요.",
+        "home_meta": "식혜, 오미자, 쌍화차, 숭늉까지 한국 음료 {n}가지를 만나 보세요. 맛과 이야기, 주문하는 말까지 알려 드려요.",
         "h1a": "한국에는 어떤", "h1b": "음료가 있을까?",
         "lead": "한국 음료를 30초 안팎의 영상으로 하나씩 만나 보세요. 그리고 직접 맛보러 오세요.",
         "watch": "유튜브에서 보기", "follow": "인스타그램 팔로우", "subscribe": "구독하기",
@@ -98,6 +100,7 @@ RO_BOWL = {"en": ["han geureut", "du geureut", "se geureut"], "ja": ["ハン グ
 JUSEYO = {"en": "juseyo", "ja": "ジュセヨ"}
 ro_num = lambda lang: RO_NUM.get(lang, RO_NUM["en"])
 juseyo = lambda lang: JUSEYO.get(lang, JUSEYO["en"])
+short = lambda d, lang: re.sub(r"（.*?）", "", d["name"][lang])  # 괄호 속 읽는 법을 뺀 이름
 say = lambda d, lang: d.get("say_" + lang, d["say"])
 
 
@@ -125,7 +128,7 @@ def photo(d, up, eager=False, small=True):
     return f'<img src="{up}assets/photos/{"s/" if small else ""}{d["id"]}.jpg" alt="" width="{size}" height="{size}"{load_}>'
 
 
-def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None):
+def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None, sul=False):
     u = UI[lang]
     up = "" if lang == "en" else "../"
     page = "" if slug == "index.html" else slug
@@ -148,6 +151,13 @@ def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None):
         mail += f'<p class="contact"><a href="mailto:{e(SITE["email"])}?subject=Sippy%20Hamster%20translation%20({lang})">{u["fix"]}</a></p>'
     privacy_link = f'<li><a href="privacy.html">{e(SIGNUP[lang]["more"])}</a></li>' if KIT else ""
     more_css = f'\n<link rel="stylesheet" href="{up}assets/fonts-{lang}.css">' if lang in ("ja", "zh", "zht") else ""
+    s = SUL_UI
+    cats = "".join(f'<li><a href="{h}"{" class=on" if sul == x else ""}{" aria-current=page" if slug == h else ""}>{s["cats"][lang][i]}{"<small>19+</small>" if x else ""}</a></li>'
+                   for i, (h, x) in enumerate((("index.html", False), ("sul.html", True))))
+    gate = ""
+    if sul:  # 나이 확인 창. 스스로 답하는 방식이고, 한 번 답하면 그 브라우저에서는 다시 묻지 않음
+        gate = (f'<dialog id="age" aria-labelledby="age-h"><img src="{up}assets/sippy.jpg" alt="" width="96" height="96"><h2 id="age-h">{e(s["gate_h"][lang])}</h2><p>{e(s["gate_p"][lang])}</p>'
+                f'<p class="actions"><button class="btn dark" type="button" id="age-yes">{e(s["yes"][lang])}</button><a class="btn ghost" href="index.html">{e(s["no"][lang])}</a></p></dialog>\n')
     return f'''<!DOCTYPE html>
 <html lang="{TAG[lang]}">
 <head>
@@ -175,6 +185,7 @@ def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None):
     <a class="btn small" href="{SUBSCRIBE}" target="_blank" rel="noopener">{u.get("subscribe_short", u["subscribe"])}</a>
   </nav>
 </header>
+<ul class="cats">{cats}</ul>
 <main id="main">
 {body}
 </main>
@@ -185,10 +196,10 @@ def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None):
     <p>{u["bye_p"]}</p>
     <p class="actions"><a class="btn" href="{SUBSCRIBE}" target="_blank" rel="noopener">{u["subscribe"]}</a>
     <a class="btn line" href="{IG}" target="_blank" rel="noopener">{u["follow"]}</a></p>
-    {mail}<p class="about-art">{e(TRAD["ui"][lang]["foot"])}</p><ul class="links"><li><a href="index.html">{u["home"]}</a></li><li><a href="credits.html">{u["credits"]}</a></li>{privacy_link}</ul>
+    {mail}<p class="about-art">{e(TRAD["ui"][lang]["foot"])}</p><ul class="links"><li><a href="index.html">{u["home"]}</a></li><li><a href="sul.html">{e(s["home"][lang])}</a></li><li><a href="credits.html">{u["credits"]}</a></li>{privacy_link}</ul>
   </div>
 </footer>
-<script src="{up}assets/site.js" defer></script>
+{gate}<script src="{up}assets/site.js" defer></script>
 </body>
 </html>
 '''
@@ -274,6 +285,41 @@ def privacy(lang):
     return layout(lang, "privacy.html", f'{s["title"]} | Sippy Hamster', s["p"], f'<section class="privacy wrap"><h1>{e(s["title"])}</h1><dl>{rows}</dl></section>')
 
 
+def compare(drinks, lang):
+    """비교표"""
+    cols, up = UI[lang]["cols"], "" if lang == "en" else "../"
+    rows = ""
+    for d in drinks:
+        cells = "".join(f'<td data-label="{e(cols[k])}">{e(d["facts"][k][lang])}</td>' for k in cols)
+        rows += f'<tr><th scope="row"><a href="{d["id"]}.html">{photo(d, up)}<span>{e(short(d, lang))}</span></a></th>{cells}</tr>'
+    heads = "".join(f'<th scope="col">{e(c)}</th>' for c in cols.values())
+    return (f'<table class="compare" id="compare"><thead><tr><td></td>{heads}</tr></thead>'
+            f'<tbody>{rows}</tbody></table>')
+
+
+def sul_home(lang):
+    """술 코너. 술은 data/sul/, 문구는 data/sul_ui.json"""
+    s = {k: v[lang] for k, v in SUL_UI.items()}
+    up = "" if lang == "en" else "../"
+    groups = ""
+    for g in ("brew", "distil"):
+        cards = "".join(f'<li><a href="{d["id"]}.html">{photo(d, up, eager=True, small=False)}<b>{e(short(d, lang))}</b><span>{e(d["kind"][lang])}</span>'
+                        f'<em>{e(d["facts"]["alcohol"][lang])}</em></a></li>' for d in SUL if d["group"] == g)
+        groups += f'<section class="wrap sul-group"><h2>{e(s[g + "_h"])}</h2><p>{e(s[g + "_p"])}</p><ul class="circles">{cards}</ul></section>'
+    ids = {d["id"] for d in SUL}
+    vids = "".join(video_card(v, lang, up) for v in VIDEOS if v.get("drink") in ids)
+    clips = f'<section class="block wrap"><div class="head"><h2>{UI[lang]["latest"]}</h2></div><ul class="shorts">{vids}</ul></section>' if vids else ""
+    tips = "".join(f"<section><h3>{e(h)}</h3><p>{e(p)}</p></section>" for h, p in s["man"])
+    body = f'''<section class="hero sul">
+  <div class="wrap sul-top"><h1><span class="stick">{e(s["h1a"])}</span> <span class="stick sun">{e(s["h1b"])}</span></h1>
+  <p class="lead">{e(s["lead"])}</p><p class="adult">{UI[lang]["adult"]}</p></div>
+  {groups}
+</section>
+{clips}<section class="block wrap"><div class="head"><h2>{e(s["side"])}</h2></div>{compare(SUL, lang)}</section>
+<section class="block wrap"><div class="head"><h2>{e(s["man_h"])}</h2></div><div class="tips">{tips}</div></section>'''
+    return layout(lang, "sul.html", s["title"], s["meta"].replace("{n}", str(len(SUL))), body, sul=True)
+
+
 def home(lang):
     u = UI[lang]
     up = "" if lang == "en" else "../"
@@ -288,12 +334,8 @@ def home(lang):
         circles += f'<ul class="circles n{min(len(now), 3)}" aria-label="{u["pick"]}">{"".join(circle(d, True) for d in now)}</ul>'
     if later:
         circles += f'<div class="soon-box"><h2 class="later-h">{u["later"]}</h2><p>{u["later_p"]}</p><ul class="later">{"".join(map(circle, later))}</ul></div>'
-    vids = "".join(video_card(v, lang, up) for v in VIDEOS[: SITE["home_video_count"]])
-    cols = u["cols"]
-    rows = ""
-    for d in DRINKS:
-        cells = "".join(f'<td data-label="{e(cols[k])}">{e(d["facts"][k][lang])}</td>' for k in cols)
-        rows += f'<tr><th scope="row"><a href="{d["id"]}.html">{photo(d, up)}<span>{e(d["name"][lang])}</span></a></th>{cells}</tr>'
+    sul_ids = {d["id"] for d in SUL}  # 술 영상은 술 코너에만
+    vids = "".join(video_card(v, lang, up) for v in [v for v in VIDEOS if v.get("drink") not in sul_ids][: SITE["home_video_count"]])
     body = f'''{quiz_band(lang, QUIZZES[0])}
 <section class="hero">
   <div class="wrap top-row">
@@ -319,9 +361,10 @@ def home(lang):
 <section class="block wrap" aria-labelledby="side-h">
   <div class="head"><h2 id="side-h">{u["side"]}</h2></div>
   <p class="under">{u["side_p"]}</p>
-  <table class="compare" id="compare"><thead><tr><td></td>{"".join(f'<th scope="col">{e(c)}</th>' for c in cols.values())}</tr></thead><tbody>{rows}</tbody></table>
+  {compare(DRINKS, lang)}
   <p class="more"><button class="btn dark" type="button" id="more" hidden>{u["more"]}</button></p>
-</section>{signup(lang)}'''
+</section>
+<section class="sul-band wrap"><div><h2>{e(SUL_UI["band_h"][lang])}</h2><p>{e(SUL_UI["band_p"][lang])}</p></div><a class="btn" href="sul.html">{e(SUL_UI["band_b"][lang])}</a></section>{signup(lang)}'''
     ld = {"@context": "https://schema.org", "@type": "Organization", "name": "Sippy Hamster",
           "description": u["home_meta"], "sameAs": [YT, IG]}
     if SITE_URL:
@@ -392,7 +435,7 @@ def quiz_page(lang, quiz):
 def drink_page(d, i, lang):
     u = UI[lang]
     up = "" if lang == "en" else "../"
-    name = d["name"][lang]
+    name = short(d, lang)
     vids = [v for v in VIDEOS if v.get("drink") == d["id"]]
     if vids:
         more = ""
@@ -400,13 +443,16 @@ def drink_page(d, i, lang):
             more = f'<a href="https://www.youtube.com/playlist?list={e(d["playlist"])}" target="_blank" rel="noopener">{e(u["playlist"].format(name))}</a>'
         clips = (f'<section class="block wrap" aria-labelledby="v-h"><div class="head"><h2 id="v-h">{e(u["videos_of"].format(name))}</h2>{more}</div>'
                  f'<ul class="shorts">{"".join(video_card(v, lang, up) for v in vids)}</ul></section>')
+    elif d.get("adult"):
+        clips = ""
     else:
         clips = (f'<section class="soon wrap"><img src="{up}assets/sippy.jpg" alt="" width="96" height="96" loading="lazy"><div><h2>{e(u["soon_h"].format(name.lower()))}</h2><p>{u["soon_p"]}</p></div>'
                  f'<a class="btn dark" href="{SUBSCRIBE}" target="_blank" rel="noopener">{u["subscribe"]}</a></section>')
     facts = "".join(f'<div><dt>{e(u["cols"][k])}</dt><dd>{e(d["facts"][k][lang])}</dd></div>' for k in u["cols"])
     secs = "".join(f'<section><h2>{e(s["h"][lang])}</h2>{"".join(f"<p>{e(p[lang])}</p>" for p in s["p"])}</section>' for s in d["sections"])
     src = "".join(f'<li><a href="{e(h)}" target="_blank" rel="noopener">{e(t)}</a></li>' for t, h in d["sources"])
-    nxt = DRINKS[(i + 1) % len(DRINKS)]
+    pool = SUL if d.get("adult") else DRINKS
+    nxt = pool[(i + 1) % len(pool)]
     band = "".join(quiz_band(lang, x) + "\n" for x in QUIZZES if x["drink"] == d["id"])
     adult = f'<p class="adult">{u["adult"]}</p>' if d.get("adult") else ""
     second = f'<span class="stick sun" lang="ko">{d["name"]["ko"]}</span>' if lang != "ko" else ""
@@ -427,13 +473,13 @@ def drink_page(d, i, lang):
 <div class="story wrap n{len(d["sections"])}">{secs}</div>
 <div class="after wrap">
   <section class="sources"><h2>{u["sources"]}</h2><ul>{src}</ul></section>
-  <a class="next" href="{nxt["id"]}.html">{photo(nxt, up)}<span>{u["next"]}<b>{e(nxt["name"][lang])}</b></span></a>
+  <a class="next" href="{nxt["id"]}.html">{photo(nxt, up)}<span>{SUL_UI["next"][lang] if d.get("adult") else u["next"]}<b>{e(short(nxt, lang))}</b></span></a>
 </div>{signup(lang)}'''
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": f'{name} ({d["name"]["ko"]})' if lang != "ko" else name,
           "description": d["meta"][lang], "inLanguage": TAG[lang], "author": {"@type": "Organization", "name": "Sippy Hamster", "url": YT}}
     if SITE_URL:
         ld["image"] = f'{SITE_URL}/assets/photos/{d["id"]}.jpg'
-    return layout(lang, d["id"] + ".html", u["guide"].format(name, d["name"]["ko"], eun(d["name"]["ko"])), d["meta"][lang], body, ld=ld)
+    return layout(lang, d["id"] + ".html", u["guide"].format(name, d["name"]["ko"], eun(d["name"]["ko"])), d["meta"][lang], body, ld=ld, sul=bool(d.get("adult")))
 
 
 def credits(lang):
@@ -441,7 +487,7 @@ def credits(lang):
     up = "" if lang == "en" else "../"
     items = "".join(
         f'<li>{photo(d, up)}<p><b>{e(d["name"][lang])}</b><br><a href="{e(d["photo"]["page"])}" target="_blank" rel="noopener">{e(d["photo"]["author"])}</a>, '
-        f'<a href="{e(d["photo"]["license_url"])}" target="_blank" rel="noopener">{e(d["photo"]["license"])}</a></p></li>' for d in DRINKS)
+        f'<a href="{e(d["photo"]["license_url"])}" target="_blank" rel="noopener">{e(d["photo"]["license"])}</a></p></li>' for d in DRINKS + SUL)
     names = {d["id"]: d["name"][lang] for d in DRINKS}
     link = lambda href, text: f'<a href="{e(href)}" target="_blank" rel="noopener">{e(text)}</a>'
     others = "".join(f'<li><b>{e(p["name"][lang] if "name" in p else names[k])}</b>: {link(p["page"], p["author"])}, {link(p["license_url"], p["license"])}</li>' for k, p in INTRO["other_photos"].items())
@@ -469,10 +515,10 @@ def main():
     shutil.copytree(os.path.join(ROOT, "assets"), os.path.join(OUT, "assets"))
     pages = []
     for lang, _, _, folder in LANGS:
-        made = {"index.html": home(lang), "credits.html": credits(lang), **{x["page"]: quiz_page(lang, x) for x in QUIZZES}}
+        made = {"index.html": home(lang), "credits.html": credits(lang), "sul.html": sul_home(lang), **{x["page"]: quiz_page(lang, x) for x in QUIZZES}}
         if KIT:
             made["privacy.html"] = privacy(lang)
-        for i, d in enumerate(DRINKS):
+        for i, d in [*enumerate(DRINKS), *enumerate(SUL)]:
             made[d["id"] + ".html"] = drink_page(d, i, lang)
         for name, text in made.items():
             with open(os.path.join(OUT, folder, name), "w", encoding="utf-8") as f:
@@ -489,7 +535,7 @@ def main():
             f.write("</urlset>\n")
         with open(os.path.join(OUT, "robots.txt"), "w") as f:
             f.write(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
-    print(f"완성: 페이지 {len(pages)}개, 영상 {len(VIDEOS)}개, 음료 {len(DRINKS)}개")
+    print(f"완성: 페이지 {len(pages)}개, 영상 {len(VIDEOS)}개, 음료 {len(DRINKS)}개, 술 {len(SUL)}개")
 
 
 if __name__ == "__main__":

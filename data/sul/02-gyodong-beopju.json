@@ -1,0 +1,152 @@
+{
+  "id": "gyodong-beopju",
+  "group": "brew",
+  "name": {
+    "en": "Gyodong Beopju",
+    "ko": "교동법주",
+    "ja": "校洞法酒（キョドンポプチュ）",
+    "zh": "校洞法酒",
+    "zht": "校洞法酒"
+  },
+  "hangul": "교동법주",
+  "say": "Gyodong beopju",
+  "say_ja": "キョドンボプチュ",
+  "keywords": [
+    "gyodong beopju",
+    "beopju",
+    "교동법주",
+    "법주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Clear rice wine from Gyeongju",
+    "ko": "경주의 맑은 쌀 술",
+    "ja": "慶州の澄んだお米のお酒",
+    "zh": "庆州的清澈米酒",
+    "zht": "慶州的清澈米酒"
+  },
+  "meta": {
+    "en": "Gyodong Beopju (교동법주) is a clear rice wine made by one family in Gyeongju for generations. What it tastes like, how strong it is and how it is made.",
+    "ko": "경주 최부자 집안이 대대로 빚어 온 맑은 술, 교동법주. 맛과 도수, 빚는 법을 알려 드려요.",
+    "ja": "慶州の崔家が代々つくってきた澄んだお酒、校洞法酒（교동법주）。味、度数、つくり方を紹介します。",
+    "zh": "校洞法酒（교동법주）是庆州崔氏家族世代酿造的清酒。味道、度数和酿造方法，这里都有。",
+    "zht": "校洞法酒（교동법주）是慶州崔氏家族世代釀造的清酒。味道、酒精濃度和釀造方法，這裡都有。"
+  },
+  "lead": {
+    "en": "A pale gold rice wine that one family in Gyeongju has been making for generations.",
+    "ko": "경주의 한 집안이 대대로 빚어 온, 옅은 금빛의 맑은 술이에요.",
+    "ja": "慶州のある一家が代々つくり続けてきた、淡い金色の澄んだお酒です。",
+    "zh": "庆州一个家族世代酿造的淡金色清酒。",
+    "zht": "慶州一個家族世代釀造的淡金色清酒。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Rich and sweet, a little tangy",
+      "ko": "진하고 달고, 살짝 새콤해요",
+      "ja": "コクのある甘みと、ほのかな酸味",
+      "zh": "醇厚甘甜，略带酸味",
+      "zht": "醇厚甘甜，略帶酸味"
+    },
+    "served": {
+      "en": "Chilled, in a small cup",
+      "ko": "차갑게, 작은 잔에",
+      "ja": "冷やして、小さな杯で",
+      "zh": "冰镇，用小杯喝",
+      "zht": "冰鎮，用小杯喝"
+    },
+    "alcohol": {
+      "en": "16 to 18%",
+      "ko": "16~18%",
+      "ja": "16〜18%",
+      "zh": "16~18%",
+      "zht": "16~18%"
+    },
+    "allergens": {
+      "en": "Wheat, from the starter",
+      "ko": "누룩에 밀이 들어가요",
+      "ja": "麹に小麦を使います",
+      "zh": "酒曲含小麦",
+      "zht": "酒麴含小麥"
+    },
+    "where": {
+      "en": "Gyeongju",
+      "ko": "경주",
+      "ja": "慶州（キョンジュ）",
+      "zh": "庆州",
+      "zht": "慶州"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "Whose recipe is it?",
+        "ko": "누가 만든 술일까요?",
+        "ja": "だれがつくったお酒？",
+        "zh": "这是谁家的酒？",
+        "zht": "這是誰家的酒？"
+      },
+      "p": [
+        {
+          "en": "It belongs to the Choe family of Gyo-dong, Gyeongju, famous in Korea as the “rich Choe family”. An ancestor, Choe Guk-seon, is said to have first made it in the time of King Sukjong. The family served it to guests and at ceremonies for their ancestors.",
+          "ko": "경주 교동의 최부자 집안 술이에요. 조선 숙종 때 최국선이 처음 빚었다고 전해져요. 집에 온 손님을 대접하고 제사를 지낼 때 쓰던 술이에요.",
+          "ja": "慶州・校洞の名家「崔富者（チェブジャ）」の家のお酒です。朝鮮王朝の粛宗の時代に、崔国璿（チェ・グクソン）が初めてつくったと伝えられています。客をもてなすときや、先祖の祭祀に使われてきました。",
+          "zh": "这是庆州校洞“崔富者”家族的酒。据说朝鲜肃宗时期，由崔国璿首次酿造。家里招待客人、祭祀祖先时都会用到它。",
+          "zht": "這是慶州校洞「崔富者」家族的酒。據說朝鮮肅宗時期，由崔國璿首次釀造。家裡招待客人、祭祀祖先時都會用到它。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "How is it made?",
+        "ko": "어떻게 빚을까요?",
+        "ja": "どうやってつくる？",
+        "zh": "怎么酿的？",
+        "zht": "怎麼釀的？"
+      },
+      "p": [
+        {
+          "en": "Glutinous rice, a wheat starter called nuruk and water from the family well, boiled and cooled. It ferments twice and then rests, for about 100 days in all.",
+          "ko": "찹쌀과 누룩, 그리고 집 마당의 우물물을 끓여 식혀서 써요. 두 번 발효시키고 익히는 데 약 100일이 걸려요.",
+          "ja": "もち米とヌルク（麹）、そして庭の井戸の水を沸かして冷ましたものを使います。二度発酵させ、約100日かけて熟成させます。",
+          "zh": "用糯米、酒曲，以及自家院中井水烧开放凉后酿造。经过两次发酵，前后约需100天。",
+          "zht": "用糯米、酒麴，以及自家院中井水煮開放涼後釀造。經過兩次發酵，前後約需100天。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "A protected tradition",
+        "ko": "나라가 지키는 술",
+        "ja": "国が守るお酒",
+        "zh": "受国家保护的酒",
+        "zht": "受國家保護的酒"
+      },
+      "p": [
+        {
+          "en": "In 1986 Korea listed three traditional liquors as national heritage. This is one of them, along with Dugyeonju and Munbaeju.",
+          "ko": "1986년에 국가무형유산이 된 세 가지 술 가운데 하나예요. 나머지 둘은 두견주와 문배주예요.",
+          "ja": "1986年、韓国は三つの伝統酒を国の無形遺産に指定しました。その一つがこのお酒で、あとの二つは杜鵑酒とムンベ酒です。",
+          "zh": "1986年，韩国将三种传统酒列为国家无形遗产，它是其中之一。另外两种是杜鹃酒和文杯酒。",
+          "zht": "1986年，韓國將三種傳統酒列為國家無形遺產，它是其中之一。另外兩種是杜鵑酒和文杯酒。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Korea Heritage Service: Gyeongju Gyodong Beopju",
+      "https://www.data.go.kr/data/15162074/fileData.do"
+    ],
+    [
+      "Encyclopedia of Korean Culture: 경주 교동법주",
+      "https://encykorea.aks.ac.kr/Article/E0002828"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:36911_교동법주_국가무형_경주교동법주_1997_경북_경주.jpg",
+    "author": "Cultural Heritage Administration of Korea",
+    "license": "KOGL Type 1",
+    "license_url": "https://www.kogl.or.kr/info/licenseType1.do"
+  }
+}

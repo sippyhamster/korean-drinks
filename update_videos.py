@@ -68,7 +68,7 @@ def main():
     with open(os.path.join(ROOT, "data/site.json"), encoding="utf-8") as f:
         channel = json.load(f)["youtube_channel_id"]
     drinks = []
-    for p in sorted(glob.glob(os.path.join(ROOT, "data/drinks/*.json"))):
+    for p in sorted(glob.glob(os.path.join(ROOT, "data/drinks/*.json")) + glob.glob(os.path.join(ROOT, "data/sul/*.json"))):
         with open(p, encoding="utf-8") as f:
             drinks.append(json.load(f))
     with open(VIDEOS, encoding="utf-8") as f:

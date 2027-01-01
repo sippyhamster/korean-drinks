@@ -1,0 +1,151 @@
+{
+  "id": "igangju",
+  "group": "distil",
+  "name": {
+    "en": "Igangju",
+    "ko": "이강주",
+    "ja": "梨薑酒（イガンジュ）",
+    "zh": "梨姜酒",
+    "zht": "梨薑酒"
+  },
+  "hangul": "이강주",
+  "say": "Igangju",
+  "say_ja": "イガンジュ",
+  "keywords": [
+    "igangju",
+    "leegangju",
+    "이강주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Soju with pear and ginger",
+    "ko": "배와 생강을 넣은 소주",
+    "ja": "梨としょうがの焼酎",
+    "zh": "加梨和生姜的烧酒",
+    "zht": "加梨和生薑的燒酒"
+  },
+  "meta": {
+    "en": "Igangju (이강주) is a Jeonju liquor of distilled soju with pear, ginger, turmeric, cinnamon and honey. What it tastes like and how to drink it.",
+    "ko": "소주에 배와 생강, 울금, 계피, 꿀을 넣은 전주의 술, 이강주. 맛과 이름의 뜻, 마시는 법을 알려 드려요.",
+    "ja": "梨薑酒（이강주）は、焼酎に梨、しょうが、うこん、シナモン、はちみつを加えた全州のお酒。味と名前の意味、飲み方を紹介します。",
+    "zh": "梨姜酒（이강주）是全州的酒，在烧酒中加入梨、生姜、姜黄、肉桂和蜂蜜。味道、名字的由来和喝法，这里都有。",
+    "zht": "梨薑酒（이강주）是全州的酒，在燒酒中加入梨、生薑、薑黃、肉桂和蜂蜜。味道、名字的由來和喝法，這裡都有。"
+  },
+  "lead": {
+    "en": "Pear, ginger, cinnamon and honey, in a soju from Jeonju.",
+    "ko": "전주의 소주에 배와 생강, 계피, 꿀을 더했어요.",
+    "ja": "全州の焼酎に、梨、しょうが、シナモン、はちみつを合わせました。",
+    "zh": "全州的烧酒，加上梨、生姜、肉桂和蜂蜜。",
+    "zht": "全州的燒酒，加上梨、生薑、肉桂和蜂蜜。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Lightly sweet, gingery, warm spice",
+      "ko": "은은하게 달고 생강 향이 알싸해요",
+      "ja": "ほんのり甘く、しょうがの香り",
+      "zh": "微甜，姜香微辛",
+      "zht": "微甜，薑香微辛"
+    },
+    "served": {
+      "en": "Chilled, in a small cup",
+      "ko": "차갑게, 작은 잔에",
+      "ja": "冷やして、小さな杯で",
+      "zh": "冰镇，用小杯喝",
+      "zht": "冰鎮，用小杯喝"
+    },
+    "alcohol": {
+      "en": "19 or 25%",
+      "ko": "19% 또는 25%",
+      "ja": "19%または25%",
+      "zh": "19% 或 25%",
+      "zht": "19% 或 25%"
+    },
+    "allergens": {
+      "en": "Wheat, barley, honey",
+      "ko": "밀, 보리, 꿀",
+      "ja": "小麦、大麦、はちみつ",
+      "zh": "小麦、大麦、蜂蜜",
+      "zht": "小麥、大麥、蜂蜜"
+    },
+    "where": {
+      "en": "Jeonju",
+      "ko": "전주",
+      "ja": "全州（チョンジュ）",
+      "zh": "全州",
+      "zht": "全州"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "What does the name mean?",
+        "ko": "이름은 무슨 뜻일까요?",
+        "ja": "名前の意味は？",
+        "zh": "名字是什么意思？",
+        "zht": "名字是什麼意思？"
+      },
+      "p": [
+        {
+          "en": "I is pear, gang is ginger and ju is liquor. Jeonju was known for its pears and nearby Bongdong for its ginger, so the name is almost a map of the area.",
+          "ko": "배 이(梨), 생강 강(薑), 술 주(酒)예요. 전주는 배로, 가까운 봉동은 생강으로 이름난 곳이라 이름에 동네 특산물이 다 들어 있어요.",
+          "ja": "イは梨、ガンはしょうが（薑）、ジュは酒。全州は梨、近くの鳳東（ポンドン）はしょうがの名産地。名前に地元の特産品がそのまま入っています。",
+          "zh": "就是字面的意思：梨、姜、酒。全州以梨闻名，附近的凤东以姜闻名，名字里装着当地的特产。",
+          "zht": "就是字面的意思：梨、薑、酒。全州以梨聞名，附近的鳳東以薑聞名，名字裡裝著當地的特產。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "How is it made?",
+        "ko": "어떻게 만들까요?",
+        "ja": "どうやってつくる？",
+        "zh": "怎么做的？",
+        "zht": "怎麼做的？"
+      },
+      "p": [
+        {
+          "en": "First comes a distilled soju. Pear, ginger, turmeric and cinnamon steep in it, honey goes in, and it is left to mature. Turmeric gives it a faint yellow colour.",
+          "ko": "먼저 소주를 내려요. 거기에 배와 생강, 울금, 계피를 우리고 꿀을 넣어 익혀요. 울금 덕분에 빛깔이 옅은 노란색이에요.",
+          "ja": "まず焼酎を蒸留します。そこに梨、しょうが、うこん、シナモンを漬け込み、はちみつを加えて熟成させます。うこんのおかげで、色はほんのり黄色です。",
+          "zh": "先蒸馏出烧酒，再放入梨、生姜、姜黄和肉桂浸泡，加蜂蜜后静置熟成。姜黄让酒带上淡淡的黄色。",
+          "zht": "先蒸餾出燒酒，再放入梨、生薑、薑黃和肉桂浸泡，加蜂蜜後靜置熟成。薑黃讓酒帶上淡淡的黃色。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "An old favourite",
+        "ko": "옛 책에도 나오는 술",
+        "ja": "昔の本にも登場",
+        "zh": "古书里也有它",
+        "zht": "古書裡也有它"
+      },
+      "p": [
+        {
+          "en": "It appears in books about the customs of the Joseon period, and it is often counted among the three great liquors of that time. If you like ginger tea, start here.",
+          "ko": "조선 시대의 풍속을 적은 책에도 나오고, 흔히 조선 3대 명주로 꼽혀요. 생강차를 좋아한다면 이 술부터 만나 보세요.",
+          "ja": "朝鮮時代の風習を記した本にも登場し、「朝鮮三大名酒」の一つに数えられることも多いお酒です。しょうが茶が好きな人は、ここから始めてみては。",
+          "zh": "记录朝鲜时代风俗的书中就有它，也常被列为“朝鲜三大名酒”之一。如果你喜欢姜茶，可以从它开始。",
+          "zht": "記錄朝鮮時代風俗的書中就有它，也常被列為「朝鮮三大名酒」之一。如果你喜歡薑茶，可以從它開始。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Korea.net: Leegangju",
+      "https://www.korea.net/NewsFocus/FoodTravel/view?articleId=219642"
+    ],
+    [
+      "Hansik Magazine: Jeonju Igangju",
+      "https://www.hansik.or.kr/magazines/list/magazineDetail/6/2746"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Leegangju_Korean_Traditional_Liquor_10.jpg",
+    "author": "Republic of Korea (KOCIS), Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "cats": {
+    "en": [
+      "Drinks",
+      "Liquor"
+    ],
+    "ko": [
+      "음료",
+      "술"
+    ],
+    "ja": [
+      "飲みもの",
+      "お酒"
+    ],
+    "zh": [
+      "饮品",
+      "酒"
+    ],
+    "zht": [
+      "飲品",
+      "酒"
+    ]
+  },
+  "title": {
+    "en": "Traditional Korean liquor: makgeolli, soju and more | Sippy Hamster",
+    "ko": "한국의 전통술: 막걸리부터 증류식 소주까지 | Sippy Hamster",
+    "ja": "韓国の伝統酒：マッコリから蒸留焼酎まで | Sippy Hamster",
+    "zh": "韩国传统酒：从马格利米酒到蒸馏烧酒 | Sippy Hamster",
+    "zht": "韓國傳統酒：從馬格利米酒到蒸餾燒酒 | Sippy Hamster"
+  },
+  "meta": {
+    "en": "Meet {n} traditional Korean liquors, from makgeolli to distilled soju: taste, strength and story. For adults only.",
+    "ko": "막걸리부터 증류식 소주까지 한국 전통술 {n}가지의 맛과 도수, 이야기를 알려 드려요. 성인만 볼 수 있어요.",
+    "ja": "マッコリから蒸留焼酎まで、韓国の伝統酒{n}種類の味、度数、ものがたり。大人のためのページです。",
+    "zh": "从马格利米酒到蒸馏烧酒，介绍{n}种韩国传统酒的味道、度数和故事。仅限成年人。",
+    "zht": "從馬格利米酒到蒸餾燒酒，介紹{n}種韓國傳統酒的味道、酒精濃度和故事。僅限成年人。"
+  },
+  "h1a": {
+    "en": "Korea’s",
+    "ko": "한국의",
+    "ja": "韓国の",
+    "zh": "韩国的",
+    "zht": "韓國的"
+  },
+  "h1b": {
+    "en": "traditional liquor",
+    "ko": "전통술",
+    "ja": "伝統酒",
+    "zh": "传统酒",
+    "zht": "傳統酒"
+  },
+  "lead": {
+    "en": "Some are brewed, some are distilled. Most have a family or a town behind them.",
+    "ko": "빚은 술과 내린 술, 그리고 그 술을 지켜 온 마을과 집안 이야기예요.",
+    "ja": "仕込んだお酒と、蒸留したお酒。その多くに、守ってきた家や町のものがたりがあります。",
+    "zh": "有酿造的，也有蒸馏的。大多数酒的背后，都有一个家族或一座小城。",
+    "zht": "有釀造的，也有蒸餾的。大多數酒的背後，都有一個家族或一座小城。"
+  },
+  "brew_h": {
+    "en": "Brewed",
+    "ko": "빚은 술",
+    "ja": "仕込んだお酒",
+    "zh": "酿造酒",
+    "zht": "釀造酒"
+  },
+  "brew_p": {
+    "en": "Rice, water and a starter called nuruk, left to ferment.",
+    "ko": "쌀과 물, 누룩을 섞어 발효시킨 술이에요.",
+    "ja": "お米と水、ヌルク（麹）を合わせて発酵させたお酒です。",
+    "zh": "用米、水和酒曲发酵而成。",
+    "zht": "用米、水和酒麴發酵而成。"
+  },
+  "distil_h": {
+    "en": "Distilled",
+    "ko": "내린 술 (증류식 소주)",
+    "ja": "蒸留したお酒",
+    "zh": "蒸馏酒",
+    "zht": "蒸餾酒"
+  },
+  "distil_p": {
+    "en": "A brewed liquor, heated and collected drop by drop. Much stronger.",
+    "ko": "빚은 술을 끓여 이슬처럼 받아 낸 술이에요. 도수가 훨씬 높아요.",
+    "ja": "仕込んだお酒を熱し、露のように集めたもの。度数はずっと高めです。",
+    "zh": "把酿好的酒加热，像收集露水一样一滴滴接下来。度数高得多。",
+    "zht": "把釀好的酒加熱，像收集露水一樣一滴滴接下來。酒精濃度高得多。"
+  },
+  "side": {
+    "en": "Side by side",
+    "ko": "한눈에 비교해요",
+    "ja": "ひと目でくらべる",
+    "zh": "一目了然",
+    "zht": "一目了然"
+  },
+  "man_h": {
+    "en": "Before you pour",
+    "ko": "마시기 전에",
+    "ja": "飲む前に",
+    "zh": "喝之前",
+    "zht": "喝之前"
+  },
+  "man": {
+    "en": [
+      [
+        "Age",
+        "Korea does not sell alcohol to anyone under 19. Bring your passport. Elsewhere, follow the local law."
+      ],
+      [
+        "Pouring",
+        "Fill each other’s cups rather than your own. Use both hands when you pour for, or receive from, someone older."
+      ],
+      [
+        "Going home",
+        "Never drive after drinking, not even one cup. Drink water, and take a taxi or the subway."
+      ]
+    ],
+    "ko": [
+      [
+        "나이",
+        "한국에서는 19세 미만에게 술을 팔지 않아요. 다른 나라에서는 그곳의 법을 따라 주세요."
+      ],
+      [
+        "따르기",
+        "내 잔은 서로 채워 줘요. 어른께 따르거나 받을 때는 두 손을 써요."
+      ],
+      [
+        "집에 갈 때",
+        "한 잔만 마셨어도 운전하지 마세요. 물을 자주 마시고, 대중교통이나 택시를 타요."
+      ]
+    ],
+    "ja": [
+      [
+        "年齢",
+        "韓国では19歳未満にお酒を販売しません。日本では20歳から。それぞれの国の法律を守りましょう。"
+      ],
+      [
+        "つぎ方",
+        "自分でつがず、おたがいにつぎ合います。目上の人についだり、ついでもらったりするときは両手で。"
+      ],
+      [
+        "帰り道",
+        "一杯だけでも、飲んだら運転しないこと。水を飲みながら楽しみ、帰りは電車やタクシーで。"
+      ]
+    ],
+    "zh": [
+      [
+        "年龄",
+        "韩国不向未满19岁的人售酒，购买时请带好护照。在其他地方，请遵守当地法律。"
+      ],
+      [
+        "倒酒",
+        "不给自己倒，而是互相倒。给长辈倒酒或接酒时，要用双手。"
+      ],
+      [
+        "回家",
+        "哪怕只喝一杯也不要开车。多喝水，回家坐地铁或出租车。"
+      ]
+    ],
+    "zht": [
+      [
+        "年齡",
+        "韓國不向未滿19歲的人賣酒，購買時記得帶護照。在其他地方，請遵守當地法律。"
+      ],
+      [
+        "倒酒",
+        "不替自己倒，而是互相倒。替長輩倒酒或接酒時，要用雙手。"
+      ],
+      [
+        "回家",
+        "哪怕只喝一杯也不要開車。多喝水，回家搭地鐵或計程車。"
+      ]
+    ]
+  },
+  "gate_h": {
+    "en": "This part is about alcohol",
+    "ko": "여기부터는 술 이야기예요",
+    "ja": "ここからはお酒のページです",
+    "zh": "接下来是酒的页面",
+    "zht": "接下來是酒的頁面"
+  },
+  "gate_p": {
+    "en": "Are you old enough to drink where you live?",
+    "ko": "사는 곳에서 술을 마실 수 있는 나이인가요? 한국은 19세부터예요.",
+    "ja": "お住まいの国でお酒を飲める年齢ですか？日本は20歳からです。",
+    "zh": "你是否已达到所在地的法定饮酒年龄？",
+    "zht": "你是否已達到所在地的法定飲酒年齡？"
+  },
+  "yes": {
+    "en": "Yes, I am",
+    "ko": "네, 성인이에요",
+    "ja": "はい",
+    "zh": "是的",
+    "zht": "是的"
+  },
+  "no": {
+    "en": "No, back to drinks",
+    "ko": "아니요, 음료 보러 갈래요",
+    "ja": "いいえ、飲みものへ",
+    "zh": "还没有，去看饮品",
+    "zht": "還沒有，去看飲品"
+  },
+  "band_h": {
+    "en": "Looking for makgeolli or soju?",
+    "ko": "막걸리와 소주를 찾으세요?",
+    "ja": "マッコリやソジュをお探しですか？",
+    "zh": "在找马格利米酒或烧酒？",
+    "zht": "在找馬格利米酒或燒酒？"
+  },
+  "band_p": {
+    "en": "Drinks with alcohol have their own corner.",
+    "ko": "알코올이 들어간 술은 따로 모아 두었어요.",
+    "ja": "アルコール入りのお酒は、別のコーナーにまとめました。",
+    "zh": "含酒精的酒类单独放在一个专区。",
+    "zht": "含酒精的酒類單獨放在一個專區。"
+  },
+  "band_b": {
+    "en": "Go to liquor (adults)",
+    "ko": "술 코너 가기 (성인)",
+    "ja": "お酒のコーナーへ（成人向け）",
+    "zh": "前往酒类专区（成人）",
+    "zht": "前往酒類專區（成人）"
+  },
+  "home": {
+    "en": "All liquor",
+    "ko": "술 전체",
+    "ja": "お酒の一覧",
+    "zh": "全部酒类",
+    "zht": "全部酒類"
+  },
+  "next": {
+    "en": "Next liquor",
+    "ko": "다음 술",
+    "ja": "次のお酒",
+    "zh": "下一款酒",
+    "zht": "下一款酒"
+  }
+}

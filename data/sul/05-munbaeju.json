@@ -1,0 +1,153 @@
+{
+  "id": "munbaeju",
+  "group": "distil",
+  "name": {
+    "en": "Munbaeju",
+    "ko": "문배주",
+    "ja": "ムンベ酒（ムンベジュ）",
+    "zh": "文杯酒",
+    "zht": "文杯酒"
+  },
+  "hangul": "문배주",
+  "say": "Munbaeju",
+  "say_ja": "ムンベジュ",
+  "keywords": [
+    "munbaeju",
+    "munbaesul",
+    "moonbaesool",
+    "문배주",
+    "문배술"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Smells of pears, has no pears",
+    "ko": "배 없이 배 향이 나는 술",
+    "ja": "梨なしで梨が香るお酒",
+    "zh": "没有梨却有梨香",
+    "zht": "沒有梨卻有梨香"
+  },
+  "meta": {
+    "en": "Munbaeju (문배주) is a Korean spirit made from millet and sorghum that smells of wild pear, with no pear in it. How strong it is, where it comes from and how to drink it.",
+    "ko": "조와 수수로 빚었는데 돌배 향이 나는 문배주. 도수와 유래, 마시는 법을 알려 드려요.",
+    "ja": "ムンベ酒（문배주）は、あわとコーリャンからつくるのに山梨の香りがする蒸留酒。度数、由来、飲み方を紹介します。",
+    "zh": "文杯酒（문배주）用小米和高粱酿成，却有山梨的香气。度数、来历和喝法，这里都有。",
+    "zht": "文杯酒（문배주）用小米和高粱釀成，卻有山梨的香氣。酒精濃度、來歷和喝法，這裡都有。"
+  },
+  "lead": {
+    "en": "It smells of wild pear. There is no pear in it.",
+    "ko": "돌배 향이 나요. 그런데 배는 하나도 안 들어가요.",
+    "ja": "山梨の香りがします。でも、梨はひとつも入っていません。",
+    "zh": "闻起来是山梨香，里面却一点梨也没有。",
+    "zht": "聞起來是山梨香，裡面卻一點梨也沒有。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Clean, with a pear-like scent",
+      "ko": "깔끔하고 배 향이 나요",
+      "ja": "すっきり、梨のような香り",
+      "zh": "清爽，带梨香",
+      "zht": "清爽，帶梨香"
+    },
+    "served": {
+      "en": "In a small cup, sipped slowly",
+      "ko": "작은 잔에 조금씩",
+      "ja": "小さな杯で少しずつ",
+      "zh": "用小杯慢慢喝",
+      "zht": "用小杯慢慢喝"
+    },
+    "alcohol": {
+      "en": "40%; a 25% version too",
+      "ko": "40%, 25%짜리도 있어요",
+      "ja": "40%。25%のものも",
+      "zh": "40%，也有 25% 的",
+      "zht": "40%，也有 25% 的"
+    },
+    "allergens": {
+      "en": "Millet, sorghum; some starters use wheat",
+      "ko": "조, 수수. 누룩에 밀을 쓰기도 해요",
+      "ja": "あわ、コーリャン。麹に小麦を使うことも",
+      "zh": "小米、高粱，酒曲可能含小麦",
+      "zht": "小米、高粱，酒麴可能含小麥"
+    },
+    "where": {
+      "en": "A traditional liquor shop",
+      "ko": "전통주 전문점",
+      "ja": "伝統酒の専門店",
+      "zh": "传统酒专卖店",
+      "zht": "傳統酒專賣店"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "Where does the pear come from?",
+        "ko": "배 향은 어디서 날까요?",
+        "ja": "梨の香りはどこから？",
+        "zh": "梨香从哪里来？",
+        "zht": "梨香從哪裡來？"
+      },
+      "p": [
+        {
+          "en": "Munbae is a kind of wild pear, and the liquor is named for its scent. The scent comes only from the grains, millet and sorghum, as they ferment and are distilled.",
+          "ko": "문배는 산에서 나는 돌배의 한 종류예요. 술에서 그 향이 난다고 이런 이름이 붙었어요. 배를 넣는 게 아니라 조와 수수를 발효하고 증류하는 동안 생기는 향이에요.",
+          "ja": "ムンベは山に実る野生の梨の一種。その香りがすることから名づけられました。梨を入れるのではなく、あわとコーリャンが発酵し、蒸留されるあいだに生まれる香りです。",
+          "zh": "“문배（munbae）”是一种野山梨，这酒因为有它的香气而得名。香气并非来自梨，而是小米和高粱在发酵、蒸馏过程中产生的。",
+          "zht": "「문배（munbae）」是一種野山梨，這酒因為有它的香氣而得名。香氣並非來自梨，而是小米和高粱在發酵、蒸餾過程中產生的。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "From the north to the south",
+        "ko": "북쪽에서 온 술",
+        "ja": "北からやってきたお酒",
+        "zh": "来自北方的酒",
+        "zht": "來自北方的酒"
+      },
+      "p": [
+        {
+          "en": "It was first made in the Pyeongan region, in what is now North Korea. One family carried the recipe south, and it became national heritage in 1986. Today it is made in Gimpo, near Seoul.",
+          "ko": "원래는 지금의 북한 땅인 평안도에서 빚던 술이에요. 한 집안이 남쪽에서 솜씨를 이었고, 1986년에 국가무형유산이 됐어요. 지금은 서울 가까이 김포에서 만들어요.",
+          "ja": "もとは、いまの北朝鮮にあたる平安道のお酒でした。ある一家が南で技を受け継ぎ、1986年に国の無形遺産となりました。現在はソウル近郊の金浦でつくられています。",
+          "zh": "它原本是平安道的酒，那里现在属于朝鲜。一个家族在南方把手艺传了下来，1986年成为韩国国家无形遗产。如今在首尔附近的金浦酿造。",
+          "zht": "它原本是平安道的酒，那裡現在屬於北韓。一個家族在南方把手藝傳了下來，1986年成為韓國國家無形遺產。如今在首爾附近的金浦釀造。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "How should you drink it?",
+        "ko": "어떻게 마실까요?",
+        "ja": "どう飲む？",
+        "zh": "怎么喝？",
+        "zht": "怎麼喝？"
+      },
+      "p": [
+        {
+          "en": "Smell it first, then take small sips. If 40% is too much, the maker suggests plain tonic water, three parts to one part munbaeju.",
+          "ko": "먼저 향을 맡고 조금씩 마셔요. 40%가 부담스러우면 토닉워터 3, 문배주 1로 섞어 보라고 만드는 분이 권해요.",
+          "ja": "まず香りを楽しんでから、少しずつ。40%が強すぎるときは、トニックウォーター3に対してムンベ酒1で割るのが、つくり手のおすすめです。",
+          "zh": "先闻香，再小口喝。如果觉得40度太烈，酿酒人建议用三份汤力水兑一份文杯酒。",
+          "zht": "先聞香，再小口喝。如果覺得40度太烈，釀酒人建議用三份通寧水兌一份文杯酒。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Korea.net: Munbaeju",
+      "https://www.korea.net/NewsFocus/FoodTravel/view?articleId=218592"
+    ],
+    [
+      "Encyclopedia of Korean Culture: 문배주",
+      "https://encykorea.aks.ac.kr/Article/E0019484"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Munbaeju_Korean_Traditional_Liquor_10.jpg",
+    "author": "Republic of Korea (KOCIS), Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+}
