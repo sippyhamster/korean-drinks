@@ -27,6 +27,7 @@
 | 새 음료 메일 알림 | `data/site.json` 의 `kit_form` 에 Kit 폼 번호를 넣으면 신청 칸과 개인정보 안내 페이지가 나타남 (비우면 사라짐). 문구는 `data/signup.json` |
 | 음료 설명 | `data/drinks/` 의 음료별 파일 |
 | 술 코너 | 술별 설명은 `data/sul/` (`group` 은 빚은 술 `brew`, 소주와 내린 술 `distil`, 과일·인삼 술 `fruit`. `region` 은 `seoul` `gangwon` `chungcheong` `jeolla` `gyeongsang` `jeju` `all`. 술이 아닌 재료 사진이면 `photo_kind` 를 `ing`, 만드는 모습이면 `make`), 코너 문구와 나이 확인 창은 `data/sul_ui.json`. 첫 화면, 주문하기, 소개 영상에는 나오지 않음 |
+| 만드는 과정 영상 | `data/craft.json`. 다른 채널의 영상이라 지워지면 화면이 비니, 영상 번호(`yt`)와 채널 이름, 길이를 바꿔 주면 됨 |
 | 일본어·중국어 화면 문구 | `data/ui_more.json` |
 | 영상 제목과 음료 분류 | `data/videos.json` |
 | 주문하기 음성 | `assets/voice/음료id-잔수.mp3` (한 잔, 두 잔, 세 잔). 음료를 추가하면 음성 3개도 추가. 음료 파일에 `"bowl": true` 를 넣으면 그릇으로 셈 |

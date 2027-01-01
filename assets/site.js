@@ -137,3 +137,23 @@ if (regions) {
   };
   regions.addEventListener("click", (ev) => { const b = ev.target.closest("button"); if (b) choose(b.dataset.region); });
 }
+
+// 8) 실제로 만드는 영상: 누르면 그 자리에서 유튜브 플레이어가 열림
+document.querySelectorAll(".craft-play").forEach((a) => {
+  const img = a.querySelector("img"), id = a.dataset.yt;
+  const big = new Image(); // 큰 미리보기가 있으면 바꿈 (없으면 유튜브가 120px 그림을 보냄)
+  big.onload = () => { if (big.naturalWidth > 320) img.src = big.src; };
+  big.src = `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
+  a.addEventListener("click", (ev) => {
+    if (ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+    ev.preventDefault();
+    const f = document.createElement("iframe");
+    f.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1`;
+    f.title = a.getAttribute("aria-label");
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.allowFullscreen = true;
+    f.referrerPolicy = "strict-origin-when-cross-origin";
+    a.replaceWith(f);
+    f.focus();
+  });
+});

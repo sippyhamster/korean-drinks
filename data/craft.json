@@ -1,0 +1,718 @@
+{
+ "설명": "음료·술 페이지 맨 위의 '진짜 이렇게 만들어져요' 칸. yt 는 유튜브 영상 번호. 다른 채널의 영상을 공식 삽입 방식으로 보여 줌",
+ "ui": {
+  "h": {
+   "en": "How it is really made",
+   "ko": "진짜 이렇게 만들어져요",
+   "ja": "本当はこうしてつくられる",
+   "zh": "真实的制作过程",
+   "zht": "真實的製作過程"
+  },
+  "play": {
+   "en": "Play the video",
+   "ko": "영상 재생",
+   "ja": "動画を再生",
+   "zh": "播放视频",
+   "zht": "播放影片"
+  },
+  "by": {
+   "en": "Video",
+   "ko": "영상",
+   "ja": "動画",
+   "zh": "视频",
+   "zht": "影片"
+  },
+  "lang": {
+   "en": "In Korean",
+   "ko": "",
+   "ja": "韓国語の動画",
+   "zh": "韩语视频",
+   "zht": "韓語影片"
+  },
+  "note": {
+   "en": "Not our video. It plays from the original YouTube channel.",
+   "ko": "저희가 만든 영상이 아니에요. 원래 유튜브 채널의 영상이 그대로 재생돼요.",
+   "ja": "私たちの動画ではありません。元のYouTubeチャンネルの動画が再生されます。",
+   "zh": "这不是我们的视频，播放的是原YouTube频道的内容。",
+   "zht": "這不是我們的影片，播放的是原YouTube頻道的內容。"
+  },
+  "kinds": {
+   "master": {
+    "en": "A government-designated food master",
+    "ko": "대한민국식품명인이 직접",
+    "ja": "国が認めた食品名人",
+    "zh": "韩国政府认定的食品名人",
+    "zht": "韓國政府認定的食品名人"
+   },
+   "heritage": {
+    "en": "Filmed for Korea’s heritage archives",
+    "ko": "무형유산 영상 기록",
+    "ja": "無形遺産の映像記録",
+    "zh": "无形遗产影像记录",
+    "zht": "無形遺產影像記錄"
+   },
+   "palace": {
+    "en": "Made by a royal court cuisine graduate",
+    "ko": "궁중음식 이수자가 직접",
+    "ja": "宮中料理の履修者がつくる",
+    "zh": "由宫廷料理传承人制作",
+    "zht": "由宮廷料理傳承人制作"
+   },
+   "maker": {
+    "en": "By the people who make it",
+    "ko": "만드는 사람이 직접 찍었어요",
+    "ja": "つくる人が自分で撮影",
+    "zh": "制作者亲自拍摄",
+    "zht": "製作者親自拍攝"
+   },
+   "home": {
+    "en": "A real home kitchen",
+    "ko": "진짜 집에서 만드는 모습",
+    "ja": "本物の家庭の台所",
+    "zh": "真实的家庭厨房",
+    "zht": "真實的家庭廚房"
+   },
+   "doc": {
+    "en": "From a TV documentary",
+    "ko": "방송 다큐멘터리에서",
+    "ja": "テレビのドキュメンタリーから",
+    "zh": "来自电视纪录片",
+    "zht": "來自電視紀錄片"
+   },
+   "news": {
+    "en": "From a TV report",
+    "ko": "방송 취재 영상",
+    "ja": "テレビの取材映像",
+    "zh": "来自电视报道",
+    "zht": "來自電視報道"
+   },
+   "farm": {
+    "en": "Where the ingredient is grown",
+    "ko": "재료가 자라는 곳",
+    "ja": "材料が育つ場所",
+    "zh": "原料产地",
+    "zht": "原料產地"
+   },
+   "factory": {
+    "en": "Inside a working factory",
+    "ko": "실제 공장 안",
+    "ja": "実際の工場の中",
+    "zh": "真实的工厂内部",
+    "zht": "真實的工廠內部"
+   }
+  }
+ },
+ "videos": {
+  "sikhye": {
+   "yt": "8OxMZwA3fU8",
+   "channel": "백반의장미",
+   "length": "1:22",
+   "kind": "home",
+   "line": {
+    "en": "Barley sprouts, warm rice, and hours you cannot rush.",
+    "ko": "엿기름이 밥을 삭히는 시간은 아무도 재촉할 수 없어요.",
+    "ja": "麦芽がごはんを溶かす時間は、だれにも急がせられません。",
+    "zh": "麦芽慢慢化开米饭的时间，谁也催不得。",
+    "zht": "麥芽慢慢化開米飯的時間，誰也催不得。"
+   }
+  },
+  "omija": {
+   "yt": "fMGMfH9Oeb4",
+   "channel": "천국농장 tv",
+   "length": "6:01",
+   "kind": "maker",
+   "line": {
+    "en": "Five tastes, drawn out of one small red berry.",
+    "ko": "작은 열매 하나에서 다섯 가지 맛을 꺼내요.",
+    "ja": "小さな赤い実から、五つの味を引き出します。",
+    "zh": "从一颗小红果里，慢慢引出五种味道。",
+    "zht": "從一顆小紅果裡，慢慢引出五種味道。"
+   }
+  },
+  "sujeonggwa": {
+   "yt": "M8vl_TbqpKw",
+   "channel": "국가유산채널",
+   "length": "30:26",
+   "kind": "palace",
+   "line": {
+    "en": "Ginger in one pot, cinnamon in another. Never in a hurry.",
+    "ko": "생강 따로, 계피 따로. 서로의 향을 다치지 않게 끓여요.",
+    "ja": "しょうがはしょうが、桂皮は桂皮。香りを損なわないよう、別々に煮ます。",
+    "zh": "姜归姜，肉桂归肉桂，分开慢煮，互不夺香。",
+    "zht": "姜歸姜，肉桂歸肉桂，分開慢煮，互不奪香。"
+   }
+  },
+  "hwachae": {
+   "yt": "ryBjirigQiU",
+   "channel": "국가유산채널",
+   "length": "",
+   "kind": "palace",
+   "line": {
+    "en": "A season, floated in a bowl.",
+    "ko": "한 계절을 그릇 하나에 띄워요.",
+    "ja": "ひとつの季節を、器に浮かべます。",
+    "zh": "把一个季节，浮在一只碗里。",
+    "zht": "把一個季節，浮在一隻碗裡。"
+   }
+  },
+  "misugaru": {
+   "yt": "1TyIac1VIiw",
+   "channel": "옥천참기름방앗간",
+   "length": "9:24",
+   "kind": "maker",
+   "line": {
+    "en": "Every grain is roasted on its own, because each one burns at its own moment.",
+    "ko": "곡물마다 타는 때가 달라서, 하나씩 따로 볶아요.",
+    "ja": "穀物ごとに焦げる瞬間が違うから、ひとつずつ炒ります。",
+    "zh": "每种谷物焦的时机都不同，所以要一样一样地炒。",
+    "zht": "每種穀物焦的時機都不同，所以要一樣一樣地炒。"
+   }
+  },
+  "bokbunja-cha": {
+   "yt": "SOOTM91WvOs",
+   "channel": "EBS 다큐",
+   "length": "15:34",
+   "kind": "doc",
+   "line": {
+    "en": "Twenty years of stubbornness, for one native berry.",
+    "ko": "토종 열매 하나를 지키려고 스무 해를 버틴 농부가 있어요.",
+    "ja": "在来の実を守るため、20年踏ん張った農家がいます。",
+    "zh": "为了守住一种本土果实，有位农夫坚持了二十年。",
+    "zht": "為了守住一種本土果實，有位農夫堅持了二十年。"
+   }
+  },
+  "hobak-sikhye": {
+   "yt": "tHKVE2VDK9c",
+   "channel": "집밥 이천댁",
+   "length": "11:59",
+   "kind": "home",
+   "line": {
+    "en": "An old pumpkin, and one whole night of waiting.",
+    "ko": "늙은 호박 하나, 그리고 꼬박 하룻밤.",
+    "ja": "熟れたかぼちゃひとつと、まるまるひと晩。",
+    "zh": "一个老南瓜，再加整整一夜的等待。",
+    "zht": "一個老南瓜，再加整整一夜的等待。"
+   }
+  },
+  "gyulgang-cha": {
+   "yt": "Fxpy7vefsUA",
+   "channel": "Wabom",
+   "length": "3:32",
+   "kind": "home",
+   "line": {
+    "en": "The peel others throw away, dried until it turns into tea.",
+    "ko": "버려질 귤껍질을 말려 향기로운 차로 만들어요.",
+    "ja": "捨てられるはずの皮を乾かして、香り高いお茶に。",
+    "zh": "别人丢掉的橘皮，晒干后成了一杯香茶。",
+    "zht": "別人丟掉的橘皮，曬乾後成了一杯香茶。"
+   }
+  },
+  "boricha": {
+   "yt": "B7RQnHv4Wto",
+   "channel": "햇살모리 키친",
+   "length": "2:01",
+   "kind": "home",
+   "line": {
+    "en": "Stir, listen, smell. Roasting barley is done by ear and nose.",
+    "ko": "젓고, 듣고, 맡고. 보리는 귀와 코로 볶아요.",
+    "ja": "混ぜて、聞いて、かいで。麦は耳と鼻で炒ります。",
+    "zh": "搅一搅、听一听、闻一闻，炒大麦靠的是耳朵和鼻子。",
+    "zht": "攪一攪、聽一聽、聞一聞，炒大麥靠的是耳朵和鼻子。"
+   }
+  },
+  "yujacha": {
+   "yt": "cjsAGXDt4TY",
+   "channel": "예다가 그리는 맛그림",
+   "length": "6:20",
+   "kind": "maker",
+   "line": {
+    "en": "Peel, seed, slice, and then leave it alone.",
+    "ko": "껍질을 벗기고, 씨를 빼고, 썰고. 그다음은 기다리는 일이에요.",
+    "ja": "皮をむき、種を取り、刻む。あとは待つだけ。",
+    "zh": "剥皮、去籽、切丝，剩下的就是等待。",
+    "zht": "剝皮、去籽、切絲，剩下的就是等待。"
+   }
+  },
+  "yeonkkot-cha": {
+   "yt": "MUqWlWXvEnA",
+   "channel": "꽃차명인 김정애",
+   "length": "2:58",
+   "kind": "maker",
+   "line": {
+    "en": "A flower that opens once in summer opens again in your bowl.",
+    "ko": "여름에 한 번 핀 꽃이 그릇 안에서 다시 피어요.",
+    "ja": "夏に一度咲いた花が、器の中でもう一度咲きます。",
+    "zh": "夏天开过一次的花，在碗里再开一次。",
+    "zht": "夏天開過一次的花，在碗裡再開一次。"
+   }
+  },
+  "daechu-cha": {
+   "yt": "yCG8TehsZUM",
+   "channel": "Anna의밥상",
+   "length": "",
+   "kind": "home",
+   "line": {
+    "en": "Simmer the jujubes until nothing is left but the drink.",
+    "ko": "대추가 흔적도 없이 풀어질 때까지 달여요.",
+    "ja": "なつめが跡形もなくなるまで煮つめます。",
+    "zh": "把红枣熬到看不见为止。",
+    "zht": "把紅棗熬到看不見為止。"
+   }
+  },
+  "saenggang-cha": {
+   "yt": "fQA2h6f_cmA",
+   "channel": "헬로우미자씨",
+   "length": "4:53",
+   "kind": "home",
+   "line": {
+    "en": "Wash, scrape, slice. Ginger asks for patient hands.",
+    "ko": "씻고, 긁고, 썰고. 생강은 손이 많이 가요.",
+    "ja": "洗って、こそげて、刻む。しょうがは手間がかかります。",
+    "zh": "洗、刮、切，生姜最考验耐心。",
+    "zht": "洗、刮、切，生薑最考驗耐心。"
+   }
+  },
+  "gukhwa-cha": {
+   "yt": "jwmW0FTfvq0",
+   "channel": "하하공주 한끼",
+   "length": "8:47",
+   "kind": "maker",
+   "line": {
+    "en": "In a mountain temple, a monk dries autumn one flower at a time.",
+    "ko": "산속 절에서 스님이 가을을 한 송이씩 말려요.",
+    "ja": "山寺で、僧が秋を一輪ずつ乾かします。",
+    "zh": "山寺里，僧人把秋天一朵一朵地晒干。",
+    "zht": "山寺裡，僧人把秋天一朵一朵地曬乾。"
+   }
+  },
+  "ssanghwa-cha": {
+   "yt": "o8C5IH1Ycsw",
+   "channel": "JB미디어 협동조합",
+   "length": "2:15",
+   "kind": "news",
+   "line": {
+    "en": "Twenty-three ingredients. Forty-eight hours on the fire.",
+    "ko": "스물세 가지 재료를 마흔여덟 시간 달여요.",
+    "ja": "23種の材料を、48時間煮出します。",
+    "zh": "二十三种材料，熬煮四十八小时。",
+    "zht": "二十三種材料，熬煮四十八小時。"
+   }
+  },
+  "maesil-cha": {
+   "yt": "_Bb2YH2wsSc",
+   "channel": "양양댁",
+   "length": "7:40",
+   "kind": "home",
+   "line": {
+    "en": "Pick, wash, layer, wait for the months to turn it gold.",
+    "ko": "따고, 씻고, 켜켜이 담고. 황금빛은 몇 달 뒤에 와요.",
+    "ja": "摘んで、洗って、重ねて。黄金色になるのは数か月後。",
+    "zh": "摘、洗、一层层码好，金黄色要等几个月才来。",
+    "zht": "摘、洗、一層層碼好，金黃色要等幾個月才來。"
+   }
+  },
+  "mogwa-cha": {
+   "yt": "SAoXhvefplM",
+   "channel": "운주우성스님의 템플라이프",
+   "length": "9:53",
+   "kind": "maker",
+   "line": {
+    "en": "Too hard to bite, so a monk takes a knife to it, thin and slow.",
+    "ko": "깨물 수 없이 단단한 모과를 스님이 얇게, 천천히 썰어요.",
+    "ja": "かじれないほど硬い花梨を、僧がうすく、ゆっくり刻みます。",
+    "zh": "硬得咬不动的木瓜，僧人一刀刀慢慢切成薄片。",
+    "zht": "硬得咬不動的木瓜，僧人一刀刀慢慢切成薄片。"
+   }
+  },
+  "baesuk": {
+   "yt": "JdfnjliIiYw",
+   "channel": "국가유산채널",
+   "length": "29:56",
+   "kind": "palace",
+   "line": {
+    "en": "Peppercorns pressed into pear by hand, the way the palace did it.",
+    "ko": "통후추를 배에 하나하나 손으로 박아요. 궁중에서 하던 그대로예요.",
+    "ja": "粒こしょうを梨にひとつずつ、手で埋め込みます。宮中のやり方のままに。",
+    "zh": "把胡椒粒一颗颗按进梨里，就像当年宫里那样。",
+    "zht": "把胡椒粒一顆顆按進梨裡，就像當年宮裡那樣。"
+   }
+  },
+  "sungnyung": {
+   "yt": "OCwW5hlcx2A",
+   "channel": "춘하추동",
+   "length": "2:54",
+   "kind": "home",
+   "line": {
+    "en": "A wood fire, an iron pot, and the scraping of the last rice.",
+    "ko": "장작불과 무쇠솥, 그리고 누룽지 긁는 소리.",
+    "ja": "薪の火と鉄の釜、そしておこげをはがす音。",
+    "zh": "柴火、铁锅，还有刮锅巴的声音。",
+    "zht": "柴火、鐵鍋，還有刮鍋巴的聲音。"
+   }
+  },
+  "makgeolli": {
+   "yt": "GL6FnzbGvoo",
+   "channel": "국가유산청",
+   "length": "2:37",
+   "kind": "heritage",
+   "line": {
+    "en": "Rice, water, nuruk and someone’s hands. Nothing else.",
+    "ko": "쌀과 물, 누룩, 그리고 사람의 손.",
+    "ja": "お米と水と麹、そして人の手。",
+    "zh": "米、水、酒曲，还有人的双手。",
+    "zht": "米、水、酒麴，還有人的雙手。"
+   }
+  },
+  "gyodong-beopju": {
+   "yt": "rG17VtKzl8k",
+   "channel": "국가유산청",
+   "length": "2:33",
+   "kind": "heritage",
+   "line": {
+    "en": "One house, one well, one hundred days.",
+    "ko": "한 집안, 한 우물, 백 일.",
+    "ja": "ひとつの家、ひとつの井戸、百日。",
+    "zh": "一个家族，一口井，一百天。",
+    "zht": "一個家族，一口井，一百天。"
+   }
+  },
+  "dugyeonju": {
+   "yt": "Z5T-Q_C9od8",
+   "channel": "국가유산채널",
+   "length": "4:53",
+   "kind": "heritage",
+   "line": {
+    "en": "Spring is short, so they catch it by hand.",
+    "ko": "봄은 짧아요. 그래서 꽃잎을 손으로 붙잡아 둬요.",
+    "ja": "春は短い。だから花びらを手でつかまえます。",
+    "zh": "春天很短，所以要用手把花瓣留住。",
+    "zht": "春天很短，所以要用手把花瓣留住。"
+   }
+  },
+  "andong-soju": {
+   "yt": "XCPtl-dW868",
+   "channel": "한국농수산식품유통공사",
+   "length": "10:52",
+   "kind": "master",
+   "line": {
+    "en": "The fire must not run, and the water on top must not warm.",
+    "ko": "불은 세지 않게, 위의 찬물은 미지근해지지 않게.",
+    "ja": "火は強すぎず、上の水はぬるくならぬように。",
+    "zh": "火不能急，顶上的冷水不能变温。",
+    "zht": "火不能急，頂上的冷水不能變溫。"
+   }
+  },
+  "munbaeju": {
+   "yt": "DlFrf5AqgZM",
+   "channel": "Arirang TV",
+   "length": "9:41",
+   "kind": "doc",
+   "line": {
+    "en": "Two grains, one fire, and a pear that was never there.",
+    "ko": "곡식 두 가지와 불 하나로, 없는 배의 향을 만들어요.",
+    "ja": "二つの穀物と火だけで、そこにない梨の香りを生みます。",
+    "zh": "两种谷物，一把火，酿出并不存在的梨香。",
+    "zht": "兩種穀物，一把火，釀出並不存在的梨香。"
+   }
+  },
+  "igangju": {
+   "yt": "2IaLyQYPQx8",
+   "channel": "한국농수산식품유통공사",
+   "length": "10:48",
+   "kind": "master",
+   "line": {
+    "en": "Distilled first. Then pear, ginger, and a long quiet rest.",
+    "ko": "먼저 내리고, 배와 생강을 우리고, 오래 재워요.",
+    "ja": "まず蒸留し、梨としょうがを漬け、長く寝かせます。",
+    "zh": "先蒸馏，再浸梨和姜，然后长久静置。",
+    "zht": "先蒸餾，再浸梨和姜，然後長久靜置。"
+   }
+  },
+  "gamja-sul": {
+   "yt": "Pp56TRwyI10",
+   "channel": "술의 미학",
+   "length": "22:38",
+   "kind": "home",
+   "line": {
+    "en": "Steam it, crush it, and trust the mountain cold.",
+    "ko": "찌고, 으깨고, 산골의 서늘함에 맡겨요.",
+    "ja": "蒸して、つぶして、山の涼しさにまかせます。",
+    "zh": "蒸熟、压碎，其余交给山里的清凉。",
+    "zht": "蒸熟、壓碎，其餘交給山裡的清涼。"
+   }
+  },
+  "songjuk-dugyeonju": {
+   "yt": "YiG2Bhd4KjU",
+   "channel": "KBS 다큐",
+   "length": "52:36",
+   "kind": "doc",
+   "line": {
+    "en": "Everything in the jar was growing around the house.",
+    "ko": "술독에 들어간 것은 모두 집 둘레에서 자란 것들이에요.",
+    "ja": "かめに入るものは、すべて家のまわりで育ったもの。",
+    "zh": "酒缸里的一切，都长在屋子周围。",
+    "zht": "酒缸裡的一切，都長在屋子周圍。"
+   }
+  },
+  "sogokju": {
+   "yt": "4b5zJjzlWKY",
+   "channel": "MBN Entertainment",
+   "length": "2:54",
+   "kind": "master",
+   "line": {
+    "en": "Mixed by hand, buried in time for one hundred days.",
+    "ko": "손으로 버무리고, 백 일의 시간에 묻어 둬요.",
+    "ja": "手で混ぜ、百日の時間にうずめます。",
+    "zh": "用手拌匀，埋进一百天的时光里。",
+    "zht": "用手拌勻，埋進一百天的時光裡。"
+   }
+  },
+  "ihwaju": {
+   "yt": "ie3OpqGkaD4",
+   "channel": "술익는집",
+   "length": "30:47",
+   "kind": "maker",
+   "line": {
+    "en": "A recipe centuries old, followed line by line.",
+    "ko": "수백 년 전 책에 적힌 그대로, 한 줄 한 줄 따라 빚어요.",
+    "ja": "何百年も前の本を、一行ずつたどってつくります。",
+    "zh": "照着几百年前的书，一行一行地酿。",
+    "zht": "照著幾百年前的書，一行一行地釀。"
+   }
+  },
+  "geumjeong-makgeolli": {
+   "yt": "uY0vrzxDe_4",
+   "channel": "한국농수산식품유통공사",
+   "length": "9:20",
+   "kind": "master",
+   "line": {
+    "en": "The starter is made with the whole weight of a person.",
+    "ko": "누룩에는 사람의 온몸 무게가 들어가요.",
+    "ja": "麹には、人ひとりの重みがまるごと入ります。",
+    "zh": "每一块酒曲，都压上了一个人的全部重量。",
+    "zht": "每一塊酒麴，都壓上了一個人的全部重量。"
+   }
+  },
+  "omegisul": {
+   "yt": "dFCDxHAmG68",
+   "channel": "히피웅",
+   "length": "5:09",
+   "kind": "maker",
+   "line": {
+    "en": "Boiled, mashed and kneaded, until millet gives in.",
+    "ko": "삶고, 으깨고, 치대요. 좁쌀이 술이 될 때까지.",
+    "ja": "ゆでて、つぶして、こねて。あわがお酒になるまで。",
+    "zh": "煮、捣、揉，直到小米化成酒。",
+    "zht": "煮、搗、揉，直到小米化成酒。"
+   }
+  },
+  "moju": {
+   "yt": "sdgtjGRKKVI",
+   "channel": "요리혜라",
+   "length": "1:21",
+   "kind": "home",
+   "line": {
+    "en": "Boil it long and low, until only the warmth stays.",
+    "ko": "약한 불에 오래. 독한 기운은 날아가고 따뜻함만 남아요.",
+    "ja": "弱火で長く。強さは飛び、ぬくもりだけが残ります。",
+    "zh": "小火慢熬，酒劲散去，只留下暖意。",
+    "zht": "小火慢熬，酒勁散去，只留下暖意。"
+   }
+  },
+  "gwahaju": {
+   "yt": "kLs57ibmEQo",
+   "channel": "더풍월",
+   "length": "7:58",
+   "kind": "maker",
+   "line": {
+    "en": "Pour strong into soft, at exactly the right day.",
+    "ko": "순한 술에 독한 술을 붓는 날, 그 하루를 맞추는 게 솜씨예요.",
+    "ja": "やわらかな酒に強い酒を注ぐ。その一日を見極めるのが腕前です。",
+    "zh": "把烈酒倒进柔酒里，选对那一天才是手艺。",
+    "zht": "把烈酒倒進柔酒裡，選對那一天才是手藝。"
+   }
+  },
+  "cheongmyeongju": {
+   "yt": "CoJo-Vs2gg4",
+   "channel": "충주담다",
+   "length": "11:07",
+   "kind": "maker",
+   "line": {
+    "en": "A grandfather’s notebook, and a family that kept reading it.",
+    "ko": "집안에 남은 책 한 권을, 아들이 이어 읽어요.",
+    "ja": "家に残った一冊の本を、息子が読み継いでいます。",
+    "zh": "家里留下的一本手抄书，儿子接着读了下去。",
+    "zht": "家裡留下的一本手抄書，兒子接著讀了下去。"
+   }
+  },
+  "gyeryong-baegilju": {
+   "yt": "1Vg7pXtUqTs",
+   "channel": "한국학중앙연구원",
+   "length": "8:51",
+   "kind": "heritage",
+   "line": {
+    "en": "Petals, pine and one hundred days underground.",
+    "ko": "꽃잎과 솔잎을 넣고, 백 일을 기다려요.",
+    "ja": "花びらと松の葉を入れて、百日待ちます。",
+    "zh": "放入花瓣与松针，等上一百天。",
+    "zht": "放入花瓣與松針，等上一百天。"
+   }
+  },
+  "dongdongju": {
+   "yt": "YEIweBr2a6E",
+   "channel": "발효공방",
+   "length": "8:50",
+   "kind": "maker",
+   "line": {
+    "en": "When the grains float up, the brewer knows.",
+    "ko": "밥알이 떠오르면, 빚는 사람은 알아요.",
+    "ja": "粒が浮かび上がれば、つくり手にはわかります。",
+    "zh": "米粒浮起来的那一刻，酿酒人就知道了。",
+    "zht": "米粒浮起來的那一刻，釀酒人就知道了。"
+   }
+  },
+  "gugijaju": {
+   "yt": "gy2_mLOMFDg",
+   "channel": "KBS대전",
+   "length": "6:13",
+   "kind": "farm",
+   "line": {
+    "en": "Picked one by one, because the berries never ripen together.",
+    "ko": "열매가 한꺼번에 익지 않아서, 하나씩 골라 따요.",
+    "ja": "実はいっせいに熟さないので、ひとつずつ選んで摘みます。",
+    "zh": "果子不会同时成熟，只能一颗颗挑着摘。",
+    "zht": "果子不會同時成熟，只能一顆顆挑著摘。"
+   }
+  },
+  "solsongju": {
+   "yt": "j0jz5ieXckA",
+   "channel": "한국농수산식품유통공사",
+   "length": "12:37",
+   "kind": "master",
+   "line": {
+    "en": "Needles and young shoots, gathered before the day gets hot.",
+    "ko": "솔잎과 송순을 따는 일부터 술 빚기가 시작돼요.",
+    "ja": "松の葉と若芽を摘むところから、酒づくりは始まります。",
+    "zh": "酿酒，从采松针和嫩芽开始。",
+    "zht": "釀酒，從採松針和嫩芽開始。"
+   }
+  },
+  "gosorisul": {
+   "yt": "WVRBoqA9nX0",
+   "channel": "제주학연구센터",
+   "length": "3:24",
+   "kind": "heritage",
+   "line": {
+    "en": "All night by the fire, listening for the drip.",
+    "ko": "밤새 불 곁에서, 술방울 떨어지는 소리를 들어요.",
+    "ja": "夜通し火のそばで、しずくの落ちる音を聞きます。",
+    "zh": "整夜守在火边，听酒滴落下的声音。",
+    "zht": "整夜守在火邊，聽酒滴落下的聲音。"
+   }
+  },
+  "jindo-hongju": {
+   "yt": "5qPN4pNaDeQ",
+   "channel": "국가유산채널",
+   "length": "12:18",
+   "kind": "heritage",
+   "line": {
+    "en": "Clear as water, until it passes through the root.",
+    "ko": "물처럼 맑던 술이 뿌리를 지나며 붉어져요.",
+    "ja": "水のように透明な酒が、根を通って紅く染まります。",
+    "zh": "清澈如水的酒，穿过草根便染成了红色。",
+    "zht": "清澈如水的酒，穿過草根便染成了紅色。"
+   }
+  },
+  "gamhongno": {
+   "yt": "ExtSLh5NnLE",
+   "channel": "한국농수산식품유통공사",
+   "length": "11:12",
+   "kind": "master",
+   "line": {
+    "en": "Distilled twice, steeped for months, carried by one family.",
+    "ko": "두 번 내리고, 몇 달을 우리고, 한 집안이 지켜요.",
+    "ja": "二度蒸留し、何か月も漬け、ひとつの家が守ります。",
+    "zh": "蒸馏两次，浸泡数月，由一个家族守护。",
+    "zht": "蒸餾兩次，浸泡數月，由一個家族守護。"
+   }
+  },
+  "jukryeokgo": {
+   "yt": "WOJOb65MDqg",
+   "channel": "YTN 사이언스",
+   "length": "4:58",
+   "kind": "news",
+   "line": {
+    "en": "Three days of fire, to make bamboo weep.",
+    "ko": "사흘 불을 지펴야 대나무가 눈물을 흘려요.",
+    "ja": "三日火を焚いて、ようやく竹が涙を流します。",
+    "zh": "烧上三天火，竹子才肯落泪。",
+    "zht": "燒上三天火，竹子才肯落淚。"
+   }
+  },
+  "samhae-soju": {
+   "yt": "bWNJh_iudDM",
+   "channel": "YTN 사이언스",
+   "length": "2:20",
+   "kind": "news",
+   "line": {
+    "en": "Three pig days, one hundred nights, a few small cups.",
+    "ko": "세 번의 돼지날과 백 일의 밤, 그리고 작은 몇 잔.",
+    "ja": "三度の亥の日と百の夜、そして小さな数杯。",
+    "zh": "三个亥日，一百个夜晚，换来几小杯。",
+    "zht": "三個亥日，一百個夜晚，換來幾小杯。"
+   }
+  },
+  "soju": {
+   "yt": "I-UkFFkxPeU",
+   "channel": "푸드킹덤",
+   "length": "11:59",
+   "kind": "factory",
+   "line": {
+    "en": "No clay still here. Twenty bottles a second.",
+    "ko": "여기엔 소줏고리가 없어요. 1초에 스무 병이 지나가요.",
+    "ja": "ここに陶器の蒸留器はありません。1秒に20本が流れます。",
+    "zh": "这里没有陶甑，一秒钟二十瓶。",
+    "zht": "這裡沒有陶甑，一秒鐘二十瓶。"
+   }
+  },
+  "bokbunjaju": {
+   "yt": "0e9zSMOhhm0",
+   "channel": "술익는집",
+   "length": "19:54",
+   "kind": "maker",
+   "line": {
+    "en": "Nothing but berries, and the nerve to wait.",
+    "ko": "복분자만 넣고, 기다릴 배짱으로 빚어요.",
+    "ja": "覆盆子だけを入れ、待つ度胸でつくります。",
+    "zh": "只放覆盆子，剩下的是等待的勇气。",
+    "zht": "只放覆盆子，剩下的是等待的勇氣。"
+   }
+  },
+  "maesilju": {
+   "yt": "Vz6g6f-IBhs",
+   "channel": "남자들의 주부생활",
+   "length": "5:32",
+   "kind": "home",
+   "line": {
+    "en": "Dry every plum by hand. One wet one can spoil the jar.",
+    "ko": "매실을 하나하나 닦아요. 물기 하나가 병을 망칠 수 있거든요.",
+    "ja": "梅をひとつずつ拭きます。一粒の水気がびんをだめにするから。",
+    "zh": "每颗梅子都要擦干，一点水分就可能毁掉整瓶。",
+    "zht": "每顆梅子都要擦乾，一點水分就可能毀掉整瓶。"
+   }
+  },
+  "insamju": {
+   "yt": "_mIpmqZEOnA",
+   "channel": "한국농수산식품유통공사",
+   "length": "9:34",
+   "kind": "master",
+   "line": {
+    "en": "Years in the ground, then a hundred days in the jar.",
+    "ko": "땅에서 몇 해, 항아리에서 백 일.",
+    "ja": "土の中で何年、かめの中で百日。",
+    "zh": "在土里长了几年，再在缸里待上一百天。",
+    "zht": "在土裡長了幾年，再在缸裡待上一百天。"
+   }
+  }
+ }
+}

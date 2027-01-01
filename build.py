@@ -27,6 +27,7 @@ KIT = re.sub(r"\D", "", str(os.environ.get("KIT_FORM") or SITE.get("kit_form", "
 DRINKS = [load(p) for p in sorted(glob.glob(os.path.join(ROOT, "data/drinks/*.json")))]
 SUL = [load(p) for p in sorted(glob.glob(os.path.join(ROOT, "data/sul/*.json")))]  # 알코올이 들어간 음료. 첫 화면에는 안 나오고 술 코너(sul.html)에만 나옴
 SUL_UI = load("data/sul_ui.json")
+CRAFT = load("data/craft.json")  # 실제로 만드는 과정이 담긴 다른 채널의 영상
 YT = f'https://www.youtube.com/@{SITE["youtube_handle"]}'
 SUBSCRIBE = YT + "?sub_confirmation=1"
 IG = f'https://www.instagram.com/{SITE["instagram"]}/'
@@ -435,6 +436,23 @@ def quiz_page(lang, quiz):
     return layout(lang, quiz["page"], q["title"], q["meta"], body, image=quiz["share"])
 
 
+def craft(d, lang):
+    """소개글 바로 아래, 실제로 만드는 모습. 누르기 전에는 유튜브 플레이어를 불러오지 않음"""
+    v, u = CRAFT["videos"].get(d["id"]), CRAFT["ui"]
+    if not v:
+        return ""
+    url = f'https://www.youtube.com/watch?v={e(v["yt"])}'
+    info = " · ".join(x for x in (v["length"], u["lang"][lang] if v["channel"] != "Arirang TV" else "") if x)
+    return f'''<section class="craft" aria-labelledby="craft-h">
+  <div class="wrap">
+    <div class="craft-say"><h2 id="craft-h">{e(u["h"][lang])}</h2><p class="craft-line">{e(v["line"][lang])}</p><p class="craft-kind">{e(u["kinds"][v["kind"]][lang])}</p></div>
+    <div class="craft-box"><a class="craft-play" href="{url}" target="_blank" rel="noopener" data-yt="{e(v["yt"])}" aria-label="{e(u["play"][lang])}"><img src="https://i.ytimg.com/vi/{e(v["yt"])}/hqdefault.jpg" alt="" width="480" height="360"><span aria-hidden="true"></span></a>
+    <p>{e(u["by"][lang])}: <a href="{url}" target="_blank" rel="noopener" lang="ko">{e(v["channel"])}</a>{" · " + e(info) if info else ""}<br>{e(u["note"][lang])}</p></div>
+  </div>
+</section>
+'''
+
+
 def drink_page(d, i, lang):
     u = UI[lang]
     up = "" if lang == "en" else "../"
@@ -472,7 +490,7 @@ def drink_page(d, i, lang):
     <div class="portrait">{photo(d, up, eager=True, small=False)}{note}</div>
   </div>
 </section>
-<dl class="facts wrap">{facts}</dl>
+{craft(d, lang)}<dl class="facts wrap">{facts}</dl>
 {clips}
 <div class="story wrap n{len(d["sections"])}">{secs}</div>
 <div class="after wrap">
