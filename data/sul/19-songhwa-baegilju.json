@@ -1,0 +1,169 @@
+{
+  "id": "songhwa-baegilju",
+  "group": "distil",
+  "region": "jeolla",
+  "name": {
+    "en": "Songhwa Baegilju",
+    "ko": "송화백일주",
+    "ja": "松花百日酒（ソンファペギルジュ）",
+    "zh": "松花百日酒",
+    "zht": "松花百日酒"
+  },
+  "hangul": "송화백일주",
+  "say": "Songhwa Baegilju",
+  "say_ja": "ソンファペギルジュ",
+  "keywords": [
+    "songhwa baegilju",
+    "songhwa baekilju",
+    "songhwabaegilju",
+    "송화백일주"
+  ],
+  "playlist": "",
+  "adult": true,
+  "kind": {
+    "en": "Pine pollen temple spirit",
+    "ko": "솔향 나는 사찰 술",
+    "ja": "松の香りのお寺のお酒",
+    "zh": "松香寺院酒",
+    "zht": "松香寺院酒"
+  },
+  "meta": {
+    "en": "Songhwa Baegilju (송화백일주): A temple spirit, made by monks with pine pollen and pine needles. Taste, strength, story and how to order it in Korean.",
+    "ko": "송화백일주. 송홧가루와 솔잎으로 절에서 스님이 빚어 온 술이에요. 맛과 도수, 이야기를 알려 드려요.",
+    "ja": "松花百日酒（송화백일주）。松の花粉と松葉を使い、お寺でお坊さんがつくってきたお酒です。味と度数、ものがたりを紹介します。",
+    "zh": "松花百日酒（송화백일주）。用松花粉和松针，由寺院僧人酿造的酒。味道、度数和故事，这里都有。",
+    "zht": "松花百日酒（송화백일주）。用松花粉和松針，由寺院僧人釀造的酒。味道、酒精濃度和故事，這裡都有。"
+  },
+  "lead": {
+    "en": "A temple spirit, made by monks with pine pollen and pine needles.",
+    "ko": "송홧가루와 솔잎으로 절에서 스님이 빚어 온 술이에요.",
+    "ja": "松の花粉と松葉を使い、お寺でお坊さんがつくってきたお酒です。",
+    "zh": "用松花粉和松针，由寺院僧人酿造的酒。",
+    "zht": "用松花粉和松針，由寺院僧人釀造的酒。"
+  },
+  "facts": {
+    "taste": {
+      "en": "Piney, a little bitter, then sweet",
+      "ko": "솔향에 살짝 쌉쌀하고 끝이 달아요",
+      "ja": "松の香り、少しほろ苦く後味は甘い",
+      "zh": "松香，微苦后回甜",
+      "zht": "松香，微苦後回甜"
+    },
+    "served": {
+      "en": "In a small cup, sipped slowly",
+      "ko": "작은 잔에 조금씩",
+      "ja": "小さな杯で少しずつ",
+      "zh": "用小杯慢慢喝",
+      "zht": "用小杯慢慢喝"
+    },
+    "alcohol": {
+      "en": "About 38%",
+      "ko": "38% 정도",
+      "ja": "38%ほど",
+      "zh": "约 38%",
+      "zht": "約 38%"
+    },
+    "allergens": {
+      "en": "Wheat, from the starter",
+      "ko": "누룩에 밀이 들어가요",
+      "ja": "麹に小麦を使います",
+      "zh": "酒曲含小麦",
+      "zht": "酒麴含小麥"
+    },
+    "where": {
+      "en": "Below Suwangsa temple, Wanju",
+      "ko": "완주 모악산 수왕사 아래",
+      "ja": "完州・母岳山の水王寺のふもと",
+      "zh": "完州母岳山水王寺山下",
+      "zht": "完州母岳山水王寺山下"
+    }
+  },
+  "sections": [
+    {
+      "h": {
+        "en": "Why would a temple make liquor?",
+        "ko": "절에서 왜 술을 빚었을까요?",
+        "ja": "なぜお寺でお酒を？",
+        "zh": "寺院为什么酿酒？",
+        "zht": "寺院為什麼釀酒？"
+      },
+      "p": [
+        {
+          "en": "Suwangsa is a small temple high on Mt. Moak. Its story says monks here drank a little pine flower brew to keep up their strength while they practised. In 1994 its head monk, Byeogam, became Korea's very first government-named food master.",
+          "ko": "수왕사는 모악산 높은 곳에 있는 작은 절이에요. 수행하던 스님들이 기운을 차리려고 소나무 꽃으로 빚은 곡차를 조금씩 마셨다는 이야기가 전해져요. 이 절의 주지 벽암 스님은 1994년에 대한민국식품명인 제1호가 됐어요.",
+          "ja": "水王寺は母岳山の高い所にある小さなお寺です。修行するお坊さんたちが、体力を保つために松の花のお酒を少しずつ飲んだと伝えられています。住職の碧巌（ピョガム）さんは1994年、韓国の「食品名人」第1号になりました。",
+          "zh": "水王寺是母岳山高处的一座小寺。相传修行的僧人会喝一点松花酿的酒来恢复体力。1994年，住持碧岩法师成为韩国第一位国家认定的“食品名人”。",
+          "zht": "水王寺是母岳山高處的一座小寺。相傳修行的僧人會喝一點松花釀的酒來恢復體力。1994年，住持碧岩法師成為韓國第一位國家認定的「食品名人」。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "A hundred days, twice",
+        "ko": "백일을 두 번 기다려요",
+        "ja": "100日を、2回待つ",
+        "zh": "等两次一百天",
+        "zht": "等兩次一百天"
+      },
+      "p": [
+        {
+          "en": "Rice, pine needles, pine pollen and herbs go into a jar, and the jar is buried under a pine tree for about 100 days. Then it is distilled and rested for about 100 days more.",
+          "ko": "고두밥에 솔잎과 송홧가루, 약재를 넣고 항아리째 소나무 밑 땅속에 묻어 백일쯤 익혀요. 그 술을 증류한 다음 다시 백일쯤 재워요.",
+          "ja": "蒸したお米に松葉、松の花粉、薬草を加え、かめごと松の木の下に埋めて約100日。それを蒸留し、さらに約100日寝かせます。",
+          "zh": "把米饭、松针、松花粉和草药装进缸里，埋在松树下约一百天。然后蒸馏，再静置约一百天。",
+          "zht": "把米飯、松針、松花粉和草藥裝進缸裡，埋在松樹下約一百天。然後蒸餾，再靜置約一百天。"
+        }
+      ]
+    },
+    {
+      "h": {
+        "en": "The brewer who doesn't drink",
+        "ko": "정작 스님은 못 마셔요",
+        "ja": "つくる本人は飲めません",
+        "zh": "酿酒的人自己不喝",
+        "zht": "釀酒的人自己不喝"
+      },
+      "p": [
+        {
+          "en": "In a 2004 newspaper interview, Byeogam said he can't drink even one glass. He only touches it to the tip of his tongue to check the taste.",
+          "ko": "벽암 스님은 2004년 신문 인터뷰에서 술을 한 잔도 못 한다고 했어요. 맛을 볼 때도 혀끝만 살짝 댄다고 해요.",
+          "ja": "碧巌さんは2004年の新聞の取材で、お酒は一杯も飲めないと話しました。味見も舌の先につけるだけだそうです。",
+          "zh": "碧岩法师在2004年接受报纸采访时说，自己一杯也喝不了。尝味道时，也只用舌尖碰一下。",
+          "zht": "碧岩法師在2004年接受報紙採訪時說，自己一杯也喝不了。嚐味道時，也只用舌尖碰一下。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Seoul Shinmun (2004): 송화백일주·송죽오곡주",
+      "https://m.seoul.co.kr/news/2004/03/05/20040305058001"
+    ],
+    [
+      "Kyunghyang Shinmun (2005): 전북 완주 송화백일주",
+      "https://www.khan.co.kr/article/200508031600461"
+    ],
+    [
+      "MAFRA: 대한민국식품명인 list",
+      "https://www.mafra.go.kr/bbs/mafra/71/369861/download.do"
+    ],
+    [
+      "Culture M: Songhwa Baekilju",
+      "https://culturemmag.com/index.php/2016/02/embodying-a-thousand-years-of-history-songhwa-baekilju"
+    ]
+  ],
+  "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Sollip_(pine_needles)_2.jpg",
+    "author": "National Institute of Korean Language, Wikimedia Commons",
+    "license": "CC BY-SA 2.0 KR",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en"
+  },
+  "photo_note": {
+    "en": "Photo: pine needles, one of the ingredients",
+    "ko": "사진은 재료인 솔잎이에요",
+    "ja": "写真は材料の松の葉",
+    "zh": "照片是原料松针",
+    "zht": "照片是原料松針"
+  },
+  "photo_kind": "ing"
+}
