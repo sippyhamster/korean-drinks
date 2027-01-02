@@ -189,7 +189,7 @@ document.querySelectorAll(".comments form").forEach((f) => {
 
 // 10) 첫 화면 경회루: 계절과 낮밤에 맞는 사진. 보고 있는 동안 시간이 되면 새로고침 없이 천천히 넘어감
 (() => {
-  const root = document.documentElement, hero = document.querySelector(".hero:not(.quiz):not(.sul)");
+  const root = document.documentElement, hero = document.querySelector(".hero:not(.quiz)");
   if (typeof skyKey !== "function") return;
   const tint = () => document.querySelector('meta[name="theme-color"]')?.setAttribute("content", root.classList.contains("day") ? "#ffe6ee" : "#1e3168");
   tint();
@@ -234,7 +234,7 @@ document.querySelectorAll(".comments form").forEach((f) => {
   setInterval(check, 1000);
   document.addEventListener("visibilitychange", check);
 
-  // 계절 디테일: 봄 꽃잎, 여름 버들잎(낮)과 반딧불(밤), 가을 낙엽, 겨울 눈. 첫 화면과 음료 페이지에서
+  // 계절 디테일: 봄 꽃잎, 여름 버들잎(낮)과 반딧불(밤), 가을 낙엽, 겨울 눈. 첫 화면, 음료 페이지, 술 코너에서
   const KIND = {
     spring: { n: 20, size: [5, 9], fall: 26, colors: ["#ffd9e6", "#ffc2d6", "#fff0f5"] },
     "summer-day": { n: 9, size: [6, 10], fall: 24, colors: ["#8fc95a", "#6fae47", "#b4dc7c"] },

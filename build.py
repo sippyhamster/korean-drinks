@@ -449,7 +449,8 @@ def sul_home(lang):
     <div class="hero-copy sul-top"><h1><span class="stick">{e(s["h1a"])}</span> <span class="stick sun">{e(s["h1b"])}</span></h1>
     <p class="lead">{e(s["lead"])}</p><p class="adult">{UI[lang]["adult"]}</p></div>
   </div>
-  {video_note(lang, "more_sul")}{pick}{groups}
+  {video_note(lang, "more_sul")}
+  <p class="place wrap">{e(TRAD["ui"][lang]["hero"])}</p>{pick}{groups}
 </section>
 {clips}<section class="block wrap"><div class="head"><h2>{e(s["side"])}</h2></div>{compare(SUL, lang)}<p class="more"><button class="btn dark" type="button" id="more" hidden>{e(s["more"].replace("{n}", str(len(SUL))))}</button></p></section>
 <section class="block wrap"><div class="head"><h2>{e(s["man_h"])}</h2></div><div class="tips">{tips}</div></section>

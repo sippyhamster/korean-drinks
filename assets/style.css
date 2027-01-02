@@ -483,7 +483,6 @@ html:lang(zh-Hant) .trad h3 { font-weight: 700; }
 html:lang(zh-Hant) .cats a { font-weight: 700; }
 
 /* 술 코너 */
-.hero.sul, .hero.sul:not(.quiz) { background: linear-gradient(rgb(42 21 96 / .84), rgb(42 21 96 / .9)), url(tradition/roofs.jpg) top center / cover var(--night); }
 .sul-top h1 { font-size: clamp(2.5rem, 1.5rem + 2.9vw, 3.9rem); }
 .sul-top .lead { margin: 1rem 0 .8rem; max-width: 40em; }
 .sul-top .adult { margin: 0; }
@@ -625,7 +624,6 @@ body { background: var(--page); }
 .day .foot .btn.line { background: rgb(255 255 255 / .9); border-color: var(--night); color: var(--night); }
 .day .foot .btn.line:hover { background: var(--night); color: #fff; }
 .day .foot .btn:not(.line):hover { border-color: var(--night); }
-.hero.sul, .hero.sul:not(.quiz) { background: linear-gradient(var(--veil2), var(--veil2)), url(tradition/roofs.jpg) top center / cover var(--bar); }
 .hero.quiz .lead { margin-inline: auto; }
 .adult { color: var(--warn); }
 .sul-group small { border-color: currentColor; }
@@ -643,3 +641,9 @@ body { background: var(--page); }
 .day .craft-kind { border-color: #c8712c; }
 .day .craft-box p { color: #66482f; }
 @supports not (transition: --bar 1s) { .top, .cats, .trad, .sul-band, body { transition: background-color 4s ease-in-out; } }
+
+/* 술 코너 첫 화면도 계절 경회루. 사진 위에 놓이는 작은 글씨에 받침을 둠 */
+.sul-top .adult, .hero.drink .adult { width: fit-content; padding: .35rem 1rem; border-radius: 14px; background: rgb(var(--g) / .72); }
+.day .sul-top .adult, .day .hero.drink .adult { background: rgb(255 255 255 / .86); }
+.hero .regions p, .hero .sul-group > :is(h2, p) { text-shadow: 0 0 3px rgb(var(--halo)), 0 0 8px rgb(var(--halo)), 0 0 16px rgb(var(--halo) / .9); }
+.day #age::backdrop { background: rgb(255 236 243 / .78); }
