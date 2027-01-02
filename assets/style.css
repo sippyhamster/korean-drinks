@@ -22,6 +22,7 @@ body { word-break: keep-all; overflow-wrap: break-word; }
 html:lang(ja) { --display: Jua, "Mochiy Pop One", "Hiragino Maru Gothic ProN", sans-serif; --body: "Albert Sans", "Hiragino Sans", "Yu Gothic Medium", "Yu Gothic", Meiryo, "Noto Sans JP", "Noto Sans CJK JP", sans-serif; }
 html:lang(zh) { --display: Jua, "ZCOOL KuaiLe", "PingFang SC", sans-serif; --body: "Albert Sans", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; }
 html:lang(zh-Hant) { --display: Jua, Huninn, "PingFang TC", sans-serif; --body: "Albert Sans", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", "Noto Sans CJK TC", sans-serif; }
+html:lang(hi) { --display: Jua, "Baloo 2", "Kohinoor Devanagari", "Nirmala UI", "Noto Sans Devanagari", sans-serif; --body: "Albert Sans", "Kohinoor Devanagari", "Nirmala UI", "Noto Sans Devanagari", sans-serif; }
 html:lang(ja) body, html:lang(zh) body { word-break: normal; line-break: strict; }
 html:lang(ja) h1, html:lang(ja) h2, html:lang(ja) .btn { word-break: auto-phrase; }
 img { display: block; max-width: 100%; height: auto; }
@@ -501,3 +502,8 @@ html:lang(zh-Hant) .cats a { font-weight: 700; }
 .craft-box p { margin-top: .8rem; font-size: .92rem; line-height: 1.5; color: #d9c9b6; }
 html:lang(zh-Hant) .craft-line { font-weight: 700; }
 @media (max-width: 960px) { .craft .wrap { grid-template-columns: 1fr; gap: 1.8rem; padding-block: 3rem; } .craft-line { margin-bottom: 1.1rem; } }
+
+/* 힌디어: 글자 위아래로 기호가 붙어서 줄 간격을 넓힘 */
+html:lang(hi) body { line-height: 1.75; }
+html:lang(hi) :is(h1, h2, h3, .hero h1) { line-height: 1.38; }
+html:lang(hi) :is(.lead, .short-title, .later span, .facts dd, .compare td, .compare th) { line-height: 1.6; }
