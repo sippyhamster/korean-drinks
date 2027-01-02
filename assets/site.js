@@ -162,3 +162,27 @@ document.querySelectorAll(".craft-play").forEach((a) => {
     f.focus();
   });
 });
+
+// 8) 댓글 보내기. 구글 설문지로 보내고, 이 화면에 그대로 머묾
+document.querySelectorAll(".comments form").forEach((f) => {
+  const said = f.querySelector(".c-said"), btn = f.querySelector("button"), opened = Date.now();
+  f.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    const box = f.querySelector("textarea");
+    box.value = box.value.trim();
+    if (!f.reportValidity()) return;
+    const data = new FormData(f), bot = data.get("website") || Date.now() - opened < 2500;
+    data.delete("website");
+    btn.disabled = true;
+    said.textContent = f.dataset.sending;
+    try {
+      if (!bot) await fetch(f.action, { method: "POST", mode: "no-cors", body: new URLSearchParams(data) });
+      said.textContent = f.dataset.sent;
+      box.value = "";
+      setTimeout(() => { btn.disabled = false; }, 15000); // 같은 글이 거듭 오지 않게
+    } catch {
+      said.textContent = f.dataset.fail;
+      btn.disabled = false;
+    }
+  });
+});

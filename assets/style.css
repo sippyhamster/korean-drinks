@@ -512,3 +512,28 @@ html:lang(hi) :is(.lead, .short-title, .later span, .facts dd, .compare td, .com
 .look .look-bar { display: block; }
 .look .no-look { display: none !important; }
 .look #age p:not(.actions) { text-align: left; }
+
+/* 소개 영상 아래 안내와 댓글 칸 */
+.hero .intro-note { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; padding-block: .9rem .6rem; font-weight: 600; text-shadow: 0 1px 8px var(--night), 0 0 3px var(--night); }
+.intro-note a { flex: none; padding: .35rem 1.1rem; border: 2px solid var(--sun); border-radius: 99px; color: var(--sun); text-decoration: none; text-shadow: none; }
+.intro-note a:hover { background: var(--sun); color: var(--night); }
+.comments { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; padding-block: 4.5rem 0; scroll-margin-top: 3rem; }
+.comments > * { min-width: 0; }
+.comments h2 { font-size: clamp(1.9rem, 1.4rem + 1.6vw, 2.5rem); }
+.comments h2 + p { margin: .4rem 0 1.3rem; }
+.comments form { display: grid; gap: 1rem; justify-items: start; }
+.comments label { display: grid; gap: .35rem; width: 100%; }
+.comments :is(textarea, input:not([type=hidden])) { width: 100%; padding: .8rem 1rem; border: 2px solid #a892cc; border-radius: 18px; background: #fff; color: var(--ink); font: inherit; }
+.comments textarea { min-height: 7rem; resize: vertical; }
+.comments .c-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.comments .c-said { font-weight: 600; }
+.comments .c-said:empty { display: none; }
+.comments .fine { margin-top: 1rem; font-size: .95rem; color: var(--soft); }
+.c-list ul { display: grid; gap: 1rem; margin: 0; padding: 0; list-style: none; }
+.c-list li { padding: 1.2rem 1.5rem; border: 2px solid #dfd3ef; border-radius: 24px; overflow-wrap: anywhere; }
+.c-who { display: flex; flex-wrap: wrap; gap: .2rem .7rem; align-items: baseline; }
+.c-who small { padding: .05rem .6rem; border-radius: 99px; background: var(--mist); }
+.c-who time { color: var(--soft); font-size: .9rem; }
+.c-reply { margin-top: .9rem; padding-left: 1rem; border-left: 3px solid var(--violet); }
+.c-empty { padding: 2.4rem 1.5rem; border: 2px dashed #cdbbe6; border-radius: 24px; color: var(--soft); text-align: center; }
+@media (max-width: 820px) { .comments { grid-template-columns: minmax(0, 1fr); gap: 1.8rem; padding-top: 3.5rem; } .comments .btn { width: 100%; } }

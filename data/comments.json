@@ -1,0 +1,124 @@
+{
+  "설명": "홈페이지 댓글. 방문자가 쓴 글은 구글 설문지 '홈페이지 댓글'(구글 드라이브)에 모이고, 읽어 본 뒤 list 에 넣으면 홈페이지에 보임. page 는 음료나 술의 id, 첫 화면은 home, 술 첫 화면은 sul. reply 는 답글(없으면 빼기). form 의 url 을 비우면 댓글 칸이 사라짐",
+  "form": {
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc7X9j2KICvPx5JXXcE-kvTlOyxh56bfF3IGFU9-RSEv7q89Q/formResponse",
+    "text": "entry.161809280",
+    "name": "entry.388172115",
+    "page": "entry.1509395390"
+  },
+  "ui": {
+    "h": {
+      "en": "Comments",
+      "ko": "댓글",
+      "ja": "コメント",
+      "zh": "留言",
+      "zht": "留言"
+    },
+    "ask": {
+      "en": "Curious about a drink? Ask anything, or tell us which one to film next.",
+      "ko": "궁금한 음료가 있나요? 무엇이든 물어보세요. 다음 영상으로 보고 싶은 음료도 좋아요!",
+      "ja": "気になる飲みものはありますか？質問でも、次に動画で見たい飲みものでも、気軽に書いてください。",
+      "zh": "有好奇的饮品吗？想问什么都可以，也可以告诉我们下一个想看哪种。",
+      "zht": "有好奇的飲品嗎？想問什麼都可以，也可以告訴我們下一個想看哪種。"
+    },
+    "ask_sul": {
+      "en": "Curious about one of these? Ask us anything about it.",
+      "ko": "궁금한 술이 있나요? 무엇이든 물어보세요!",
+      "ja": "気になるお酒はありますか？なんでも聞いてください。",
+      "zh": "对哪种酒感到好奇？想问什么都可以。",
+      "zht": "對哪種酒感到好奇？想問什麼都可以。"
+    },
+    "ask_one": {
+      "en": "Curious about {n}? Ask us anything.",
+      "ko": "{n}에 대해 궁금한 점이 있나요? 무엇이든 물어보세요!",
+      "ja": "{n}について気になることはありますか？なんでも聞いてください。",
+      "zh": "对{n}有什么好奇的？想问什么都可以。",
+      "zht": "對{n}有什麼好奇的？想問什麼都可以。"
+    },
+    "name": {
+      "en": "Nickname (optional)",
+      "ko": "별명 (안 써도 돼요)",
+      "ja": "ニックネーム（なくてもOK）",
+      "zh": "昵称（可不填）",
+      "zht": "暱稱（可不填）"
+    },
+    "text": {
+      "en": "Your comment",
+      "ko": "댓글",
+      "ja": "コメント",
+      "zh": "留言内容",
+      "zht": "留言內容"
+    },
+    "send": {
+      "en": "Send comment",
+      "ko": "댓글 남기기",
+      "ja": "コメントを送る",
+      "zh": "发送留言",
+      "zht": "送出留言"
+    },
+    "sending": {
+      "en": "Sending…",
+      "ko": "보내는 중…",
+      "ja": "送信中…",
+      "zh": "正在发送…",
+      "zht": "傳送中…"
+    },
+    "sent": {
+      "en": "Thank you! Your comment will appear here after we read it.",
+      "ko": "고마워요! 저희가 읽어 본 뒤 여기에 보여 드릴게요.",
+      "ja": "ありがとうございます！確認したあと、ここに表示します。",
+      "zh": "谢谢！我们看过之后会显示在这里。",
+      "zht": "謝謝！我們看過之後會顯示在這裡。"
+    },
+    "fail": {
+      "en": "It did not send. Please check your connection and try again.",
+      "ko": "보내지 못했어요. 인터넷 연결을 확인하고 다시 눌러 주세요.",
+      "ja": "送信できませんでした。接続を確認して、もう一度お試しください。",
+      "zh": "发送失败，请检查网络后再试一次。",
+      "zht": "傳送失敗，請檢查網路後再試一次。"
+    },
+    "note": {
+      "en": "No sign-up needed. Comments go to us through Google Forms and appear after we read them. Please leave out phone numbers, emails and real names.",
+      "ko": "가입하지 않아도 돼요. 댓글은 구글 설문지로 저희에게 오고, 읽어 본 뒤에 보여요. 전화번호, 이메일, 실명은 적지 마세요.",
+      "ja": "登録はいりません。コメントはGoogleフォームで届き、確認後に表示されます。電話番号、メールアドレス、本名は書かないでください。",
+      "zh": "无需注册。留言会通过 Google 表单发给我们，看过后才会显示。请不要填写电话、邮箱和真实姓名。",
+      "zht": "不需註冊。留言會透過 Google 表單傳給我們，看過後才會顯示。請不要填寫電話、電子郵件和真實姓名。"
+    },
+    "empty": {
+      "en": "No comments yet. Be the first!",
+      "ko": "아직 댓글이 없어요. 첫 댓글을 남겨 주세요!",
+      "ja": "まだコメントはありません。最初のひとことをどうぞ！",
+      "zh": "还没有留言，来写第一条吧！",
+      "zht": "還沒有留言，來寫第一則吧！"
+    },
+    "anon": {
+      "en": "A visitor",
+      "ko": "방문자",
+      "ja": "訪問者",
+      "zh": "访客",
+      "zht": "訪客"
+    },
+    "go": {
+      "en": "Leave a comment",
+      "ko": "댓글 남기기",
+      "ja": "コメントする",
+      "zh": "去留言",
+      "zht": "去留言"
+    },
+    "more": {
+      "en": "Every drink in the video is below. Take a look, and if you are curious about one, leave a comment!",
+      "ko": "영상에 나온 음료를 밑에서 더 구경하세요! 궁금한 음료가 있으면 댓글을 달아 주세요.",
+      "ja": "動画の飲みものは、この下でくわしく見られます。気になるものがあれば、コメントしてください！",
+      "zh": "视频里的饮品都在下面，来逛逛吧！有好奇的就留言告诉我们。",
+      "zht": "影片裡的飲品都在下面，來逛逛吧！有好奇的就留言告訴我們。"
+    },
+    "more_sul": {
+      "en": "There are more below that are not in the video. Take a look, and if you are curious about one, leave a comment!",
+      "ko": "영상에 없는 술도 밑에 있으니 구경하세요! 궁금한 술이 있으면 댓글을 달아 주세요.",
+      "ja": "動画に出てこないお酒も、この下にあります。見てみて、気になるものがあればコメントしてください！",
+      "zh": "下面还有视频里没有的酒，来逛逛吧！有好奇的就留言告诉我们。",
+      "zht": "下面還有影片裡沒有的酒，來逛逛吧！有好奇的就留言告訴我們。"
+    }
+  },
+  "list": []
+}

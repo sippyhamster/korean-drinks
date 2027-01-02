@@ -23,6 +23,7 @@ COUNTER = (f'\n<script data-goatcounter="https://{SITE["goatcounter"]}.goatcount
            if SITE.get("goatcounter") else "")
 VIDEOS = sorted(load("data/videos.json"), key=lambda v: v["published"], reverse=True)
 INTRO = load("data/intro.json")
+COMMENTS = load("data/comments.json")  # 댓글 칸 문구와, 읽어 보고 올린 댓글
 SUL_INTRO = load("data/sul_intro.json")  # 술 첫 화면 소개 영상
 QUIZZES = [load("data/quiz-sujeonggwa.json"), load("data/quiz-omija.json"), load("data/quiz.json")]  # 맨 앞이 홈 화면 띠에 나오는 최신 퀴즈
 SIGNUP = load("data/signup.json")
@@ -130,7 +131,7 @@ COUNT = {"h": {"en": "Visitor count", "ko": "방문자 수 세기", "ja": "訪�
          "blur": {"en": "In some countries the brand names on liquor photos are blurred.", "ko": "어떤 나라에서는 술 사진의 상표를 흐리게 보여 줘요.", "ja": "一部の国では、お酒の写真の商品名をぼかして表示します。", "zh": "在部分国家，酒类照片上的品牌名会做模糊处理。", "zht": "在部分國家，酒類照片上的品牌名會做模糊處理。"},
          "p": {"en": "Visits are counted with GoatCounter. It uses no cookies and does not store who you are.", "ko": "방문자 수는 GoatCounter로 세요. 쿠키를 쓰지 않고, 누구인지 저장하지 않아요.",
                "ja": "訪問数はGoatCounterで数えています。Cookieは使わず、だれが見たかは保存しません。", "zh": "访问次数由 GoatCounter 统计。它不使用 Cookie，也不保存你的身份。", "zht": "造訪次數由 GoatCounter 統計。它不使用 Cookie，也不儲存你的身分。"}}
-for o_ in (UI, TRAD, QUIZZES, DRINKS, VIDEOS, SUL, SUL_UI, SUL_INTRO, CRAFT, COUNT):
+for o_ in (UI, TRAD, QUIZZES, DRINKS, VIDEOS, SUL, SUL_UI, SUL_INTRO, CRAFT, COUNT, COMMENTS["ui"]):
     fill(o_)
 for o_ in (SIGNUP, PLACES):  # 안 보이는 칸이 섞여 있어 빠진 번역을 세지 않음
     fill(o_, False)
@@ -379,6 +380,39 @@ def intro_video(lang, v, label):
     </div>'''
 
 
+def video_note(lang, key):
+    """소개 영상 아래의 안내 한 줄"""
+    u = COMMENTS["ui"]
+    return f'<p class="intro-note wrap"><span>{e(u[key][lang])}</span>{f"""<a href="#comments">{e(u["go"][lang])}</a>""" if COMMENTS["form"]["url"] else ""}</p>'
+
+
+def comments(lang, page, ask, pages=None):
+    """댓글 칸. 보내는 움직임은 assets/site.js 8)"""
+    f, u = COMMENTS["form"], {k: v[lang] for k, v in COMMENTS["ui"].items()}
+    if not f["url"]:
+        return ""
+    names = {d["id"]: short(d, lang) for d in DRINKS + SUL}
+    items = ""
+    for c in sorted((c for c in COMMENTS["list"] if c["page"] in (pages or {page})), key=lambda c: c["date"], reverse=True)[:40]:
+        about = f' <small>{e(names[c["page"]])}</small>' if c["page"] != page and c["page"] in names else ""
+        reply = f'<div class="c-reply"><b>Sippy Hamster</b><p dir="auto">{e(c["reply"])}</p></div>' if c.get("reply") else ""
+        items += f'<li><p class="c-who"><b dir="auto">{e(c.get("name") or u["anon"])}</b>{about} <time datetime="{e(c["date"])}">{e(c["date"])}</time></p><p dir="auto">{e(c["text"])}</p>{reply}</li>'
+    return f'''<section class="comments wrap" id="comments" aria-labelledby="c-h">
+  <div class="c-form"><h2 id="c-h">{e(u["h"])}</h2><p>{e(ask)}</p>
+    <form action="{e(f["url"])}" method="post" target="_blank" data-sending="{e(u["sending"])}" data-sent="{e(u["sent"])}" data-fail="{e(u["fail"])}">
+      <label><b>{e(u["text"])}</b><textarea name="{f["text"]}" rows="4" maxlength="500" required></textarea></label>
+      <label><b>{e(u["name"])}</b><input name="{f["name"]}" maxlength="30" autocomplete="off"></label>
+      <label class="c-trap" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+      <input type="hidden" name="{f["page"]}" value="{e(lang)} {e(page)}">
+      <button class="btn dark" type="submit">{e(u["send"])}</button>
+      <p class="c-said" role="status"></p>
+    </form>
+    <p class="fine">{e(u["note"])}</p></div>
+  <div class="c-list">{f"<ul>{items}</ul>" if items else f"""<p class="c-empty">{e(u["empty"])}</p>"""}</div>
+</section>
+'''
+
+
 def sul_home(lang):
     """술 코너. 술은 data/sul/, 문구는 data/sul_ui.json"""
     s = {k: v[lang] for k, v in SUL_UI.items() if lang in v}
@@ -401,10 +435,11 @@ def sul_home(lang):
     <div class="hero-copy sul-top"><h1><span class="stick">{e(s["h1a"])}</span> <span class="stick sun">{e(s["h1b"])}</span></h1>
     <p class="lead">{e(s["lead"])}</p><p class="adult">{UI[lang]["adult"]}</p></div>
   </div>
-  {pick}{groups}
+  {video_note(lang, "more_sul")}{pick}{groups}
 </section>
 {clips}<section class="block wrap"><div class="head"><h2>{e(s["side"])}</h2></div>{compare(SUL, lang)}<p class="more"><button class="btn dark" type="button" id="more" hidden>{e(s["more"].replace("{n}", str(len(SUL))))}</button></p></section>
-<section class="block wrap"><div class="head"><h2>{e(s["man_h"])}</h2></div><div class="tips">{tips}</div></section>'''
+<section class="block wrap"><div class="head"><h2>{e(s["man_h"])}</h2></div><div class="tips">{tips}</div></section>
+{comments(lang, "sul", COMMENTS["ui"]["ask_sul"][lang], {"sul"} | ids)}'''
     return layout(lang, "sul.html", s["title"], s["meta"].replace("{n}", str(len(SUL))), body, sul=True)
 
 
@@ -435,6 +470,7 @@ def home(lang):
       <a class="btn line" href="{IG}" target="_blank" rel="noopener">{u["follow"]}</a></p>
     </div>
   </div>
+  {video_note(lang, "more")}
   <p class="place wrap">{e(TRAD["ui"][lang]["hero"])}</p>
   <div class="wrap menu{" few" if len(now) < 3 else ""}">{circles}</div>
 </section>
@@ -449,7 +485,7 @@ def home(lang):
   {compare(DRINKS, lang)}
   <p class="more"><button class="btn dark" type="button" id="more" hidden>{u["more"]}</button></p>
 </section>
-{f"""<section class="sul-band wrap"><div><h2>{e(SUL_UI["band_h"][lang])}</h2><p>{e(SUL_UI["band_p"][lang])}</p></div><a class="btn" href="sul.html">{e(SUL_UI["band_b"][lang])}</a></section>"""}{signup(lang)}'''
+{comments(lang, "home", COMMENTS["ui"]["ask"][lang], {"home"} | {d["id"] for d in DRINKS})}{f"""<section class="sul-band wrap"><div><h2>{e(SUL_UI["band_h"][lang])}</h2><p>{e(SUL_UI["band_p"][lang])}</p></div><a class="btn" href="sul.html">{e(SUL_UI["band_b"][lang])}</a></section>"""}{signup(lang)}'''
     ld = {"@context": "https://schema.org", "@type": "Organization", "name": "Sippy Hamster",
           "description": u["home_meta"], "sameAs": [YT, IG]}
     if SITE_URL:
@@ -615,7 +651,7 @@ def drink_page(d, i, lang):
 {craft(d, lang)}<dl class="facts wrap">{facts}</dl>
 {clips}
 <div class="story wrap n{len(d["sections"])}">{secs}</div>
-{recipe(d, lang)}{places(d, lang)}<div class="after wrap">
+{recipe(d, lang)}{places(d, lang)}{comments(lang, d["id"], COMMENTS["ui"]["ask_one"][lang].format(n=name))}<div class="after wrap">
   <section class="sources"><h2>{u["sources"]}</h2><ul>{src}</ul></section>
   <a class="next" href="{nxt["id"]}.html">{photo(nxt, up, lang=lang)}<span>{SUL_UI["next"][lang] if d.get("adult") else u["next"]}<b>{e(short(nxt, lang))}</b></span></a>
 </div>{signup(lang)}'''
