@@ -120,7 +120,16 @@
       "zht": "下面還有影片裡沒有的酒，來逛逛吧！有好奇的就留言告訴我們。"
     }
   },
-  "list": [],
+  "list": [
+    {
+      "id": "ACYDBNjrpr8R0o4mQBa8duGAY8TBDBOp_F1gXA3Zc6zlSojdygLRIpFTUjK2DqTnIoZ3HUY",
+      "page": "sikhye",
+      "name": "Sippy test",
+      "text": "क्या सिख्ये बहुत मीठा होता है? और इसके साथ क्या खाते हैं?",
+      "date": "2027-01-02",
+      "reply": "सिख्ये मीठा तो होता है, लेकिन इसकी मिठास हल्की होती है, और घर पर बनाएँ तो चीनी अपने स्वाद के हिसाब से डाल सकते हैं 😊 इसे खूब ठंडा करके पीते हैं। साथ में याकग्वा और होत्तोक जैसी कोरियाई मिठाइयाँ या कोरियाई सॉना वाले भुने अंडे अच्छे लगते हैं!"
+    }
+  ],
   "skip": [
     "ACYDBNi5EgEuBrtJb932XrBNPXNhO_8MH5WDU__pRCvpiHusMZBfoY8OGZ9HR6sEiooCk_4"
   ]
