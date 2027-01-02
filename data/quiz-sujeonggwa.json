@@ -4,11 +4,11 @@
  "drink": "sujeonggwa",
  "ui": {
   "en": {
-   "title": "The Sujeonggwa Quiz: can you get all 8? | Sippy Hamster",
-   "meta": "Eight quick questions about sujeonggwa, Korea's cinnamon and ginger drink. Play free, see your score and share it.",
+   "title": "The Sujeonggwa Quiz: can you get all 10? | Sippy Hamster",
+   "meta": "Ten quick questions about sujeonggwa, Korea's cinnamon and ginger drink. Play free, see your score and share it.",
    "h1a": "The sujeonggwa",
    "h1b": "quiz",
-   "lead": "Eight quick questions about the Korean drink that looks like cola. No sign-up, about one minute.",
+   "lead": "Ten quick questions about the Korean drink that looks like cola. No sign-up, about one minute.",
    "start": "Start the quiz",
    "of": "Question {a} of {b}",
    "yes": "Correct!",
@@ -28,18 +28,18 @@
    "again": "Play again",
    "watch": "Watch the sujeonggwa videos",
    "read": "Read about sujeonggwa",
-   "band": "New: the sujeonggwa quiz. Can you get all 8?",
+   "band": "New: the sujeonggwa quiz. Can you get all 10?",
    "play": "Play now",
    "nojs": "Please turn on JavaScript to play the quiz.",
    "photos": "Quiz photos",
    "ans": "The answer is: {x}"
   },
   "ko": {
-   "title": "수정과 퀴즈: 8문제 다 맞힐 수 있어요? | Sippy Hamster",
-   "meta": "콜라처럼 보이는 전통 음료, 수정과에 대한 짧은 퀴즈 8문제. 무료로 풀고 점수를 친구와 나눠 보세요.",
+   "title": "수정과 퀴즈: 10문제 다 맞힐 수 있어요? | Sippy Hamster",
+   "meta": "콜라처럼 보이는 전통 음료, 수정과에 대한 짧은 퀴즈 10문제. 무료로 풀고 점수를 친구와 나눠 보세요.",
    "h1a": "수정과",
    "h1b": "퀴즈",
-   "lead": "콜라처럼 보이는 전통 음료, 수정과에 대한 짧은 퀴즈 8문제예요. 가입 없이 1분이면 끝나요.",
+   "lead": "콜라처럼 보이는 전통 음료, 수정과에 대한 짧은 퀴즈 10문제예요. 가입 없이 1분이면 끝나요.",
    "start": "퀴즈 시작하기",
    "of": "{b}문제 중 {a}번째",
    "yes": "정답이에요!",
@@ -59,18 +59,18 @@
    "again": "다시 풀기",
    "watch": "수정과 영상 보기",
    "read": "수정과 이야기 읽기",
-   "band": "새로 나왔어요: 수정과 퀴즈! 8문제 다 맞힐 수 있어요?",
+   "band": "새로 나왔어요: 수정과 퀴즈! 10문제 다 맞힐 수 있어요?",
    "play": "풀어 보기",
    "nojs": "퀴즈를 풀려면 자바스크립트를 켜 주세요.",
    "photos": "퀴즈 사진",
    "ans": "정답: {x}"
   },
   "ja": {
-   "title": "スジョングァクイズ：8問ぜんぶ正解できる？ | Sippy Hamster",
-   "meta": "コーラみたいな韓国の伝統飲料、スジョングァ（수정과）のミニクイズ8問。無料で遊んで、点数をシェアしよう。",
+   "title": "スジョングァクイズ：10問ぜんぶ正解できる？ | Sippy Hamster",
+   "meta": "コーラみたいな韓国の伝統飲料、スジョングァ（수정과）のミニクイズ10問。無料で遊んで、点数をシェアしよう。",
    "h1a": "スジョングァ",
    "h1b": "クイズ",
-   "lead": "コーラみたいな見た目の伝統飲料、スジョングァのミニクイズ8問。登録なし、約1分で終わります。",
+   "lead": "コーラみたいな見た目の伝統飲料、スジョングァのミニクイズ10問。登録なし、約1分で終わります。",
    "start": "クイズを始める",
    "of": "{b}問中 {a}問目",
    "yes": "正解！",
@@ -90,18 +90,18 @@
    "again": "もう一度",
    "watch": "スジョングァの動画を見る",
    "read": "スジョングァについて読む",
-   "band": "新登場：スジョングァクイズ！8問ぜんぶ正解できる？",
+   "band": "新登場：スジョングァクイズ！10問ぜんぶ正解できる？",
    "play": "挑戦する",
    "nojs": "クイズで遊ぶには JavaScript をオンにしてください。",
    "photos": "クイズの写真",
    "ans": "正解：{x}"
   },
   "zh": {
-   "title": "水正果小测验：8题能全对吗？ | Sippy Hamster",
-   "meta": "关于韩国水正果（수정과）的8道小题。免费玩，看看得分，分享给朋友。",
+   "title": "水正果小测验：10题能全对吗？ | Sippy Hamster",
+   "meta": "关于韩国水正果（수정과）的10道小题。免费玩，看看得分，分享给朋友。",
    "h1a": "水正果",
    "h1b": "小测验",
-   "lead": "关于看起来像可乐的韩国传统饮料的8道小题。无需注册，大约一分钟。",
+   "lead": "关于看起来像可乐的韩国传统饮料的10道小题。无需注册，大约一分钟。",
    "start": "开始答题",
    "of": "第 {a} 题，共 {b} 题",
    "yes": "答对了！",
@@ -121,18 +121,18 @@
    "again": "再玩一次",
    "watch": "观看水正果视频",
    "read": "了解水正果",
-   "band": "新上线：水正果小测验！8题能全对吗？",
+   "band": "新上线：水正果小测验！10题能全对吗？",
    "play": "马上玩",
    "nojs": "请开启 JavaScript 后再玩。",
    "photos": "测验照片",
    "ans": "正确答案：{x}"
   },
   "zht": {
-   "title": "水正果小測驗：8題能全對嗎？ | Sippy Hamster",
-   "meta": "關於韓國水正果（수정과）的8道小題。免費玩，看看分數，分享給朋友。",
+   "title": "水正果小測驗：10題能全對嗎？ | Sippy Hamster",
+   "meta": "關於韓國水正果（수정과）的10道小題。免費玩，看看分數，分享給朋友。",
    "h1a": "水正果",
    "h1b": "小測驗",
-   "lead": "關於看起來像可樂的韓國傳統飲料的8道小題。不用註冊，大約一分鐘。",
+   "lead": "關於看起來像可樂的韓國傳統飲料的10道小題。不用註冊，大約一分鐘。",
    "start": "開始作答",
    "of": "第 {a} 題，共 {b} 題",
    "yes": "答對了！",
@@ -152,7 +152,7 @@
    "again": "再玩一次",
    "watch": "觀看水正果影片",
    "read": "認識水正果",
-   "band": "新上線：水正果小測驗！8題能全對嗎？",
+   "band": "新上線：水正果小測驗！10題能全對嗎？",
    "play": "馬上玩",
    "nojs": "請開啟 JavaScript 後再玩。",
    "photos": "測驗照片",
@@ -431,6 +431,74 @@
      "zht": "수정과 세 잔 주세요! (se jan)"
     }
    ]
+  },
+  {
+   "photo": "quiz/suj-pear",
+   "ok": 1,
+   "q": {
+    "en": "Royal cooks made other flavors of sujeonggwa too. Which one is real?",
+    "ko": "조선 궁중에는 다른 맛 수정과도 있었어요. 진짜는 무엇일까요?",
+    "ja": "宮中には別の味のスジョングァもありました。本当にあったのは？",
+    "zh": "朝鲜王朝的宫廷里还有别的口味的水正果，哪个是真的？",
+    "zht": "朝鮮王朝的宮廷裡還有別的口味的水正果，哪個是真的？"
+   },
+   "a": [
+    {
+     "en": "Banana",
+     "ko": "바나나",
+     "ja": "バナナ",
+     "zh": "香蕉",
+     "zht": "香蕉"
+    },
+    {
+     "en": "Pear",
+     "ko": "배",
+     "ja": "梨",
+     "zh": "梨",
+     "zht": "梨"
+    },
+    {
+     "en": "Chocolate",
+     "ko": "초콜릿",
+     "ja": "チョコレート",
+     "zh": "巧克力",
+     "zht": "巧克力"
+    }
+   ]
+  },
+  {
+   "photo": "quiz/suj-palace",
+   "ok": 2,
+   "q": {
+    "en": "A royal feast record already lists sujeonggwa with pear and yuja. From which year?",
+    "ko": "배와 유자를 넣은 수정과가 적힌 궁중 잔치 기록은 몇 년 것일까요?",
+    "ja": "梨とゆずのスジョングァが載っている宮中の宴の記録は何年のもの？",
+    "zh": "宫廷宴会记录里写着加了梨和柚子的水正果，那是哪一年？",
+    "zht": "宮廷宴會紀錄裡寫著加了梨和柚子的水正果，那是哪一年？"
+   },
+   "a": [
+    {
+     "en": "1988",
+     "ko": "1988년",
+     "ja": "1988年",
+     "zh": "1988年",
+     "zht": "1988年"
+    },
+    {
+     "en": "1950",
+     "ko": "1950년",
+     "ja": "1950年",
+     "zh": "1950年",
+     "zht": "1950年"
+    },
+    {
+     "en": "1795",
+     "ko": "1795년",
+     "ja": "1795年",
+     "zh": "1795年",
+     "zht": "1795年"
+    }
+   ]
   }
  ],
  "photos": [
@@ -496,6 +564,20 @@
    "https://commons.wikimedia.org/wiki/File:Gotgam_(dried_persimmon).jpg",
    "CC BY 2.0",
    "https://creativecommons.org/licenses/by/2.0/"
+  ],
+  [
+   "Pear",
+   "Katorisi",
+   "https://commons.wikimedia.org/wiki/File:Nashi-pear,katori-city,japan2.JPG",
+   "CC BY-SA 3.0",
+   "https://creativecommons.org/licenses/by-sa/3.0/"
+  ],
+  [
+   "Palace in snow",
+   "Cultural Heritage Administration",
+   "https://commons.wikimedia.org/wiki/File:Hyangwonjeong_(Winter,_2013).jpg",
+   "KOGL Type 1",
+   "https://www.kogl.or.kr/info/license.do#01-tab"
   ]
  ]
 }
