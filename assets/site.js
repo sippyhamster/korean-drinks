@@ -190,7 +190,9 @@ document.querySelectorAll(".comments form").forEach((f) => {
 // 10) 첫 화면 경회루: 계절과 낮밤에 맞는 사진. 보고 있는 동안 시간이 되면 새로고침 없이 천천히 넘어감
 (() => {
   const root = document.documentElement, hero = document.querySelector(".hero:not(.quiz):not(.sul)");
-  if (!hero || typeof skyKey !== "function") return;
+  if (typeof skyKey !== "function") return;
+  const tint = () => document.querySelector('meta[name="theme-color"]')?.setAttribute("content", root.classList.contains("day") ? "#ffe6ee" : "#1e3168");
+  tint();
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
   const ready = {};
   const load = (key) => ready[key] ||= new Promise((ok) => {
@@ -203,15 +205,21 @@ document.querySelectorAll(".comments form").forEach((f) => {
   const change = async (key) => {
     busy = true;
     const late = setTimeout(() => { busy = false; }, 15000);
-    await load(key);
+    if (hero) await load(key);
     clearTimeout(late);
     if (root.dataset.sky !== key) {
-      const old = document.createElement("div"), now = getComputedStyle(hero);
-      old.className = "sky";
-      for (const p of ["Image", "Position", "Size", "Repeat", "Color"]) old.style["background" + p] = now["background" + p];
-      hero.prepend(old);
+      let old;
+      if (hero) {
+        const now = getComputedStyle(hero);
+        old = document.createElement("div");
+        old.className = "sky";
+        for (const p of ["Image", "Position", "Size", "Repeat", "Color"]) old.style["background" + p] = now["background" + p];
+        hero.prepend(old);
+      }
       root.dataset.sky = key;
       root.classList.toggle("day", key.endsWith("day"));
+      tint();
+      if (!hero) { busy = false; return; }
       if (calm.matches || !old.animate) old.remove();
       else old.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 4000, easing: "ease-in-out", fill: "forwards" }).onfinish = () => old.remove();
       drift();
@@ -220,7 +228,7 @@ document.querySelectorAll(".comments form").forEach((f) => {
   };
   const check = () => {
     const key = skyKey(Date.now()), next = skyKey(Date.now() + 90000);
-    if (next !== key) load(next);  // 1분 30초 전에 미리 받아 둠
+    if (hero && next !== key) load(next);  // 1분 30초 전에 미리 받아 둠
     if (key !== root.dataset.sky && !busy) change(key);
   };
   setInterval(check, 1000);
@@ -279,7 +287,7 @@ document.querySelectorAll(".comments form").forEach((f) => {
     frame = requestAnimationFrame(draw);
   };
   const go = () => { if (!frame) frame = requestAnimationFrame(draw); };
-  {
+  if (hero) {
     canvas.className = "drift"; canvas.setAttribute("aria-hidden", "true");
     hero.prepend(canvas);
     drift(); go();

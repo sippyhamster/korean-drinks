@@ -384,16 +384,16 @@ html:lang(zh-Hant) :is(.quiz-band, .q-why b, .q-big) { font-weight: 700; }
 :root { --palace: url(tradition/palace-autumn-night.jpg); --at: 53%; --on: #fff; --soft-on: #ffe3f3; --halo: var(--g);
   --shade: rgb(var(--g) / .3), rgb(var(--g) / .24) 45%, rgb(var(--g) / .5) 74%, rgb(var(--g)); }
 :root.day { --on: #241447; --soft-on: #7a2cc8; --halo: 255 255 255;
-  --shade: rgb(var(--g) / 0), rgb(var(--g) / .06) 45%, rgb(var(--g) / .5) 74%, rgb(var(--g)); }
-/* 사진 아래로 이어지는 바탕(--g)과 가운데 은은한 빛(--g2). 낮은 밝게, 밤은 너무 까맣지 않게 */
-:root, :root[data-sky="autumn-night"] { --g: 66 46 92; --g2: 112 74 118; }
-:root[data-sky="spring-day"] { --g: 253 232 240; --g2: 255 247 250; }
-:root[data-sky="summer-day"] { --g: 222 241 226; --g2: 245 252 240; }
-:root[data-sky="autumn-day"] { --g: 255 236 209; --g2: 255 249 237; }
-:root[data-sky="winter-day"] { --g: 214 229 245; --g2: 240 247 254; }
-:root[data-sky="spring-night"] { --g: 50 47 104; --g2: 92 78 152; }
-:root[data-sky="summer-night"] { --g: 34 64 100; --g2: 54 98 132; }
-:root[data-sky="winter-night"] { --g: 50 72 128; --g2: 82 108 172; }
+  --shade: rgb(255 255 255 / .1), rgb(255 255 255 / .14) 45%, rgb(var(--g) / .55) 74%, rgb(var(--g)); }
+/* 사진 아래로 이어지는 바탕(--g)과 가운데 은은한 빛(--g2). 낮은 흰색·분홍·노랑, 밤은 너무 까맣지 않은 남색 */
+:root, :root[data-sky="autumn-night"] { --g: 46 54 104; --g2: 84 86 146; }
+:root[data-sky="spring-day"] { --g: 255 226 236; --g2: 255 247 250; }
+:root[data-sky="summer-day"] { --g: 255 246 208; --g2: 255 253 240; }
+:root[data-sky="autumn-day"] { --g: 255 235 205; --g2: 255 249 234; }
+:root[data-sky="winter-day"] { --g: 255 233 240; --g2: 255 251 243; }
+:root[data-sky="spring-night"] { --g: 42 50 108; --g2: 78 84 154; }
+:root[data-sky="summer-night"] { --g: 28 58 108; --g2: 50 92 146; }
+:root[data-sky="winter-night"] { --g: 42 62 120; --g2: 74 100 166; }
 :root[data-sky="spring-day"] { --palace: url(tradition/palace-spring-day.jpg); --at: 59%; }
 :root[data-sky="spring-night"] { --palace: url(tradition/palace-spring-night.jpg); --at: 80%; }
 :root[data-sky="summer-day"] { --palace: url(tradition/palace-summer-day.jpg); --at: 71%; }
@@ -415,17 +415,17 @@ html:lang(zh-Hant) :is(.quiz-band, .q-why b, .q-big) { font-weight: 700; }
 .hero.quiz, .foot { background: linear-gradient(rgb(42 21 96 / .8), rgb(42 21 96 / .8)), url(tradition/irworo.jpg) center / cover var(--night); }
 .hero-copy .lead { text-shadow: 0 1px 10px var(--night), 0 0 3px var(--night); }
 .hero .btn.line, .foot .btn.line { background: rgb(42 21 96 / .55); }
-.hero:not(.sul):not(.quiz) { color: var(--on); transition: color 4s ease-in-out; }
-.hero:not(.sul):not(.quiz) .lead { width: fit-content; padding: .7rem 1rem; border-radius: 16px; background: rgb(var(--g) / .62); text-shadow: none; }
-.hero:not(.sul):not(.quiz) .later-h { color: var(--soft-on); }
-.hero:not(.sul):not(.quiz) :is(.intro-note, .place) { text-shadow: 0 0 3px rgb(var(--halo)), 0 0 8px rgb(var(--halo)), 0 0 16px rgb(var(--halo) / .9); }
-.hero:not(.sul):not(.quiz) :is(.circles, .later) img { box-shadow: 0 6px 18px rgb(36 20 71 / .2); }
-.day .hero:not(.sul):not(.quiz) .lead { background: rgb(255 255 255 / .82); }
-.day .hero:not(.sul):not(.quiz) .intro-note span { padding: .35rem 1rem; border-radius: 14px; background: rgb(255 255 255 / .8); text-shadow: none; }
-.day .hero:not(.sul):not(.quiz) :is(.btn.line, .intro-note a) { background: rgb(255 255 255 / .9); border-color: var(--night); color: var(--night); }
-.day .hero:not(.sul):not(.quiz) :is(.btn.line, .intro-note a):hover { background: var(--night); color: #fff; }
-.day .hero:not(.sul):not(.quiz) .btn:not(.line):hover { border-color: var(--night); }
-.day .hero:not(.sul):not(.quiz) .place { font-weight: 600; }
+.hero.hero.hero { color: var(--on); transition: color 4s ease-in-out; }
+.hero.hero.hero .lead { width: fit-content; padding: .7rem 1rem; border-radius: 16px; background: rgb(var(--g) / .62); text-shadow: none; }
+.hero.hero.hero .later-h { color: var(--soft-on); }
+.hero.hero.hero :is(.intro-note, .place) { text-shadow: 0 0 3px rgb(var(--halo)), 0 0 8px rgb(var(--halo)), 0 0 16px rgb(var(--halo) / .9); }
+.hero.hero.hero :is(.circles, .later) img { box-shadow: 0 6px 18px rgb(36 20 71 / .2); }
+.day .hero.hero.hero .lead { background: rgb(255 255 255 / .82); }
+.day .hero.hero.hero .intro-note span { padding: .35rem 1rem; border-radius: 14px; background: rgb(255 255 255 / .8); text-shadow: none; }
+.day .hero.hero.hero :is(.btn.line, .intro-note a) { background: rgb(255 255 255 / .9); border-color: var(--night); color: var(--night); }
+.day .hero.hero.hero :is(.btn.line, .intro-note a):hover { background: var(--night); color: #fff; }
+.day .hero.hero.hero .btn:not(.line):hover { border-color: var(--night); }
+.day .hero.hero.hero .place { font-weight: 600; }
 .hero .btn.line:hover, .foot .btn.line:hover { background: #fff; }
 .hero .place { display: block; padding-block: 0; text-align: end; font-size: .92rem; text-shadow: 0 1px 8px var(--night), 0 0 3px var(--night); }
 .hero::after, .order::before, .foot::before { content: ""; display: block; height: 44px; background: url(tradition/jogakbo.jpg) center / 88px 44px repeat-x; }
@@ -599,3 +599,47 @@ html:lang(es) :is(h2, h3, .btn), html:lang(vi) :is(h2, h3, .btn) { font-weight: 
   .langs ul { inset-inline: auto 1rem; top: 4rem; }
 }
 html:lang(es) .intro .btn, html:lang(fil) .intro .btn { white-space: nowrap; }
+
+/* 낮밤 색: 메뉴 줄, 전통 칸, 주문 칸, 술 안내, 맨 아래, 술 코너, 퀴즈까지 한 번에. 18시와 6시에 4초 동안 천천히 바뀜 */
+@property --bar { syntax: "<color>"; inherits: true; initial-value: #1e3168; }
+@property --on-bar { syntax: "<color>"; inherits: true; initial-value: #fff; }
+@property --panel { syntax: "<color>"; inherits: true; initial-value: #263c78; }
+@property --veil { syntax: "<color>"; inherits: true; initial-value: #1c2e62; }
+@property --veil2 { syntax: "<color>"; inherits: true; initial-value: #1c2e62; }
+@property --page { syntax: "<color>"; inherits: true; initial-value: #edf1fb; }
+:root { --bar: #1e3168; --on-bar: #fff; --panel: #263c78; --veil: rgb(28 46 98 / .76); --veil2: rgb(28 46 98 / .84); --page: #edf1fb; --mist: #dfe7f8; --night: #1a2a5c; --muted: #d5def5; --warn: var(--sun);
+  transition: --bar 4s ease-in-out, --on-bar 4s ease-in-out, --panel 4s ease-in-out, --veil 4s ease-in-out, --veil2 4s ease-in-out, --page 4s ease-in-out; }
+:root.day { --bar: #ffe6ee; --on-bar: #241447; --panel: #fff5d0; --veil: rgb(255 238 244 / .94); --veil2: rgb(255 249 226 / .92); --page: #fffdf9; --mist: #fff6dc; --night: #2a1560; --muted: #5c4a78; --warn: #a8124c; }
+body { background: var(--page); }
+.top, .cats { background: var(--bar); color: var(--on-bar); }
+.day .brand img { border-color: var(--sun); }
+.cats a:hover { border-color: currentColor; }
+.cats .on { color: #241447; }
+.trad, .sul-band { background: var(--panel); color: var(--on-bar); }
+.trad h2 + .under { color: var(--muted); }
+.order { background: linear-gradient(var(--veil), var(--veil)), url(tradition/roofs.jpg) center / cover var(--bar); color: var(--on-bar); }
+.day .order .chips input:checked + span { border-color: var(--violet); }
+.day .order .chips input:focus-visible + span { outline-color: var(--night); }
+.hero.quiz, .foot { background: linear-gradient(var(--veil2), var(--veil2)), url(tradition/irworo.jpg) center / cover var(--bar); color: var(--on-bar); }
+.links a { color: var(--muted); }
+.day .foot .btn.line { background: rgb(255 255 255 / .9); border-color: var(--night); color: var(--night); }
+.day .foot .btn.line:hover { background: var(--night); color: #fff; }
+.day .foot .btn:not(.line):hover { border-color: var(--night); }
+.hero.sul, .hero.sul:not(.quiz) { background: linear-gradient(var(--veil2), var(--veil2)), url(tradition/roofs.jpg) top center / cover var(--bar); }
+.hero.quiz .lead { margin-inline: auto; }
+.adult { color: var(--warn); }
+.sul-group small { border-color: currentColor; }
+.photo-note { text-shadow: none; }
+.hero .btn.line, .foot .btn.line, .regions button { background: rgb(28 46 98 / .6); }
+.day .regions button:not([aria-pressed=true]) { background: rgb(255 255 255 / .9); border-color: var(--night); color: var(--night); }
+.day .regions button:not([aria-pressed=true]):hover { background: var(--night); color: #fff; }
+.day .regions [aria-pressed=true] { border-color: var(--night); }
+.regions [aria-pressed=true] { background: var(--sun); }
+.frame { background: var(--panel); }
+#age::backdrop { background: rgb(28 46 98 / .7); }
+.craft { --c: rgb(20 32 72 / .84); background: linear-gradient(var(--c), var(--c)), url(tradition/onggi.jpg) center 60% / cover var(--bar); }
+.day .craft { --c: rgb(255 249 236 / .93); color: #3a2414; }
+.day .craft h2 { color: #96430f; }
+.day .craft-kind { border-color: #c8712c; }
+.day .craft-box p { color: #66482f; }
+@supports not (transition: --bar 1s) { .top, .cats, .trad, .sul-band, body { transition: background-color 4s ease-in-out; } }
