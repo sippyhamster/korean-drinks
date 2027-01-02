@@ -4,7 +4,11 @@
     "published": "2027-01-02T09:31:54Z",
     "drink": "yujacha",
     "title": {
-      "en": "Korea DRINKS this Jam?! Meet Yuja-cha (유자차) 🍊"
+      "en": "Korea drinks this jam?! Meet yuja-cha",
+      "ko": "한국은 이 잼을 마신다고?! 유자차를 만나 보세요",
+      "ja": "韓国ではこのジャムを飲む？！ユジャ茶",
+      "zh": "韩国人把这种果酱拿来喝？！认识柚子茶",
+      "zht": "韓國人把這種果醬拿來喝？！認識柚子茶"
     }
   },
   {
@@ -12,7 +16,11 @@
     "published": "2027-01-02T09:26:23Z",
     "drink": "sujeonggwa",
     "title": {
-      "en": "One of these sujeonggwa flavors is fake... or is it? 🤎 Pear, yuja or lotus: which would yo"
+      "en": "1 of these sujeonggwa flavors is fake?! Pear, yuja or lotus?",
+      "ko": "이 중 하나는 가짜?! 배, 유자, 연꽃 수정과",
+      "ja": "この中に偽物がひとつ？！梨、ゆず、蓮のスジョングァ",
+      "zh": "其中一个是假的？！梨、柚子、莲花味水正果",
+      "zht": "其中一個是假的？！梨、柚子、蓮花味水正果"
     }
   },
   {
