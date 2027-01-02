@@ -441,8 +441,7 @@ html:lang(zh-Hant) .cats a { font-weight: 700; }
 
 /* 술 코너 */
 .hero.sul, .hero.sul:not(.quiz) { background: linear-gradient(rgb(42 21 96 / .84), rgb(42 21 96 / .9)), url(tradition/roofs.jpg) top center / cover var(--night); }
-.hero .sul-top { display: block; padding-block: 3.2rem 1rem; }
-.sul-top h1 { font-size: clamp(2.6rem, 1.4rem + 4vw, 4.2rem); }
+.sul-top h1 { font-size: clamp(2.5rem, 1.5rem + 2.9vw, 3.9rem); }
 .sul-top .lead { margin: 1rem 0 .8rem; max-width: 40em; }
 .sul-top .adult { margin: 0; }
 .hero .sul-group { display: block; padding-block: 2rem 2.4rem; }

@@ -23,6 +23,7 @@ COUNTER = (f'\n<script data-goatcounter="https://{SITE["goatcounter"]}.goatcount
            if SITE.get("goatcounter") else "")
 VIDEOS = sorted(load("data/videos.json"), key=lambda v: v["published"], reverse=True)
 INTRO = load("data/intro.json")
+SUL_INTRO = load("data/sul_intro.json")  # 술 첫 화면 소개 영상
 QUIZZES = [load("data/quiz-sujeonggwa.json"), load("data/quiz-omija.json"), load("data/quiz.json")]  # 맨 앞이 홈 화면 띠에 나오는 최신 퀴즈
 SIGNUP = load("data/signup.json")
 TRAD = load("data/tradition.json")  # 전통 배경과 전통 사진 칸
@@ -129,7 +130,7 @@ COUNT = {"h": {"en": "Visitor count", "ko": "방문자 수 세기", "ja": "訪�
          "blur": {"en": "In some countries the brand names on liquor photos are blurred.", "ko": "어떤 나라에서는 술 사진의 상표를 흐리게 보여 줘요.", "ja": "一部の国では、お酒の写真の商品名をぼかして表示します。", "zh": "在部分国家，酒类照片上的品牌名会做模糊处理。", "zht": "在部分國家，酒類照片上的品牌名會做模糊處理。"},
          "p": {"en": "Visits are counted with GoatCounter. It uses no cookies and does not store who you are.", "ko": "방문자 수는 GoatCounter로 세요. 쿠키를 쓰지 않고, 누구인지 저장하지 않아요.",
                "ja": "訪問数はGoatCounterで数えています。Cookieは使わず、だれが見たかは保存しません。", "zh": "访问次数由 GoatCounter 统计。它不使用 Cookie，也不保存你的身份。", "zht": "造訪次數由 GoatCounter 統計。它不使用 Cookie，也不儲存你的身分。"}}
-for o_ in (UI, TRAD, QUIZZES, DRINKS, VIDEOS, SUL, SUL_UI, CRAFT, COUNT):
+for o_ in (UI, TRAD, QUIZZES, DRINKS, VIDEOS, SUL, SUL_UI, SUL_INTRO, CRAFT, COUNT):
     fill(o_)
 for o_ in (SIGNUP, PLACES):  # 안 보이는 칸이 섞여 있어 빠진 번역을 세지 않음
     fill(o_, False)
@@ -369,6 +370,15 @@ def compare(drinks, lang):
             f'<tbody>{rows}</tbody></table>')
 
 
+def intro_video(lang, v, label):
+    """첫 화면 소개 영상. 움직임은 assets/site.js 4)"""
+    up = "" if lang == "en" else "../"
+    return f'''<div class="intro">
+      <video id="intro" src="{up}{v["file"]}" poster="{up}{v["poster"]}" width="1280" height="720" muted loop playsinline controls preload="metadata" aria-label="{e(label)}"></video>
+      <button class="btn small" type="button" id="intro-sound" hidden>{UI[lang]["sound"]}</button>
+    </div>'''
+
+
 def sul_home(lang):
     """술 코너. 술은 data/sul/, 문구는 data/sul_ui.json"""
     s = {k: v[lang] for k, v in SUL_UI.items() if lang in v}
@@ -386,8 +396,11 @@ def sul_home(lang):
     clips = f'<section class="block wrap"><div class="head"><h2>{UI[lang]["latest"]}</h2></div><ul class="shorts">{vids}</ul></section>' if vids else ""
     tips = "".join(f"<section><h3>{e(h)}</h3><p>{e(p)}</p></section>" for h, p in s["man"])
     body = f'''<section class="hero sul">
-  <div class="wrap sul-top"><h1><span class="stick">{e(s["h1a"])}</span> <span class="stick sun">{e(s["h1b"])}</span></h1>
-  <p class="lead">{e(s["lead"])}</p><p class="adult">{UI[lang]["adult"]}</p></div>
+  <div class="wrap top-row">
+    {intro_video(lang, SUL_INTRO, SUL_INTRO["label"][lang])}
+    <div class="hero-copy sul-top"><h1><span class="stick">{e(s["h1a"])}</span> <span class="stick sun">{e(s["h1b"])}</span></h1>
+    <p class="lead">{e(s["lead"])}</p><p class="adult">{UI[lang]["adult"]}</p></div>
+  </div>
   {pick}{groups}
 </section>
 {clips}<section class="block wrap"><div class="head"><h2>{e(s["side"])}</h2></div>{compare(SUL, lang)}<p class="more"><button class="btn dark" type="button" id="more" hidden>{e(s["more"].replace("{n}", str(len(SUL))))}</button></p></section>
@@ -414,10 +427,7 @@ def home(lang):
     body = f'''{quiz_band(lang, QUIZZES[0])}
 <section class="hero">
   <div class="wrap top-row">
-    <div class="intro">
-      <video id="intro" src="{up}{INTRO["file"]}" poster="{up}{INTRO["poster"]}" width="1280" height="720" muted loop playsinline controls preload="metadata" aria-label="{e(u["intro"])}"></video>
-      <button class="btn small" type="button" id="intro-sound" hidden>{u["sound"]}</button>
-    </div>
+    {intro_video(lang, INTRO, u["intro"])}
     <div class="hero-copy">
       <h1><span class="stick">{u["h1a"]}</span> <span class="stick sun">{u["h1b"]}</span></h1>
       <p class="lead">{u["lead"]}</p>
@@ -635,6 +645,10 @@ def credits(lang):
     others = "".join(f'<li><b>{e(p["name"][lang] if "name" in p else names[k])}</b>: {link(p["page"], p["author"])}, {link(p["license_url"], p["license"])}</li>' for k, p in INTRO["other_photos"].items())
     intro = (f'<h2>{u["intro_h"]}</h2><p>{u["intro_p"]}</p><ul class="plain">{others}<li><b>{u["music"]}</b>: {e(INTRO["music"])}</li></ul>'
              f'<p>{u["intro_lic"].format(link(INTRO["license_url"], INTRO["license"]))}</p>')
+    sul_names = {d["id"]: d["name"][lang] for d in SUL}
+    intro += f'<h2>{e(SUL_INTRO["credits_h"][lang])}</h2><p>{e(SUL_INTRO["credits_p"][lang])}</p><ul class="plain">' + "".join(
+        f'<li><b>{e(p["name"][lang] if "name" in p else sul_names[p["id"]])}</b>: {link(p["page"], p["author"])}, {link(p["license_url"], p["license"])}</li>' for p in SUL_INTRO["photos"]) + (
+        f'<li><b>{u["music"]}</b>: {e(SUL_INTRO["music"])}</li></ul><p>{u["intro_lic"].format(link(SUL_INTRO["license_url"], SUL_INTRO["license"]))}</p>')
     trad = f'<h2>{e(TRAD["ui"][lang]["credits"])}</h2><ul class="plain">' + "".join(
         f'<li><b>{e(c["name"][lang])}</b>: {link(c["photo"]["page"], c["photo"]["author"])}, {link(c["photo"]["license_url"], c["photo"]["license"])}</li>'
         for c in TRAD["cards"] + TRAD["backgrounds"]) + "</ul>"

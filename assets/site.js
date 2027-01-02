@@ -120,6 +120,7 @@ if (age) {
       ok = true;
       try { localStorage.setItem(key, "yes"); } catch {}
       age.close();
+      if (intro) intro.currentTime = 0; // 안내 창 뒤에서 먼저 지나간 부분이 없게 처음부터
     });
     age.showModal();
   }

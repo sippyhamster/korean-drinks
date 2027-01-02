@@ -1,0 +1,182 @@
+{
+  "설명": "술 첫 화면 소개 영상(61초)과 그 안에 쓴 사진의 출처. 음악은 음료 소개 영상과 같음",
+  "file": "assets/sul-intro.mp4",
+  "poster": "assets/sul-intro.jpg",
+  "label": {
+    "en": "Liquor of Korea, a one-minute tour",
+    "ko": "1분 만에 보는 한국의 술",
+    "ja": "1分で見る韓国のお酒",
+    "zh": "一分钟看韩国酒",
+    "zht": "一分鐘看韓國酒"
+  },
+  "credits_h": {
+    "en": "Video in the liquor corner",
+    "ko": "술 코너 소개 영상",
+    "ja": "お酒コーナーの紹介動画",
+    "zh": "酒类专区的介绍视频",
+    "zht": "酒類專區的介紹影片"
+  },
+  "credits_p": {
+    "en": "These photos were cropped and colour-adjusted. Some were mirrored or widened, and the writing on bottles was removed.",
+    "ko": "사진을 잘라 내고 색을 보정했어요. 일부는 좌우를 바꾸거나 배경을 넓혔고, 병에 적힌 글씨는 지웠어요.",
+    "ja": "写真を切り抜き、色を調整しました。一部は左右を反転したり背景を広げたりし、びんの文字は消しています。",
+    "zh": "照片经过裁剪和调色。部分照片左右翻转或扩展了背景，瓶身上的文字已去除。",
+    "zht": "照片經過裁剪和調色。部分照片左右翻轉或擴展了背景，瓶身上的文字已去除。"
+  },
+  "photos": [
+    {
+      "id": "makgeolli",
+      "page": "https://commons.wikimedia.org/wiki/File:Makgeolli.png",
+      "author": "EBS",
+      "license": "KOGL Type 1",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do"
+    },
+    {
+      "id": "dongdongju",
+      "page": "https://commons.wikimedia.org/wiki/File:Korean_drink-Dongdongju-02.jpg",
+      "author": "Timber Tank",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "name": {
+        "en": "Nuruk, the starter",
+        "ko": "누룩",
+        "ja": "ヌルク（麹）",
+        "zh": "酒曲",
+        "zht": "酒麴"
+      },
+      "page": "https://commons.wikimedia.org/wiki/File:Geumjeongsanseong_Makgeolli_03.jpg",
+      "author": "Republic of Korea (KOCIS)",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "name": {
+        "en": "Mixed by hand",
+        "ko": "손으로 버무리기",
+        "ja": "手でまぜる",
+        "zh": "用手拌匀",
+        "zht": "用手拌勻"
+      },
+      "page": "https://commons.wikimedia.org/wiki/File:Chungju_Cheongmyeongju_01_%2822175614893%29.jpg",
+      "author": "Republic of Korea (KOCIS)",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "geumjeong-makgeolli",
+      "page": "https://commons.wikimedia.org/wiki/File:Geumjeongsanseong_Makgeolli_10.jpg",
+      "author": "Republic of Korea (KOCIS)",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "gyodong-beopju",
+      "page": "https://commons.wikimedia.org/wiki/File:36911_%EA%B5%90%EB%8F%99%EB%B2%95%EC%A3%BC_%EA%B5%AD%EA%B0%80%EB%AC%B4%ED%98%95_%EA%B2%BD%EC%A3%BC%EA%B5%90%EB%8F%99%EB%B2%95%EC%A3%BC_1997_%EA%B2%BD%EB%B6%81_%EA%B2%BD%EC%A3%BC.jpg",
+      "author": "Cultural Heritage Administration of Korea",
+      "license": "KOGL Type 1",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do"
+    },
+    {
+      "id": "dugyeonju",
+      "page": "https://commons.wikimedia.org/wiki/File:36675_%EB%8D%A7%EC%88%A0%EA%B3%BC_%EC%A7%84%EB%8B%AC%EB%9E%98%EB%A5%BC_%ED%95%9C%EC%BC%9C%EC%94%A9_%EB%8B%B4%EA%B8%B0_%EA%B5%AD%EA%B0%80%EB%AC%B4%ED%98%95_%EB%A9%B4%EC%B2%9C%EB%91%90%EA%B2%AC%EC%A3%BC_2009_%EC%B6%A9%EB%82%A8_%EB%8B%B9%EC%A7%84.jpg",
+      "author": "Cultural Heritage Administration of Korea",
+      "license": "KOGL Type 1",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do"
+    },
+    {
+      "id": "cheongmyeongju",
+      "page": "https://commons.wikimedia.org/wiki/File:Chungju_Cheongmyeongju_07_%2822796749035%29.jpg",
+      "author": "Republic of Korea (KOCIS)",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "omegisul",
+      "page": "https://commons.wikimedia.org/wiki/File:Jeju_Island_20141129_18_%2815741303180%29.jpg",
+      "author": "Republic of Korea (KOCIS)",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "gugijaju",
+      "page": "https://commons.wikimedia.org/wiki/File:Lycium_barbarum_%28goji_berry%2C_Chinese_wolfberry%29%2C_fruit_%28SaatPilot%29.jpg",
+      "author": "Steffen Bauer SaatPilot",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "ihwaju",
+      "page": "https://commons.wikimedia.org/wiki/File:Pear_blossoms_in_Mostar%2C_Bosnia_and_Herzegovina_%282026%29-bs.jpg",
+      "author": "Minja Klarić",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "name": {
+        "en": "The clay still",
+        "ko": "소줏고리",
+        "ja": "陶器の蒸留器",
+        "zh": "陶制蒸馏器",
+        "zht": "陶製蒸餾器"
+      },
+      "page": "https://commons.wikimedia.org/wiki/File:Munbaeju_Korean_Traditional_Liquor_02.jpg",
+      "author": "Republic of Korea (KOCIS)",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "andong-soju",
+      "page": "https://commons.wikimedia.org/wiki/File:Korean_distilled_liquor-Andong_soju-01.jpg",
+      "author": "Matt and Nayoung Wilson",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": "munbaeju",
+      "page": "https://commons.wikimedia.org/wiki/File:Munbaeju_Korean_Traditional_Liquor_10.jpg",
+      "author": "Republic of Korea (KOCIS)",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "igangju",
+      "page": "https://commons.wikimedia.org/wiki/File:Leegangju_Korean_Traditional_Liquor_10.jpg",
+      "author": "Republic of Korea (KOCIS)",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "gamhongno",
+      "page": "https://commons.wikimedia.org/wiki/File:Gamhongno_Korean_Traditional_Liquor_03.jpg",
+      "author": "Republic of Korea (KOCIS)",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "bokbunjaju",
+      "page": "https://commons.wikimedia.org/wiki/File:Bokbunjaju.jpg",
+      "author": "pepelady",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "maesilju",
+      "page": "https://commons.wikimedia.org/wiki/File:Maesilju_%28plum_liquor%29.jpg",
+      "author": "국립국어원 (National Institute of Korean Language)",
+      "license": "CC BY-SA 2.0 KR",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/"
+    },
+    {
+      "id": "insamju",
+      "page": "https://commons.wikimedia.org/wiki/File:Korea_Wild_Ginseng_Liquor_04_%2816615045126%29.jpg",
+      "author": "Republic of Korea (KOCIS)",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  ],
+  "music": "Poor But Happy, HoliznaCC0 (CC0)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+}
