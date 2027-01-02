@@ -524,6 +524,7 @@ def quiz_page(lang, quiz):
     pic = lambda n: f'{up}assets/{n if n.startswith("quiz/") else "photos/" + n}.jpg'
     data = {"ui": {k: q[k] for k in ("of", "yes", "no", "ans", "next", "end", "score", "ranks", "shared", "share_text")},
             "url": f"{SITE_URL}/{folder}{quiz["page"]}" if SITE_URL else "",
+            "sippy": {k: [f"{up}assets/quiz/sippy-{k}{s}.webp" for s in ("", "-still")] for k in ("cry", "yay")},  # 틀렸을 때, 맞혔을 때
             "questions": [{"photo": pic(x["photo"]), "ok": x["ok"], "q": x["q"][lang], "a": [a[lang] for a in x["a"]]} for x in quiz["questions"]]}
     blob = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
     link = lambda href, text: f'<a href="{e(href)}" target="_blank" rel="noopener">{e(text)}</a>' if href else e(text)
@@ -717,7 +718,7 @@ def fresh(text):
     def tag(m):
         with open(os.path.join(ROOT, m.group(1)), "rb") as f:
             return f"{m.group(1)}?v={hashlib.md5(f.read()).hexdigest()[:8]}"
-    return re.sub(r"(assets/[\w./-]+\.(?:jpg|png|css|js|mp4))", tag, text)
+    return re.sub(r"(assets/[\w./-]+\.(?:jpg|png|webp|css|js|mp4))", tag, text)
 
 
 def main():
