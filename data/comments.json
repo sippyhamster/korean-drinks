@@ -78,11 +78,11 @@
       "zht": "傳送失敗，請檢查網路後再試一次。"
     },
     "note": {
-      "en": "No sign-up needed. Comments go to us through Google Forms and appear after we read them. Please leave out phone numbers, emails and real names.",
-      "ko": "가입하지 않아도 돼요. 댓글은 구글 설문지로 저희에게 오고, 읽어 본 뒤에 보여요. 전화번호, 이메일, 실명은 적지 마세요.",
-      "ja": "登録はいりません。コメントはGoogleフォームで届き、確認後に表示されます。電話番号、メールアドレス、本名は書かないでください。",
-      "zh": "无需注册。留言会通过 Google 表单发给我们，看过后才会显示。请不要填写电话、邮箱和真实姓名。",
-      "zht": "不需註冊。留言會透過 Google 表單傳給我們，看過後才會顯示。請不要填寫電話、電子郵件和真實姓名。"
+      "en": "No sign-up needed. Comments go to us through Google Forms and appear after we read them. Please leave out phone numbers, emails and real names. Replies are written with the help of AI.",
+      "ko": "가입하지 않아도 돼요. 댓글은 구글 설문지로 저희에게 오고, 읽어 본 뒤에 보여요. 전화번호, 이메일, 실명은 적지 마세요. 답글은 AI의 도움을 받아 써요.",
+      "ja": "登録はいりません。コメントはGoogleフォームで届き、確認後に表示されます。電話番号、メールアドレス、本名は書かないでください。返信はAIの助けを借りて書いています。",
+      "zh": "无需注册。留言会通过 Google 表单发给我们，看过后才会显示。请不要填写电话、邮箱和真实姓名。回复由 AI 协助撰写。",
+      "zht": "不需註冊。留言會透過 Google 表單傳給我們，看過後才會顯示。請不要填寫電話、電子郵件和真實姓名。回覆由 AI 協助撰寫。"
     },
     "empty": {
       "en": "No comments yet. Be the first!",
@@ -120,5 +120,8 @@
       "zht": "下面還有影片裡沒有的酒，來逛逛吧！有好奇的就留言告訴我們。"
     }
   },
-  "list": []
+  "list": [],
+  "skip": [
+    "ACYDBNi5EgEuBrtJb932XrBNPXNhO_8MH5WDU__pRCvpiHusMZBfoY8OGZ9HR6sEiooCk_4"
+  ]
 }
