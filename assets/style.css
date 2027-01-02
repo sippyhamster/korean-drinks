@@ -381,8 +381,19 @@ html:lang(zh-Hant) :is(.quiz-band, .q-why b, .q-big) { font-weight: 700; }
 /* 한국 전통 배경: 경회루(첫 화면), 조각보(띠), 북촌 한옥 지붕(주문), 일월오봉도(맨 아래와 퀴즈) */
 /* 첫 화면 경회루 사진 8장: 계절(3·6·9·12월에 바뀜) × 낮(6:00~17:59)·밤(18:00~5:59), 방문자 시계 기준.
    html 의 data-sky 로 고르고, 고른 사진만 내려받음. --at 은 휴대폰에서 경회루가 가운데 오게 하는 자리 */
-:root { --palace: url(tradition/palace-autumn-night.jpg); --at: 53%; --shade: rgb(42 21 96 / .5), rgb(42 21 96 / .42) 45%, var(--night); }
-:root.day { --shade: rgb(42 21 96 / .03), rgb(42 21 96 / .08) 45%, rgb(42 21 96 / .42) 74%, var(--night); }
+:root { --palace: url(tradition/palace-autumn-night.jpg); --at: 53%; --on: #fff; --soft-on: #ffe3f3; --halo: var(--g);
+  --shade: rgb(var(--g) / .3), rgb(var(--g) / .24) 45%, rgb(var(--g) / .5) 74%, rgb(var(--g)); }
+:root.day { --on: #241447; --soft-on: #7a2cc8; --halo: 255 255 255;
+  --shade: rgb(var(--g) / 0), rgb(var(--g) / .06) 45%, rgb(var(--g) / .5) 74%, rgb(var(--g)); }
+/* 사진 아래로 이어지는 바탕(--g)과 가운데 은은한 빛(--g2). 낮은 밝게, 밤은 너무 까맣지 않게 */
+:root, :root[data-sky="autumn-night"] { --g: 66 46 92; --g2: 112 74 118; }
+:root[data-sky="spring-day"] { --g: 253 232 240; --g2: 255 247 250; }
+:root[data-sky="summer-day"] { --g: 222 241 226; --g2: 245 252 240; }
+:root[data-sky="autumn-day"] { --g: 255 236 209; --g2: 255 249 237; }
+:root[data-sky="winter-day"] { --g: 214 229 245; --g2: 240 247 254; }
+:root[data-sky="spring-night"] { --g: 50 47 104; --g2: 92 78 152; }
+:root[data-sky="summer-night"] { --g: 34 64 100; --g2: 54 98 132; }
+:root[data-sky="winter-night"] { --g: 50 72 128; --g2: 82 108 172; }
 :root[data-sky="spring-day"] { --palace: url(tradition/palace-spring-day.jpg); --at: 59%; }
 :root[data-sky="spring-night"] { --palace: url(tradition/palace-spring-night.jpg); --at: 80%; }
 :root[data-sky="summer-day"] { --palace: url(tradition/palace-summer-day.jpg); --at: 71%; }
@@ -391,10 +402,6 @@ html:lang(zh-Hant) :is(.quiz-band, .q-why b, .q-big) { font-weight: 700; }
 :root[data-sky="autumn-night"] { --palace: url(tradition/palace-autumn-night.jpg); --at: 53%; }
 :root[data-sky="winter-day"] { --palace: url(tradition/palace-winter-day.jpg); --at: 73%; }
 :root[data-sky="winter-night"] { --palace: url(tradition/palace-winter-night.jpg); --at: 27%; }
-:root[data-sky="spring-night"] { --shade: rgb(42 21 96 / .22), rgb(42 21 96 / .2) 45%, rgb(42 21 96 / .42) 74%, var(--night); }
-:root[data-sky="winter-night"] { --shade: rgb(42 21 96 / .1), rgb(42 21 96 / .06) 45%, rgb(42 21 96 / .36) 74%, var(--night); }
-:root[data-sky="summer-night"] { --shade: rgb(42 21 96 / .38), rgb(42 21 96 / .32) 45%, rgb(42 21 96 / .5) 74%, var(--night); }
-:root[data-sky="winter-day"] { --shade: rgb(42 21 96 / .03), rgb(42 21 96 / .1) 45%, rgb(42 21 96 / .58) 74%, var(--night); }
 /* 바뀌는 순간: 옛 사진(.sky)을 위에 얹어 두고 천천히 지움. .drift 는 꽃잎·반딧불·낙엽·눈 */
 .hero { position: relative; isolation: isolate; }
 .sky, .drift { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
@@ -403,15 +410,22 @@ html:lang(zh-Hant) :is(.quiz-band, .q-why b, .q-big) { font-weight: 700; }
 .hero:not(.quiz) { background:
   linear-gradient(var(--shade)) top / 100% calc(var(--sky) + 2px) no-repeat,
   var(--palace) 50% 0 / auto var(--sky) no-repeat,
-  radial-gradient(closest-side, var(--violet), transparent) 100% var(--sky) / 92% calc(100% - var(--sky)) no-repeat var(--night); --sky: 660px; }
+  radial-gradient(closest-side, rgb(var(--g2)), rgb(var(--g2) / 0)) 50% var(--sky) / 100% calc(100% - var(--sky)) no-repeat rgb(var(--g)); --sky: 660px; }
 @media (min-width: 1373px) { .hero:not(.quiz) { --sky: 48.1vw; } }
 .hero.quiz, .foot { background: linear-gradient(rgb(42 21 96 / .8), rgb(42 21 96 / .8)), url(tradition/irworo.jpg) center / cover var(--night); }
 .hero-copy .lead { text-shadow: 0 1px 10px var(--night), 0 0 3px var(--night); }
 .hero .btn.line, .foot .btn.line { background: rgb(42 21 96 / .55); }
-.hero:not(.sul):not(.quiz) > .top-row .hero-copy .lead { width: fit-content; padding: .7rem 1rem; border-radius: 16px; background: rgb(42 21 96 / .3); }
-.day .hero:not(.sul):not(.quiz) > .top-row .hero-copy .lead, [data-sky="spring-night"] .hero:not(.sul):not(.quiz) > .top-row .hero-copy .lead { background: rgb(42 21 96 / .68); }
-.day .hero:not(.sul) :is(.btn.line, .intro-note a, .intro-note button) { background: rgb(42 21 96 / .82); }
-.day .hero:not(.sul) :is(.lead, .intro-note, .place) { text-shadow: 0 0 2px var(--night), 0 0 6px var(--night), 0 1px 14px var(--night), 0 0 22px var(--night); }
+.hero:not(.sul):not(.quiz) { color: var(--on); transition: color 4s ease-in-out; }
+.hero:not(.sul):not(.quiz) .lead { width: fit-content; padding: .7rem 1rem; border-radius: 16px; background: rgb(var(--g) / .62); text-shadow: none; }
+.hero:not(.sul):not(.quiz) .later-h { color: var(--soft-on); }
+.hero:not(.sul):not(.quiz) :is(.intro-note, .place) { text-shadow: 0 0 3px rgb(var(--halo)), 0 0 8px rgb(var(--halo)), 0 0 16px rgb(var(--halo) / .9); }
+.hero:not(.sul):not(.quiz) :is(.circles, .later) img { box-shadow: 0 6px 18px rgb(36 20 71 / .2); }
+.day .hero:not(.sul):not(.quiz) .lead { background: rgb(255 255 255 / .82); }
+.day .hero:not(.sul):not(.quiz) .intro-note span { padding: .35rem 1rem; border-radius: 14px; background: rgb(255 255 255 / .8); text-shadow: none; }
+.day .hero:not(.sul):not(.quiz) :is(.btn.line, .intro-note a) { background: rgb(255 255 255 / .9); border-color: var(--night); color: var(--night); }
+.day .hero:not(.sul):not(.quiz) :is(.btn.line, .intro-note a):hover { background: var(--night); color: #fff; }
+.day .hero:not(.sul):not(.quiz) .btn:not(.line):hover { border-color: var(--night); }
+.day .hero:not(.sul):not(.quiz) .place { font-weight: 600; }
 .hero .btn.line:hover, .foot .btn.line:hover { background: #fff; }
 .hero .place { display: block; padding-block: 0; text-align: end; font-size: .92rem; text-shadow: 0 1px 8px var(--night), 0 0 3px var(--night); }
 .hero::after, .order::before, .foot::before { content: ""; display: block; height: 44px; background: url(tradition/jogakbo.jpg) center / 88px 44px repeat-x; }
