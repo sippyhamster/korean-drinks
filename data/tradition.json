@@ -179,19 +179,131 @@
   ],
   "backgrounds": [
     {
-      "id": "palace",
+      "id": "palace-spring-day",
       "name": {
-        "en": "Gyeonghoeru Pavilion",
-        "ko": "경회루",
-        "ja": "慶会楼",
-        "zh": "庆会楼",
-        "zht": "慶會樓"
+        "en": "Gyeonghoeru Pavilion, spring day",
+        "ko": "경회루, 봄 낮",
+        "ja": "慶会楼・春の昼",
+        "zh": "庆会楼，春日白天",
+        "zht": "慶會樓，春日白天"
+      },
+      "photo": {
+        "page": "https://commons.wikimedia.org/wiki/File:%EA%B2%BD%EB%B3%B5%EA%B6%81_%EA%B2%BD%ED%9A%8C%EB%A3%A8_(2020).jpg",
+        "author": "Cultural Heritage Administration (문화재청)",
+        "license": "KOGL Type 1",
+        "license_url": "https://www.kogl.or.kr/info/licenseType1.do"
+      }
+    },
+    {
+      "id": "palace-spring-night",
+      "name": {
+        "en": "Gyeonghoeru Pavilion, spring night",
+        "ko": "경회루, 봄밤",
+        "ja": "慶会楼・春の夜",
+        "zh": "庆会楼，春夜",
+        "zht": "慶會樓，春夜"
+      },
+      "photo": {
+        "page": "https://commons.wikimedia.org/wiki/File:%EA%B2%BD%EB%B3%B5%EA%B6%811.jpg",
+        "author": "Kyklyj",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    {
+      "id": "palace-summer-day",
+      "name": {
+        "en": "Gyeonghoeru Pavilion, summer day",
+        "ko": "경회루, 여름 낮",
+        "ja": "慶会楼・夏の昼",
+        "zh": "庆会楼，夏日白天",
+        "zht": "慶會樓，夏日白天"
+      },
+      "photo": {
+        "page": "https://commons.wikimedia.org/wiki/File:Gyeonghoeru,_Gyeongbokgung.jpg",
+        "author": "Tristan Surtel",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    {
+      "id": "palace-summer-night",
+      "name": {
+        "en": "Gyeonghoeru Pavilion, summer night",
+        "ko": "경회루, 여름밤",
+        "ja": "慶会楼・夏の夜",
+        "zh": "庆会楼，夏夜",
+        "zht": "慶會樓，夏夜"
+      },
+      "photo": {
+        "page": "https://commons.wikimedia.org/wiki/File:Gyeongbokgung_at_blue_hour_20170716-1X7A8062.jpg",
+        "author": "Sjmole",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    {
+      "id": "palace-autumn-day",
+      "name": {
+        "en": "Gyeonghoeru Pavilion, autumn day",
+        "ko": "경회루, 가을 낮",
+        "ja": "慶会楼・秋の昼",
+        "zh": "庆会楼，秋日白天",
+        "zht": "慶會樓，秋日白天"
+      },
+      "photo": {
+        "page": "https://commons.wikimedia.org/wiki/File:%EA%B2%BD%EB%B3%B5%EA%B6%81_%EA%B2%BD%ED%9A%8C%EB%A3%A8_2011%EB%85%84_11%EC%9B%94_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C_%EB%AA%85%EC%86%8C_(Seoul_best_attractions)_7.jpg",
+        "author": "Seoul Metropolitan Fire & Disaster Headquarters (서울특별시 소방재난본부)",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    {
+      "id": "palace-autumn-night",
+      "name": {
+        "en": "Gyeonghoeru Pavilion, autumn night",
+        "ko": "경회루, 가을밤",
+        "ja": "慶会楼・秋の夜",
+        "zh": "庆会楼，秋夜",
+        "zht": "慶會樓，秋夜"
       },
       "photo": {
         "page": "https://commons.wikimedia.org/wiki/File:%EA%B2%BD%EB%B3%B5%EA%B6%81_%EA%B2%BD%ED%9A%8C%EB%A3%A8_%EC%95%BC%EA%B2%BD%28%EA%B6%81%EB%8A%A5%EC%9C%A0%EC%A0%81%EB%B3%B8%EB%B6%80%29-min.jpg",
         "author": "Royal Palaces and Tombs Center",
         "license": "KOGL Type 1",
         "license_url": "https://www.kogl.or.kr/info/licenseType1.do"
+      }
+    },
+    {
+      "id": "palace-winter-day",
+      "name": {
+        "en": "Gyeonghoeru Pavilion, winter day",
+        "ko": "경회루, 겨울 낮",
+        "ja": "慶会楼・冬の昼",
+        "zh": "庆会楼，冬日白天",
+        "zht": "慶會樓，冬日白天"
+      },
+      "photo": {
+        "page": "https://commons.wikimedia.org/wiki/File:%EA%B2%BD%ED%9A%8C%EB%A3%A8_%EC%84%A4%EA%B2%BD_(2012-02).jpg",
+        "author": "Cultural Heritage Administration (문화재청)",
+        "license": "KOGL Type 1",
+        "license_url": "https://www.kogl.or.kr/info/licenseType1.do"
+      }
+    },
+    {
+      "id": "palace-winter-night",
+      "name": {
+        "en": "Gyeonghoeru Pavilion, winter night (daytime photo, cropped and recoloured)",
+        "ko": "경회루, 겨울밤 (낮 사진을 자르고 밤 색으로 바꿈)",
+        "ja": "慶会楼・冬の夜（昼の写真を切り抜き、夜の色に加工）",
+        "zh": "庆会楼，冬夜（白天照片，经裁剪并调成夜色）",
+        "zht": "慶會樓，冬夜（白天照片，經裁剪並調成夜色）"
+      },
+      "photo": {
+        "page": "https://commons.wikimedia.org/wiki/File:Korea_Seoul_Snow_11.jpg",
+        "author": "Korea.net / Korean Culture and Information Service (Jeon Han)",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
       }
     },
     {

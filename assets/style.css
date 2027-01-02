@@ -379,14 +379,39 @@ html:lang(zh-Hant) :is(.quiz-band, .q-why b, .q-big) { font-weight: 700; }
 }
 
 /* 한국 전통 배경: 경회루(첫 화면), 조각보(띠), 북촌 한옥 지붕(주문), 일월오봉도(맨 아래와 퀴즈) */
+/* 첫 화면 경회루 사진 8장: 계절(3·6·9·12월에 바뀜) × 낮(6:00~17:59)·밤(18:00~5:59), 방문자 시계 기준.
+   html 의 data-sky 로 고르고, 고른 사진만 내려받음. --at 은 휴대폰에서 경회루가 가운데 오게 하는 자리 */
+:root { --palace: url(tradition/palace-autumn-night.jpg); --at: 53%; --shade: rgb(42 21 96 / .5), rgb(42 21 96 / .42) 45%, var(--night); }
+:root.day { --shade: rgb(42 21 96 / .03), rgb(42 21 96 / .08) 45%, rgb(42 21 96 / .42) 74%, var(--night); }
+:root[data-sky="spring-day"] { --palace: url(tradition/palace-spring-day.jpg); --at: 59%; }
+:root[data-sky="spring-night"] { --palace: url(tradition/palace-spring-night.jpg); --at: 80%; }
+:root[data-sky="summer-day"] { --palace: url(tradition/palace-summer-day.jpg); --at: 71%; }
+:root[data-sky="summer-night"] { --palace: url(tradition/palace-summer-night.jpg); --at: 49%; }
+:root[data-sky="autumn-day"] { --palace: url(tradition/palace-autumn-day.jpg); --at: 26%; }
+:root[data-sky="autumn-night"] { --palace: url(tradition/palace-autumn-night.jpg); --at: 53%; }
+:root[data-sky="winter-day"] { --palace: url(tradition/palace-winter-day.jpg); --at: 73%; }
+:root[data-sky="winter-night"] { --palace: url(tradition/palace-winter-night.jpg); --at: 27%; }
+:root[data-sky="spring-night"] { --shade: rgb(42 21 96 / .22), rgb(42 21 96 / .2) 45%, rgb(42 21 96 / .42) 74%, var(--night); }
+:root[data-sky="winter-night"] { --shade: rgb(42 21 96 / .1), rgb(42 21 96 / .06) 45%, rgb(42 21 96 / .36) 74%, var(--night); }
+:root[data-sky="summer-night"] { --shade: rgb(42 21 96 / .38), rgb(42 21 96 / .32) 45%, rgb(42 21 96 / .5) 74%, var(--night); }
+:root[data-sky="winter-day"] { --shade: rgb(42 21 96 / .03), rgb(42 21 96 / .1) 45%, rgb(42 21 96 / .58) 74%, var(--night); }
+/* 바뀌는 순간: 옛 사진(.sky)을 위에 얹어 두고 천천히 지움. .drift 는 꽃잎·반딧불·낙엽·눈 */
+.hero { position: relative; isolation: isolate; }
+.sky, .drift { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.drift { width: 100%; }
+.hero-copy .lead, .hero .btn.line, .intro-note a { transition: background-color 4s ease-in-out; }
 .hero:not(.quiz) { background:
-  linear-gradient(rgb(42 21 96 / .5), rgb(42 21 96 / .42) 45%, var(--night)) top / 100% calc(var(--sky) + 2px) no-repeat,
-  url(tradition/palace.jpg) 50% 0 / auto var(--sky) no-repeat,
+  linear-gradient(var(--shade)) top / 100% calc(var(--sky) + 2px) no-repeat,
+  var(--palace) 50% 0 / auto var(--sky) no-repeat,
   radial-gradient(closest-side, var(--violet), transparent) 100% var(--sky) / 92% calc(100% - var(--sky)) no-repeat var(--night); --sky: 660px; }
 @media (min-width: 1373px) { .hero:not(.quiz) { --sky: 48.1vw; } }
 .hero.quiz, .foot { background: linear-gradient(rgb(42 21 96 / .8), rgb(42 21 96 / .8)), url(tradition/irworo.jpg) center / cover var(--night); }
 .hero-copy .lead { text-shadow: 0 1px 10px var(--night), 0 0 3px var(--night); }
 .hero .btn.line, .foot .btn.line { background: rgb(42 21 96 / .55); }
+.hero:not(.sul):not(.quiz) > .top-row .hero-copy .lead { width: fit-content; padding: .7rem 1rem; border-radius: 16px; background: rgb(42 21 96 / .3); }
+.day .hero:not(.sul):not(.quiz) > .top-row .hero-copy .lead, [data-sky="spring-night"] .hero:not(.sul):not(.quiz) > .top-row .hero-copy .lead { background: rgb(42 21 96 / .68); }
+.day .hero:not(.sul) :is(.btn.line, .intro-note a, .intro-note button) { background: rgb(42 21 96 / .82); }
+.day .hero:not(.sul) :is(.lead, .intro-note, .place) { text-shadow: 0 0 2px var(--night), 0 0 6px var(--night), 0 1px 14px var(--night), 0 0 22px var(--night); }
 .hero .btn.line:hover, .foot .btn.line:hover { background: #fff; }
 .hero .place { display: block; padding-block: 0; text-align: end; font-size: .92rem; text-shadow: 0 1px 8px var(--night), 0 0 3px var(--night); }
 .hero::after, .order::before, .foot::before { content: ""; display: block; height: 44px; background: url(tradition/jogakbo.jpg) center / 88px 44px repeat-x; }
@@ -417,7 +442,7 @@ html:lang(zh-Hant) .trad h3 { font-weight: 700; }
 @media (max-width: 900px) { .trad ul { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 641px) and (max-width: 960px) { .hero:not(.quiz) { --sky: calc(56vw + 540px); } }
 @media (max-width: 640px) {
-  .hero:not(.quiz) { --sky: 620px; background-position: top, 53% 0, 50% var(--sky); }
+  .hero:not(.quiz) { --sky: 620px; background-position: top, var(--at) 0, 50% var(--sky); }
   .hero::after, .order::before, .foot::before { height: 32px; background-size: 64px 32px; }
   .foot::before { flex: none; width: calc(100% + 2.5rem); }
   .trad { margin-top: 3.6rem; padding-block: 3rem; }

@@ -28,6 +28,10 @@ SUL_INTRO = load("data/sul_intro.json")  # 술 첫 화면 소개 영상
 QUIZZES = [load("data/quiz-sujeonggwa.json"), load("data/quiz-omija.json"), load("data/quiz.json")]  # 맨 앞이 홈 화면 띠에 나오는 최신 퀴즈
 SIGNUP = load("data/signup.json")
 TRAD = load("data/tradition.json")  # 전통 배경과 전통 사진 칸
+# 첫 화면 경회루: 방문자 시계로 계절과 낮(6:00~17:59)·밤(18:00~5:59) 사진을 고름. 화면이 깜빡이지 않게 맨 처음에 정하고,
+# 보고 있는 동안 바뀌는 일은 assets/site.js 10) 이 맡음
+DAY = """<script>function skyKey(t){var d=new Date(t),h=d.getHours();return["winter","spring","summer","autumn"][Math.floor((d.getMonth()+1)%12/3)]+(h>5&&h<18?"-day":"-night")}
+(function(r,k){r.dataset.sky=k;r.classList.toggle("day",k.slice(-3)=="day")})(document.documentElement,skyKey(Date.now()))</script>\n"""
 MOVED = {"subak-hwachae": "hwachae", "nokcha": "index"}  # 없어진 페이지 주소로 오면 새 페이지로 보냄
 KIT = re.sub(r"\D", "", str(os.environ.get("KIT_FORM") or SITE.get("kit_form", "")))  # Kit 폼 번호. 비어 있으면 메일 신청 칸이 안 나옴
 DRINKS = [load(p) for p in sorted(glob.glob(os.path.join(ROOT, "data/drinks/*.json")))]
@@ -247,7 +251,7 @@ def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None, sul
 <html lang="{TAG[lang]}"{" dir=rtl" if lang == "ar" else ""}{" class=look" if look else ""}>
 <head>
 <meta charset="utf-8">
-{zone}<meta name="viewport" content="width=device-width, initial-scale=1">
+{DAY}{zone}<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(meta)}">
 <meta name="theme-color" content="#2a1560">

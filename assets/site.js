@@ -186,3 +186,105 @@ document.querySelectorAll(".comments form").forEach((f) => {
     }
   });
 });
+
+// 10) 첫 화면 경회루: 계절과 낮밤에 맞는 사진. 보고 있는 동안 시간이 되면 새로고침 없이 천천히 넘어감
+(() => {
+  const root = document.documentElement, hero = document.querySelector(".hero:not(.quiz):not(.sul)");
+  if (!hero || typeof skyKey !== "function") return;
+  const calm = matchMedia("(prefers-reduced-motion: reduce)");
+  const ready = {};
+  const load = (key) => ready[key] ||= new Promise((ok) => {
+    const img = new Image();
+    img.onload = () => (img.decode ? img.decode() : Promise.resolve()).then(ok, ok);
+    img.onerror = () => { delete ready[key]; };  // 사진을 못 받으면 옛 사진을 두고 다음에 다시 시도
+    img.src = new URL(`tradition/palace-${key}.jpg`, document.querySelector('script[src*="assets/site.js"]').src);
+  });
+  let busy = false;
+  const change = async (key) => {
+    busy = true;
+    const late = setTimeout(() => { busy = false; }, 15000);
+    await load(key);
+    clearTimeout(late);
+    if (root.dataset.sky !== key) {
+      const old = document.createElement("div"), now = getComputedStyle(hero);
+      old.className = "sky";
+      for (const p of ["Image", "Position", "Size", "Repeat", "Color"]) old.style["background" + p] = now["background" + p];
+      hero.prepend(old);
+      root.dataset.sky = key;
+      root.classList.toggle("day", key.endsWith("day"));
+      if (calm.matches || !old.animate) old.remove();
+      else old.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 4000, easing: "ease-in-out", fill: "forwards" }).onfinish = () => old.remove();
+      drift();
+    }
+    busy = false;
+  };
+  const check = () => {
+    const key = skyKey(Date.now()), next = skyKey(Date.now() + 90000);
+    if (next !== key) load(next);  // 1분 30초 전에 미리 받아 둠
+    if (key !== root.dataset.sky && !busy) change(key);
+  };
+  setInterval(check, 1000);
+  document.addEventListener("visibilitychange", check);
+
+  // 계절 디테일: 봄 꽃잎, 여름 버들잎(낮)과 반딧불(밤), 가을 낙엽, 겨울 눈. 첫 화면에서만
+  const KIND = {
+    spring: { n: 20, size: [5, 9], fall: 26, colors: ["#ffd9e6", "#ffc2d6", "#fff0f5"] },
+    "summer-day": { n: 9, size: [6, 10], fall: 24, colors: ["#8fc95a", "#6fae47", "#b4dc7c"] },
+    "summer-night": { n: 20, size: [1.6, 2.8], fall: -5, colors: ["#e9ff8a"] },
+    autumn: { n: 16, size: [7, 12], fall: 32, colors: ["#ffb52e", "#f08a24", "#d9542b", "#ffd04f"] },
+    winter: { n: 60, size: [1.4, 4], fall: 42, colors: ["#fff"] },
+  };
+  const canvas = document.createElement("canvas"), pen = canvas.getContext("2d");
+  let kind, name, bits = [], w = 0, h = 0, seen = true, last = 0, frame = 0;
+  const any = (a, b) => a + Math.random() * (b - a);
+  const born = (top) => ({ x: any(0, w), y: top ? -14 : any(0, h), r: any(...kind.size), c: kind.colors[Math.floor(any(0, kind.colors.length))], v: any(.7, 1.3), t: any(0, 9), a: any(0, 6.3), s: any(-1, 1) });
+  const size = () => {
+    const box = hero.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2);
+    w = box.width; h = Math.min(box.height, parseFloat(getComputedStyle(hero).backgroundSize.split(",")[1].split(" ").pop()) || 700);
+    canvas.width = w * d; canvas.height = h * d; canvas.style.height = h + "px";
+    pen.setTransform(d, 0, 0, d, 0, 0);
+  };
+  function drift() {
+    if (!canvas.isConnected) return;
+    const key = root.dataset.sky, season = key.split("-")[0];
+    name = KIND[key] ? key : season; kind = KIND[name];
+    size();
+    bits = Array.from({ length: Math.round(kind.n * Math.min(1, .45 + w / 2400)) }, () => born(false));
+  }
+  const draw = (now) => {
+    frame = 0;
+    if (!seen || document.hidden || calm.matches) { pen.clearRect(0, 0, w, h); last = 0; return; }
+    const dt = last ? Math.min((now - last) / 1000, .05) : 0;
+    last = now;
+    pen.clearRect(0, 0, w, h);
+    bits.forEach((b, i) => {
+      b.t += dt; b.a += b.s * dt; b.y += kind.fall * b.v * dt * (name === "winter" ? b.r / 2.4 : 1); b.x += Math.sin(b.t * .8 + i) * 14 * dt + (name === "summer-night" ? 0 : 7 * dt);
+      if (b.y > h + 14 || b.y < -16 || b.x > w + 16) { bits[i] = kind.fall < 0 ? born(false) : born(true); return; }
+      const edge = Math.min(1, (h - b.y) / 140);  // 사진이 끝나는 아래쪽에서 옅어짐
+      pen.save(); pen.translate(b.x, b.y); pen.fillStyle = b.c;
+      if (name === "summer-night") {
+        pen.globalAlpha = Math.max(0, Math.sin(b.t * 1.3 + i)) * Math.max(0, edge); pen.shadowColor = "#d8ff5a"; pen.shadowBlur = 14;
+        pen.beginPath(); pen.arc(0, 0, b.r, 0, 7); pen.fill();
+      } else if (name === "winter") {
+        pen.globalAlpha = .85 * Math.max(0, edge); pen.beginPath(); pen.arc(0, 0, b.r, 0, 7); pen.fill();
+      } else {
+        pen.globalAlpha = .92 * Math.max(0, edge); pen.rotate(b.a); pen.scale(1, .35 + .65 * Math.abs(Math.cos(b.t * 1.4)));
+        const long = name === "spring" ? .62 : name === "autumn" ? .5 : .24;
+        pen.beginPath(); pen.moveTo(-b.r, 0); pen.quadraticCurveTo(0, -b.r * long * 2, b.r, 0); pen.quadraticCurveTo(0, b.r * long * 2, -b.r, 0); pen.fill();
+      }
+      pen.restore();
+    });
+    frame = requestAnimationFrame(draw);
+  };
+  const go = () => { if (!frame) frame = requestAnimationFrame(draw); };
+  if (hero.querySelector(".place")) {
+    canvas.className = "drift"; canvas.setAttribute("aria-hidden", "true");
+    hero.prepend(canvas);
+    drift(); go();
+    new IntersectionObserver(([x]) => { seen = x.isIntersecting; if (seen) go(); }).observe(hero);
+    document.addEventListener("visibilitychange", go);
+    calm.addEventListener("change", go);
+    let wide = innerWidth;
+    addEventListener("resize", () => { if (innerWidth !== wide) { wide = innerWidth; drift(); } });
+  }
+})();
