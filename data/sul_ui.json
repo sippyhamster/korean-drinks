@@ -334,5 +334,33 @@
     "ja": "{n}種類すべて見る",
     "zh": "查看全部{n}种",
     "zht": "檢視全部{n}種"
+  },
+  "look_h": {
+    "en": "These pages are about alcohol. Is that okay?",
+    "ko": "여기부터는 술 이야기예요. 괜찮으신가요?",
+    "ja": "ここからはお酒のページです。よろしいですか？",
+    "zh": "接下来是关于酒的内容，可以吗？",
+    "zht": "接下來是關於酒的內容，可以嗎？"
+  },
+  "look_p": {
+    "en": "Some countries have strict rules about alcohol, and yours may be one of them. These pages are only for looking. We do not sell alcohol, and we are not asking you to drink it. Please go on only if you have reached the legal drinking age where you live and you are comfortable looking.",
+    "ko": "지금 계신 나라는 술에 관한 규정이 엄격할 수 있어요. 이 페이지는 구경만 하는 곳이에요. 술을 팔지 않고, 마시라고 권하지도 않아요. 그 나라에서 술을 마실 수 있는 나이이고, 보셔도 괜찮을 때만 들어와 주세요.",
+    "ja": "お住まいの国では、お酒に関する決まりが厳しいかもしれません。ここは見るだけのページです。お酒の販売はせず、飲むこともすすめていません。その国でお酒を飲める年齢で、ご覧になっても差し支えない方だけお進みください。",
+    "zh": "你所在的国家对酒的规定可能很严格。这些页面仅供浏览，我们不卖酒，也不劝人喝酒。请确认你已达到当地的法定饮酒年龄，并且不介意浏览，再继续。",
+    "zht": "你所在的國家對酒的規定可能很嚴格。這些頁面僅供瀏覽，我們不賣酒，也不勸人喝酒。請確認你已達到當地的法定飲酒年齡，並且不介意瀏覽，再繼續。"
+  },
+  "look_yes": {
+    "en": "Yes, I just want to look",
+    "ko": "네, 구경만 할게요",
+    "ja": "はい、見るだけです",
+    "zh": "可以，只是看看",
+    "zht": "可以，只是看看"
+  },
+  "look_bar": {
+    "en": "Just for looking. We do not sell alcohol or ask anyone to drink it. Please follow the law where you live.",
+    "ko": "구경만 하는 곳이에요. 술을 팔거나 권하지 않아요. 계신 나라의 법을 따라 주세요.",
+    "ja": "見るだけのページです。お酒の販売もおすすめもしていません。お住まいの国の法律を守ってください。",
+    "zh": "仅供浏览。我们不卖酒，也不劝人喝酒。请遵守你所在地的法律。",
+    "zht": "僅供瀏覽。我們不賣酒，也不勸人喝酒。請遵守你所在地的法律。"
   }
 }

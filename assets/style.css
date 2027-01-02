@@ -507,3 +507,9 @@ html:lang(zh-Hant) .craft-line { font-weight: 700; }
 html:lang(hi) body { line-height: 1.75; }
 html:lang(hi) :is(h1, h2, h3, .hero h1) { line-height: 1.38; }
 html:lang(hi) :is(.lead, .short-title, .later span, .facts dd, .compare td, .compare th) { line-height: 1.6; }
+
+/* 구경만 모드: 술 규정이 엄격한 나라에서 술 코너를 볼 때 */
+.look-bar { display: none; margin: 0; padding: .7rem 1.25rem; background: var(--sun); color: var(--ink); text-align: center; font-weight: 600; line-height: 1.45; text-wrap: balance; }
+.look .look-bar { display: block; }
+.look .no-look { display: none !important; }
+.look #age p:not(.actions) { text-align: left; }

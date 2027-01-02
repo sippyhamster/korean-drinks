@@ -106,15 +106,19 @@ if (more) {
 // 6) 술 코너 나이 확인: "네"라고 답하면 이 브라우저에서는 다시 묻지 않음
 const age = document.getElementById("age");
 if (age) {
+  // 술 규정이 엄격한 나라에서는 "구경만" 안내로 바뀌고, 답도 따로 기억함
+  const look = document.documentElement.classList.contains("look"), key = look ? "adult-look" : "adult";
+  if (look) age.querySelectorAll("[data-look]").forEach((x) => { x.textContent = x.dataset.look; });
+  if (look) document.querySelectorAll("[data-look-src]").forEach((x) => { x.src = x.dataset.lookSrc; });
   let ok = false;
-  try { ok = localStorage.getItem("adult") === "yes"; } catch {}
+  try { ok = localStorage.getItem(key) === "yes"; } catch {}
   if (!ok && age.showModal) {
     age.addEventListener("cancel", (ev) => ev.preventDefault());
     // Esc 를 거듭 눌러 창이 닫혀도 답하기 전이면 다시 엶
     age.addEventListener("close", () => { if (!ok) age.showModal(); });
     document.getElementById("age-yes").addEventListener("click", () => {
       ok = true;
-      try { localStorage.setItem("adult", "yes"); } catch {}
+      try { localStorage.setItem(key, "yes"); } catch {}
       age.close();
     });
     age.showModal();
