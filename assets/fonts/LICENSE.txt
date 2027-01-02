@@ -473,3 +473,5 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 -----
 Baloo 2 (fonts/hi): Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2). SIL Open Font License 1.1, same terms as above.
+
+Baloo 2, Baloo Da 2, Baloo Bhaijaan 2 (fonts/baloo): Copyright 2019 The Baloo 2, Baloo Da 2 and Baloo Bhaijaan 2 Project Authors (https://github.com/EkType). SIL Open Font License 1.1, same terms as above.

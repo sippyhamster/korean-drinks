@@ -94,7 +94,8 @@ UI = {
 }
 UI.update(load("data/ui_more.json"))  # 일본어, 중국어 간체(zh)와 번체(zht)
 # 인도네시아어(id)와 힌디어(hi)는 data/tr/ 에 "영어 문장 → 번역"으로 따로 둠. 번역이 없는 문장은 영어로 나오므로 새 음료를 넣어도 멈추지 않음
-TR = {c_: load(f"data/tr/{c_}.json") for c_ in ("id", "hi")}
+TR = {c_: load(f"data/tr/{c_}.json") for c_ in ("id", "hi", "es", "tl", "ms", "vi", "ar", "bn")}
+NO_SUL = {"es", "tl", "ms", "vi", "ar", "bn"}  # 술 코너를 아직 번역하지 않은 언어. 술 메뉴를 누르면 영어 술 코너로 감
 LOOK = {"id": "21+", "hi": "25+"}  # 술 규정이 엄격한 나라의 언어와 메뉴에 붙는 나이. 술 코너가 "구경만" 모드로 나옴: 안내 창이 먼저 뜨고, 주문하는 말·파는 곳·양조장이 직접 만든 영상은 빠지고, 검색에도 안 나옴
 # 다른 언어로 보더라도 기기의 시간대가 아래 나라면 "구경만" 모드로 바뀜 (html 에 look 이 붙고 no-look 칸이 숨음)
 STRICT = ("Asia/Kolkata Asia/Calcutta Asia/Jakarta Asia/Pontianak Asia/Makassar Asia/Ujung_Pandang Asia/Jayapura Asia/Kuala_Lumpur Asia/Kuching Asia/Brunei Asia/Bangkok "
@@ -104,16 +105,17 @@ MISSING = set()
 
 
 def tr(x, lang, note):
+    """note 가 "all" 이면 모든 언어, "sul" 이면 술 코너가 있는 언어에서만 빠진 번역을 기록"""
     if isinstance(x, str):
-        if x not in TR[lang]["text"] and note and re.search(r"[A-Za-z]{2}", x):
-            MISSING.add(x)
+        if x not in TR[lang]["text"] and (note == "all" or note == "sul" and lang not in NO_SUL) and re.search(r"[A-Za-z]{2}", x):
+            MISSING.add(f"[{lang}] {x}")
         return TR[lang]["text"].get(x, x)
     if isinstance(x, list):
         return [tr(v, lang, note) for v in x]
     return {k: tr(v, lang, note) for k, v in x.items()} if isinstance(x, dict) else x
 
 
-def fill(o, note=True):
+def fill(o, note="all"):
     """en 과 ko 가 함께 있는 곳마다 id, hi 를 채움"""
     if isinstance(o, dict):
         if "en" in o and "ko" in o:
@@ -131,10 +133,14 @@ COUNT = {"h": {"en": "Visitor count", "ko": "방문자 수 세기", "ja": "訪�
          "blur": {"en": "In some countries the brand names on liquor photos are blurred.", "ko": "어떤 나라에서는 술 사진의 상표를 흐리게 보여 줘요.", "ja": "一部の国では、お酒の写真の商品名をぼかして表示します。", "zh": "在部分国家，酒类照片上的品牌名会做模糊处理。", "zht": "在部分國家，酒類照片上的品牌名會做模糊處理。"},
          "p": {"en": "Visits are counted with GoatCounter. It uses no cookies and does not store who you are.", "ko": "방문자 수는 GoatCounter로 세요. 쿠키를 쓰지 않고, 누구인지 저장하지 않아요.",
                "ja": "訪問数はGoatCounterで数えています。Cookieは使わず、だれが見たかは保存しません。", "zh": "访问次数由 GoatCounter 统计。它不使用 Cookie，也不保存你的身份。", "zht": "造訪次數由 GoatCounter 統計。它不使用 Cookie，也不儲存你的身分。"}}
-for o_ in (UI, TRAD, QUIZZES, DRINKS, VIDEOS, SUL, SUL_UI, SUL_INTRO, CRAFT, COUNT, COMMENTS["ui"]):
+for k_, o_ in COMMENTS["ui"].items():
+    fill(o_, "sul" if k_ in ("ask_sul", "more_sul") else "all")
+for o_ in (UI, TRAD, QUIZZES, DRINKS, VIDEOS):
     fill(o_)
+for o_ in (SUL, SUL_UI, SUL_INTRO, CRAFT, COUNT):
+    fill(o_, "sul")
 for o_ in (SIGNUP, PLACES):  # 안 보이는 칸이 섞여 있어 빠진 번역을 세지 않음
-    fill(o_, False)
+    fill(o_, "")
 for c_ in TR:
     UI[c_].update(TR[c_]["ui"])
 for d_ in DRINKS:
@@ -146,7 +152,8 @@ for u_ in UI.values():
 eun = lambda w: "은" if (ord(w[-1]) - 0xAC00) % 28 else "는"  # 숭늉은, 식혜는
 # (코드, 메뉴에 보이는 이름, html 언어 태그, 폴더)
 LANGS = [("en", "English", "en", ""), ("ko", "한국어", "ko", "ko/"), ("ja", "日本語", "ja", "ja/"), ("zh", "简体中文", "zh-Hans", "zh/"),
-         ("zht", "繁體中文", "zh-Hant", "zh-hant/"), ("id", "Indonesia", "id", "id/"), ("hi", "हिन्दी", "hi", "hi/")]
+         ("zht", "繁體中文", "zh-Hant", "zh-hant/"), ("es", "Español", "es", "es/"), ("tl", "Filipino", "fil", "fil/"), ("id", "Indonesia", "id", "id/"), ("ms", "Melayu", "ms", "ms/"),
+         ("vi", "Tiếng Việt", "vi", "vi/"), ("hi", "हिन्दी", "hi", "hi/"), ("bn", "বাংলা", "bn", "bn/"), ("ar", "العربية", "ar", "ar/")]
 TAG = {c: t for c, _, t, _ in LANGS}
 KO_NUM = ["한 잔", "두 잔", "세 잔"]
 RO_NUM = {"en": ["han jan", "du jan", "se jan"], "ja": ["ハン ジャン", "トゥ ジャン", "セ ジャン"], "hi": ["हान जान", "दू जान", "से जान"]}
@@ -189,15 +196,18 @@ def photo(d, up, eager=False, small=True, lang=""):
     return f'<img src="{up}assets/photos/{path}"{alt} alt="" width="{size}" height="{size}"{load_}>'
 
 
+sul_page = lambda lang: ("../" if lang in NO_SUL else "") + "sul.html"
+
+
 def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None, sul=False):
     u = UI[lang]
     up = "" if lang == "en" else "../"
     page = "" if slug == "index.html" else slug
     look = sul and lang in LOOK
-    langs = [x for x in LANGS if not (sul and x[0] in LOOK)]  # 구경만 모드인 페이지는 검색에 알리지 않음
+    langs = [x for x in LANGS if not (sul and (x[0] in LOOK or x[0] in NO_SUL))]  # 구경만 모드인 페이지는 검색에 알리지 않음
     path = {c: folder + page for c, _, _, folder in LANGS}
     menu = "".join(
-        f'<li><a href="{up}{folder}{slug}" hreflang="{t}" lang="{t}"{" aria-current=page" if c == lang else ""}>{n}</a></li>'
+        f'<li><a href="{up}{folder}{"index.html" if sul and c in NO_SUL else slug}" hreflang="{t}" lang="{t}"{" aria-current=page" if c == lang else ""}>{n}</a></li>'
         for c, n, t, folder in LANGS)
     seo = ""
     if look:
@@ -217,14 +227,14 @@ def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None, sul
     if mail and u.get("fix"):  # 원어민이 어색한 번역을 알려 줄 수 있게
         mail += f'<p class="contact"><a href="mailto:{e(SITE["email"])}?subject=Sippy%20Hamster%20translation%20({lang})">{u["fix"]}</a></p>'
     privacy_link = f'<li><a href="privacy.html">{e(SIGNUP[lang]["more"])}</a></li>' if KIT else ""
-    more_css = f'\n<link rel="stylesheet" href="{up}assets/fonts-{lang}.css">' if lang in ("ja", "zh", "zht", "hi") else ""
+    more_css = f'\n<link rel="stylesheet" href="{up}assets/fonts-{lang}.css">' if lang in ("ja", "zh", "zht", "hi", "es", "vi", "bn", "ar") else ""
     s = SUL_UI
     cats = "".join(f'<li><a href="{h}"{" class=on" if sul == x else ""}{" aria-current=page" if slug == h else ""}>{s["cats"][lang][i]}{f"<small>{LOOK.get(lang, '19+')}</small>" if x else ""}</a></li>'
-                   for i, (h, x) in enumerate((("index.html", False), ("sul.html", True))))
+                   for i, (h, x) in enumerate((("index.html", False), (sul_page(lang), True))))
     cats = f'<ul class="cats">{cats}</ul>\n'
     if sul:
         cats += f'<p class="look-bar">{e(s["look_bar"][lang])}</p>\n'
-    sul_link = f'<li><a href="sul.html">{e(s["home"][lang])}</a></li>'
+    sul_link = f'<li><a href="{sul_page(lang)}">{e(s["home"][lang])}</a></li>'
     gate = zone = ""
     if sul:  # 나이 확인 창. 스스로 답하는 방식이고, 한 번 답하면 그 브라우저에서는 다시 묻지 않음. data-look 은 구경만 모드일 때 바뀔 문구
         say_ = lambda k, l: e(s[l][lang]) if look else e(s[k][lang])
@@ -234,7 +244,7 @@ def layout(lang, slug, title, meta, body, image="assets/share.jpg", ld=None, sul
         if not look:
             zone = f'''<script>try{{if("{STRICT}".split(" ").includes(Intl.DateTimeFormat().resolvedOptions().timeZone))document.documentElement.classList.add("look")}}catch(e){{}}</script>\n'''
     return f'''<!DOCTYPE html>
-<html lang="{TAG[lang]}"{" class=look" if look else ""}>
+<html lang="{TAG[lang]}"{" dir=rtl" if lang == "ar" else ""}{" class=look" if look else ""}>
 <head>
 <meta charset="utf-8">
 {zone}<meta name="viewport" content="width=device-width, initial-scale=1">
@@ -485,7 +495,7 @@ def home(lang):
   {compare(DRINKS, lang)}
   <p class="more"><button class="btn dark" type="button" id="more" hidden>{u["more"]}</button></p>
 </section>
-{comments(lang, "home", COMMENTS["ui"]["ask"][lang], {"home"} | {d["id"] for d in DRINKS})}{f"""<section class="sul-band wrap"><div><h2>{e(SUL_UI["band_h"][lang])}</h2><p>{e(SUL_UI["band_p"][lang])}</p></div><a class="btn" href="sul.html">{e(SUL_UI["band_b"][lang])}</a></section>"""}{signup(lang)}'''
+{comments(lang, "home", COMMENTS["ui"]["ask"][lang], {"home"} | {d["id"] for d in DRINKS})}{f"""<section class="sul-band wrap"><div><h2>{e(SUL_UI["band_h"][lang])}</h2><p>{e(SUL_UI["band_p"][lang])}</p></div><a class="btn" href="{sul_page(lang)}">{e(SUL_UI["band_b"][lang])}</a></section>"""}{signup(lang)}'''
     ld = {"@context": "https://schema.org", "@type": "Organization", "name": "Sippy Hamster",
           "description": u["home_meta"], "sameAs": [YT, IG]}
     if SITE_URL:
@@ -675,14 +685,15 @@ def credits(lang):
     up = "" if lang == "en" else "../"
     items = "".join(
         f'<li>{photo(d, up)}<p><b>{e(d["name"][lang])}</b><br><a href="{e(d["photo"]["page"])}" target="_blank" rel="noopener">{e(d["photo"]["author"])}</a>, '
-        f'<a href="{e(d["photo"]["license_url"])}" target="_blank" rel="noopener">{e(d["photo"]["license"])}</a></p></li>' for d in DRINKS + ([] if lang in LOOK else SUL))
+        f'<a href="{e(d["photo"]["license_url"])}" target="_blank" rel="noopener">{e(d["photo"]["license"])}</a></p></li>' for d in DRINKS + ([] if lang in LOOK or lang in NO_SUL else SUL))
     names = {d["id"]: d["name"][lang] for d in DRINKS}
     link = lambda href, text: f'<a href="{e(href)}" target="_blank" rel="noopener">{e(text)}</a>'
     others = "".join(f'<li><b>{e(p["name"][lang] if "name" in p else names[k])}</b>: {link(p["page"], p["author"])}, {link(p["license_url"], p["license"])}</li>' for k, p in INTRO["other_photos"].items())
     intro = (f'<h2>{u["intro_h"]}</h2><p>{u["intro_p"]}</p><ul class="plain">{others}<li><b>{u["music"]}</b>: {e(INTRO["music"])}</li></ul>'
              f'<p>{u["intro_lic"].format(link(INTRO["license_url"], INTRO["license"]))}</p>')
     sul_names = {d["id"]: d["name"][lang] for d in SUL}
-    intro += f'<h2>{e(SUL_INTRO["credits_h"][lang])}</h2><p>{e(SUL_INTRO["credits_p"][lang])}</p><ul class="plain">' + "".join(
+    sul_part = lang not in NO_SUL
+    intro += "" if not sul_part else f'<h2>{e(SUL_INTRO["credits_h"][lang])}</h2><p>{e(SUL_INTRO["credits_p"][lang])}</p><ul class="plain">' + "".join(
         f'<li><b>{e(p["name"][lang] if "name" in p else sul_names[p["id"]])}</b>: {link(p["page"], p["author"])}, {link(p["license_url"], p["license"])}</li>' for p in SUL_INTRO["photos"]) + (
         f'<li><b>{u["music"]}</b>: {e(SUL_INTRO["music"])}</li></ul><p>{u["intro_lic"].format(link(SUL_INTRO["license_url"], SUL_INTRO["license"]))}</p>')
     trad = f'<h2>{e(TRAD["ui"][lang]["credits"])}</h2><ul class="plain">' + "".join(
@@ -692,7 +703,7 @@ def credits(lang):
         trad += f'<h2>{e(SUL_UI["title"][lang].split(" | ")[0])}</h2><ul class="plain">' + "".join(
             f'<li><b>{e(d["name"][lang])}</b>: {link(d["photo"]["page"], d["photo"]["author"])}, {link(d["photo"]["license_url"], d["photo"]["license"])}</li>' for d in SUL) + "</ul>"
     visits = f'<h2>{e(COUNT["h"][lang])}</h2><p>{e(COUNT["p"][lang])}</p>' if COUNTER else ""
-    body = f'<section class="credits wrap"><h1>{u["credits"]}</h1><p>{u["credits_p"]} {e(COUNT["blur"][lang])}</p><ul>{items}</ul>{trad}{intro}<h2>{u["voice_by"]}</h2><p>{u["voice"]}: {link("https://github.com/supertone-inc/supertonic", "Supertonic 2, Supertone Inc.")}</p>{visits}</section>'
+    body = f'<section class="credits wrap"><h1>{u["credits"]}</h1><p>{u["credits_p"]} {e(COUNT["blur"][lang]) if sul_part else ""}</p><ul>{items}</ul>{trad}{intro}<h2>{u["voice_by"]}</h2><p>{u["voice"]}: {link("https://github.com/supertone-inc/supertonic", "Supertonic 2, Supertone Inc.")}</p>{visits}</section>'
     return layout(lang, "credits.html", f'{u["credits"]} | Sippy Hamster', u["credits_p"], body)
 
 
@@ -711,10 +722,10 @@ def main():
     shutil.copytree(os.path.join(ROOT, "assets"), os.path.join(OUT, "assets"))
     pages = []
     for lang, _, _, folder in LANGS:
-        made = {"index.html": home(lang), "credits.html": credits(lang), "sul.html": sul_home(lang), **{x["page"]: quiz_page(lang, x) for x in QUIZZES}}
+        made = {"index.html": home(lang), "credits.html": credits(lang), **({} if lang in NO_SUL else {"sul.html": sul_home(lang)}), **{x["page"]: quiz_page(lang, x) for x in QUIZZES}}
         if KIT:
             made["privacy.html"] = privacy(lang)
-        for i, d in [*enumerate(DRINKS), *enumerate(SUL)]:
+        for i, d in [*enumerate(DRINKS), *([] if lang in NO_SUL else enumerate(SUL))]:
             made[d["id"] + ".html"] = drink_page(d, i, lang)
         for name, text in made.items():
             with open(os.path.join(OUT, folder, name), "w", encoding="utf-8") as f:
@@ -734,7 +745,7 @@ def main():
             f.write(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
     print(f"완성: 검색에 알리는 페이지 {len(pages)}개, 영상 {len(VIDEOS)}개, 음료 {len(DRINKS)}개, 술 {len(SUL)}개")
     if MISSING:
-        print(f"인도네시아어나 힌디어 번역이 없어 영어로 나오는 문장 {len(MISSING)}개 (data/tr/ 에 추가):", *sorted(MISSING)[:20], sep="\n  ")
+        print(f"번역이 없어 영어로 나오는 문장 {len(MISSING)}개 (data/tr/ 에 추가):", *sorted(MISSING)[:20], sep="\n  ")
 
 
 if __name__ == "__main__":
